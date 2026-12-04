@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "version": "2026.12.04-24",
+  "version": "2026.12.05-1",
   "files": {
     "actionbar.json": "ad185361128caa18279991c798456fb1e3796d490b63732597f6a131943addc5",
     "bossbar.json": "1ecb5dd6628dc225b6603ff9af8cf228da40e804f0deea8563f71c1aa1862f45",
     "chat-live.json": "f8902a3484c4fa3f9f07b3a5a48ee96e35903fe5bed57d46378a273e5ed141b0",
-    "chat.json": "dfd6c8b18027c4dafc23bebb802cb118b46fe803b483733ab45ecd85eecd2bb8",
-    "dialogue.json": "98bda9c486b4f8a2b67a7858407fbe27cc3b9d68ae7d3e3e07e0ad6a1a2f1be4",
+    "chat.json": "393a052cbbe64376ee7358370c16b903c69a5ff865701940584e9d6fea078a18",
+    "dialogue.json": "390550277667808d5edd4fe1aa0297f7902b8fbe9d2112b2e4653216a9d411fa",
     "gui-live.json": "1f5115b0c32ea298481df65653eec61658879800dd9cfc2e8b3019a7b50eb746",
     "gui-territory.json": "935c2376e8fdb32e7f87f9b5cc9403b4e6e8ad9657b7b84a1f0eb4be8892c722",
     "gui-wms.json": "c8cbfcbeba510577b0ba857e84c4ba146e84b78e11e2dd7f2651112144674b4b",
@@ -21,6 +21,7 @@
     "lang-wynnventory.json": "0b72a5e664589a64120e5756f4ab223e8cdb2b9499a244fbb7d4550866113321",
     "scoreboard.json": "2ae38e94d1d192d17359bd8f00eeeee62f3ffd51b3151e5f89d8c5129c70f81c",
     "terms-glossary.json": "72401c8a796e5d37df56b31ee85820e2b26f2fddafe274b80171ff338d207894",
+    "terms-names.json": "3b855b8aa8321330950116fb1a655643274c3844b3361d0939f1bec653282609",
     "terms-table.json": "3f31b5dd007009ebbacada078f45617faea61bc0aec18c7adabcece9c0314e79",
     "title-live.json": "54b78dd8fc31b5fd49b409869d649d1209de1d9ddd16eba47c4546a44724f56f",
     "title.json": "ec17645616ff04f9d4624d305a6be20267cc42405878961d33bc9c32b68febf4",
