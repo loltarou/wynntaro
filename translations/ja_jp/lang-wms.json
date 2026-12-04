@@ -1,0 +1,15 @@
+{
+ "text.autoconfig.wms.option.apiUrl": "アイテムの一覧を取る場所（URL）",
+ "text.autoconfig.wms.option.apiUrl.@Tooltip": "Wynncraft のアイテムの一覧を配っている場所です。自分で用意した場所を使うときに書き換えます。",
+ "text.autoconfig.wms.option.autoFocus": "検索欄にすぐ打てるようにする",
+ "text.autoconfig.wms.option.autoFocus.@Tooltip": "画面が開いたら、すぐ検索欄に文字を打てるようにします",
+ "text.autoconfig.wms.option.marketSearch": "取引所の検索を使う",
+ "text.autoconfig.wms.option.marketSearch.@Tooltip": "取引所の入力待ちのチャットが出たら、検索の画面を開きます",
+ "text.autoconfig.wms.option.showHistory": "履歴の欄を出す",
+ "text.autoconfig.wms.option.showHistory.@Tooltip": "右の欄に、探した言葉の履歴を出します",
+ "text.autoconfig.wms.option.showInstructions": "使い方の箱を出す",
+ "text.autoconfig.wms.option.showInstructions.@Tooltip": "左上に、使い方の説明の箱を出します",
+ "text.autoconfig.wms.option.showPinnedSlots": "留めたアイテムの欄を出す",
+ "text.autoconfig.wms.option.showPinnedSlots.@Tooltip": "画面の下に、留めておいたアイテムの列を出します",
+ "text.autoconfig.wms.title": "WynnMarketSearch の設定"
+}

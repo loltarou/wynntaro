@@ -1,0 +1,4322 @@
+{
+ "format": 1,
+ "note": "WynnMod に英語で焼き込まれた文（設定画面の機能・設定の名前と説明、メニュー・統計などの画面、機能の知らせ）。画面の言葉（gui）として読む。ja が空の行はまだ訳していないもの（mod は飛ばす）。{p} には別の行の訳（機能の名前など）が入る。",
+ "entries": [
+  {
+   "en": "Unable to execute!",
+   "ja": "実行できません！"
+  },
+  {
+   "en": "Wynnmod Emojis",
+   "ja": "Wynnmod の絵文字"
+  },
+  {
+   "en": "Finding Wynncraft Item:",
+   "ja": "Wynncraft のアイテムを検索中:"
+  },
+  {
+   "en": "/wynnmod§7§n §b§ncommand§r §7to view available commands",
+   "ja": "/wynnmod§7§n §b§ncommand§r §7で使えるコマンドを表示"
+  },
+  {
+   "en": "/wynnmod§7§n §e§nconfig§r §7to open config menu",
+   "ja": "/wynnmod§7§n §e§nconfig§r §7で設定画面を開く"
+  },
+  {
+   "en": "Report bugs §7or§6 suggest features §7in our discord!",
+   "ja": "不具合の報告§7や§6機能の提案§7は Discord へ！"
+  },
+  {
+   "en": "/wynnmod§7§n §9§ndiscord§r §7for discord invite link",
+   "ja": "/wynnmod§7§n §9§ndiscord§r §7で Discord の招待リンクを表示"
+  },
+  {
+   "en": "Click to run §f/wynnmod §9discord",
+   "ja": "クリックで実行: §f/wynnmod §9discord"
+  },
+  {
+   "en": "Click to run §f/wynnmod §econfig",
+   "ja": "クリックで実行: §f/wynnmod §econfig"
+  },
+  {
+   "en": "Click to run §f/wynnmod §bcommand",
+   "ja": "クリックで実行: §f/wynnmod §bcommand"
+  },
+  {
+   "en": "Wynncraft Leaderboards",
+   "ja": "Wynncraft のランキング"
+  },
+  {
+   "en": ":/",
+   "ja": ""
+  },
+  {
+   "en": "Invalid object identifier!",
+   "ja": "オブジェクトの識別子が正しくありません！"
+  },
+  {
+   "en": "Not in your favourite list!",
+   "ja": "お気に入りに入っていません！"
+  },
+  {
+   "en": "Click to add to favorite",
+   "ja": "クリックでお気に入りに追加"
+  },
+  {
+   "en": "Your party is no longer public.",
+   "ja": "パーティーの公開をやめました。"
+  },
+  {
+   "en": "Your party is now public. §aAutomatic invitations will be sent when receiving direct messages §f\"!pme§f\" §aor §f\"!p <ign>§f\" \n§4⚠ §r§cMake sure you're the party leader!",
+   "ja": "パーティーを公開しました。§a個人メッセージで §f\"!pme§f\" §aか §f\"!p <ign>§f\" が届くと、自動で招待を送ります \n§4⚠ §r§cパーティーリーダーになっているか確かめてください！"
+  },
+  {
+   "en": "- Total -",
+   "ja": "- 合計 -"
+  },
+  {
+   "en": "- Raids -",
+   "ja": "- レイド -"
+  },
+  {
+   "en": "This player has Main Access as private!",
+   "ja": "このプレイヤーはメイン情報を非公開にしています！"
+  },
+  {
+   "en": "W/L",
+   "ja": "成功/失敗"
+  },
+  {
+   "en": "- Completions -",
+   "ja": "- クリア回数 -"
+  },
+  {
+   "en": "- Guild Raids -",
+   "ja": "- ギルドレイド -"
+  },
+  {
+   "en": "- Rankings -",
+   "ja": "- ランキング -"
+  },
+  {
+   "en": "- No Ranking Info -",
+   "ja": "- ランキング情報なし -"
+  },
+  {
+   "en": "Total wynncraft playtime",
+   "ja": "Wynncraft の合計プレイ時間"
+  },
+  {
+   "en": "Empty party info",
+   "ja": "パーティー情報がありません"
+  },
+  {
+   "en": "Scanning party members:",
+   "ja": "パーティーメンバーを確認中:"
+  },
+  {
+   "en": ",",
+   "ja": "、"
+  },
+  {
+   "en": "and",
+   "ja": "と"
+  },
+  {
+   "en": "Error fetching raid session data!",
+   "ja": "レイドのセッション情報を取得できませんでした！"
+  },
+  {
+   "en": "You have no active gathering sessions!",
+   "ja": "進行中の採集セッションはありません！"
+  },
+  {
+   "en": "Error fetching gather session data!",
+   "ja": "採集のセッション情報を取得できませんでした！"
+  },
+  {
+   "en": "- Combat Level -",
+   "ja": "- 戦闘レベル -"
+  },
+  {
+   "en": "Level Progress",
+   "ja": "レベルの進み具合"
+  },
+  {
+   "en": "- Total Level -",
+   "ja": "- 合計レベル -"
+  },
+  {
+   "en": "- Skill Points -",
+   "ja": "- スキルポイント -"
+  },
+  {
+   "en": "View ability tree",
+   "ja": "アビリティツリーを見る"
+  },
+  {
+   "en": "- Profession Levels -",
+   "ja": "- 職業レベル -"
+  },
+  {
+   "en": "Total Level",
+   "ja": "合計レベル"
+  },
+  {
+   "en": "- Total Character Statistics -",
+   "ja": "- 全キャラクターの統計 -"
+  },
+  {
+   "en": "Total",
+   "ja": "合計"
+  },
+  {
+   "en": "Average",
+   "ja": "平均"
+  },
+  {
+   "en": "- Global Data -",
+   "ja": "- 全体のデータ -"
+  },
+  {
+   "en": "- Featured Stats -",
+   "ja": "- 注目の統計 -"
+  },
+  {
+   "en": "Invalid Player Uuid",
+   "ja": "プレイヤーの UUID が正しくありません"
+  },
+  {
+   "en": "Already connected!",
+   "ja": "すでに接続しています！"
+  },
+  {
+   "en": "Connecting...",
+   "ja": "接続中..."
+  },
+  {
+   "en": "Cleared all session caches",
+   "ja": "セッションのキャッシュをすべて消しました"
+  },
+  {
+   "en": "Click to join our discord!",
+   "ja": "クリックで Discord に参加！"
+  },
+  {
+   "en": "Click to open",
+   "ja": "クリックで開く"
+  },
+  {
+   "en": "Example Header",
+   "ja": "見出しの例"
+  },
+  {
+   "en": "Example Text",
+   "ja": "文の例"
+  },
+  {
+   "en": "Overlays Configuration",
+   "ja": "オーバーレイの設定"
+  },
+  {
+   "en": "Find all available overlays and modify them to your liking",
+   "ja": "使えるオーバーレイを一覧にし、好きなように変えます"
+  },
+  {
+   "en": "Open Menu",
+   "ja": "メニューを開く"
+  },
+  {
+   "en": "Overlay Management",
+   "ja": "オーバーレイの管理"
+  },
+  {
+   "en": "Select and configure overlays",
+   "ja": "オーバーレイを選んで設定します"
+  },
+  {
+   "en": "Overlay Font Style",
+   "ja": "オーバーレイの文字スタイル"
+  },
+  {
+   "en": "Change what style text on applicable overlays should be",
+   "ja": "対応するオーバーレイの文字のスタイルを変えます"
+  },
+  {
+   "en": "Overlays",
+   "ja": "オーバーレイ"
+  },
+  {
+   "en": "Whole Message",
+   "ja": "メッセージ全体"
+  },
+  {
+   "en": "Copies original whole message",
+   "ja": "元のメッセージを丸ごとコピーします"
+  },
+  {
+   "en": "Chat Line",
+   "ja": "チャットの1行"
+  },
+  {
+   "en": "Only copies selected chat line",
+   "ja": "選んだチャットの行だけをコピーします"
+  },
+  {
+   "en": "Copies the message as json string",
+   "ja": "メッセージを JSON の文字列としてコピーします"
+  },
+  {
+   "en": "Chat Copy",
+   "ja": "チャットのコピー"
+  },
+  {
+   "en": "Right-click chat to copy",
+   "ja": "チャットを右クリックでコピーします"
+  },
+  {
+   "en": "No Special Characters",
+   "ja": "特殊文字を除く"
+  },
+  {
+   "en": "Filters out special characters before copying chat to your clipboard",
+   "ja": "チャットをクリップボードにコピーする前に、特殊文字を取り除きます"
+  },
+  {
+   "en": "Chat Feedback",
+   "ja": "コピーの通知"
+  },
+  {
+   "en": "Sends chat feedback after successfully copying to clipboard",
+   "ja": "クリップボードにコピーできたら、チャットで知らせます"
+  },
+  {
+   "en": "Copy Content",
+   "ja": "コピーする内容"
+  },
+  {
+   "en": "Behavior of copying chat",
+   "ja": "チャットをコピーするときの動きです"
+  },
+  {
+   "en": "Chat Emojis",
+   "ja": "チャットの絵文字"
+  },
+  {
+   "en": "Custom chat emojis, use \"/wynnmod emoji\" to show list",
+   "ja": "チャットで独自の絵文字を使います。一覧は \"/wynnmod emoji\" で表示します"
+  },
+  {
+   "en": "Chat Suggestions",
+   "ja": "絵文字の候補"
+  },
+  {
+   "en": "Suggest emojis while an unclosed :emoji is in chat",
+   "ja": "チャットに閉じていない :emoji があるとき、絵文字の候補を出します"
+  },
+  {
+   "en": "Hotkey",
+   "ja": "ホットキー"
+  },
+  {
+   "en": "Sends chat message on pressing keybind, prefix with \"/\" to send a command instead\nSet up keybind in Options -> Controls -> Key Binds -> Wynnmod",
+   "ja": "キーを押すとチャットメッセージを送ります。先頭に \"/\" を付けるとコマンドを送ります\nキーは 設定 -> 操作設定 -> キー割り当て -> Wynnmod で決めます"
+  },
+  {
+   "en": "Hotkey 1",
+   "ja": "ホットキー 1"
+  },
+  {
+   "en": "Hotkey 2",
+   "ja": "ホットキー 2"
+  },
+  {
+   "en": "Hotkey 3",
+   "ja": "ホットキー 3"
+  },
+  {
+   "en": "Hotkey 4",
+   "ja": "ホットキー 4"
+  },
+  {
+   "en": "Hotkey 5",
+   "ja": "ホットキー 5"
+  },
+  {
+   "en": "Hotkey 6",
+   "ja": "ホットキー 6"
+  },
+  {
+   "en": "Reveal Nickname",
+   "ja": "ニックネームの正体"
+  },
+  {
+   "en": "Reveal nicknamed players in chat",
+   "ja": "チャットでニックネームを使っているプレイヤーの本当の名前を表示します"
+  },
+  {
+   "en": "'s nickname is",
+   "ja": "のニックネームは"
+  },
+  {
+   "en": "Radiance Reminder",
+   "ja": "ラディアンスの通知"
+  },
+  {
+   "en": "Reminds you to cast radiance whenever it's off cooldown",
+   "ja": "ラディアンスのクールダウンが明けるたびに、使うよう知らせます"
+  },
+  {
+   "en": "Overlay Duration",
+   "ja": "表示時間"
+  },
+  {
+   "en": "How long should the reminder be displayed on the screen",
+   "ja": "通知を画面に出しておく時間です"
+  },
+  {
+   "en": "Reminder Delay",
+   "ja": "通知までの待ち時間"
+  },
+  {
+   "en": "How long should the feature wait to remind you after radiance is off cooldown",
+   "ja": "ラディアンスのクールダウンが明けてから、知らせるまでの待ち時間です"
+  },
+  {
+   "en": "Radiance Reminder Overlay",
+   "ja": "ラディアンス通知のオーバーレイ"
+  },
+  {
+   "en": "Overlay reminder for casting radiance, enabling this does not disable the chat message",
+   "ja": "ラディアンスを使うよう画面で知らせます。オンにしてもチャットの通知は止まりません"
+  },
+  {
+   "en": "RADIANCE",
+   "ja": "ラディアンス"
+  },
+  {
+   "en": "Status Tracker",
+   "ja": "状態効果トラッカー"
+  },
+  {
+   "en": "Create customizable overlays that track any status effects by name.",
+   "ja": "状態効果を名前で追跡するオーバーレイを、好きな形で作ります。"
+  },
+  {
+   "en": "Countdown Colors",
+   "ja": "残り時間の色"
+  },
+  {
+   "en": "Color for the countdown text, as a fraction of the total countdown time",
+   "ja": "残り時間の文字の色を、全体の時間に対する割合ごとに決めます"
+  },
+  {
+   "en": "+ Add Overlay",
+   "ja": "+ オーバーレイを追加"
+  },
+  {
+   "en": "Add Overlay Slot",
+   "ja": "オーバーレイ枠を追加"
+  },
+  {
+   "en": "Add a status tracker slot",
+   "ja": "状態効果トラッカーの枠を追加します"
+  },
+  {
+   "en": "Archetype Templates",
+   "ja": "型のテンプレート"
+  },
+  {
+   "en": "+ Acolyte Template",
+   "ja": "+ アコライトのテンプレート"
+  },
+  {
+   "en": "Add Acolyte Template",
+   "ja": "アコライトのテンプレートを追加"
+  },
+  {
+   "en": "Add a status tracker slot with Acolyte template, you may further customize it to your liking!",
+   "ja": "アコライトのテンプレートで状態効果トラッカーの枠を追加します。あとから好きなように変えられます！"
+  },
+  {
+   "en": "+ Trickster Template",
+   "ja": "+ トリックスターのテンプレート"
+  },
+  {
+   "en": "Add Trickster Template",
+   "ja": "トリックスターのテンプレートを追加"
+  },
+  {
+   "en": "Add a status tracker slot with Trickster template, you may further customize it to your liking!",
+   "ja": "トリックスターのテンプレートで状態効果トラッカーの枠を追加します。あとから好きなように変えられます！"
+  },
+  {
+   "en": "+ Riftwalker Template",
+   "ja": "+ リフトウォーカーのテンプレート"
+  },
+  {
+   "en": "Add Riftwalker Template",
+   "ja": "リフトウォーカーのテンプレートを追加"
+  },
+  {
+   "en": "Add a status tracker slot with Riftwalker template, you may further customize it to your liking!",
+   "ja": "リフトウォーカーのテンプレートで状態効果トラッカーの枠を追加します。あとから好きなように変えられます！"
+  },
+  {
+   "en": "+ Light Bender Template",
+   "ja": "+ ライトベンダーのテンプレート"
+  },
+  {
+   "en": "Add Light Bender Template",
+   "ja": "ライトベンダーのテンプレートを追加"
+  },
+  {
+   "en": "Add a status tracker slot with Light Bender template, you may further customize it to your liking!",
+   "ja": "ライトベンダーのテンプレートで状態効果トラッカーの枠を追加します。あとから好きなように変えられます！"
+  },
+  {
+   "en": "+ Paladin Template",
+   "ja": "+ パラディンのテンプレート"
+  },
+  {
+   "en": "Add Paladin Template",
+   "ja": "パラディンのテンプレートを追加"
+  },
+  {
+   "en": "Add a status tracker slot with Paladin template, you may further customize it to your liking!",
+   "ja": "パラディンのテンプレートで状態効果トラッカーの枠を追加します。あとから好きなように変えられます！"
+  },
+  {
+   "en": "+ Ritualist Template",
+   "ja": "+ リチュアリストのテンプレート"
+  },
+  {
+   "en": "Add Ritualist Template",
+   "ja": "リチュアリストのテンプレートを追加"
+  },
+  {
+   "en": "Add a status tracker slot with Ritualist template, you may further customize it to your liking!",
+   "ja": "リチュアリストのテンプレートで状態効果トラッカーの枠を追加します。あとから好きなように変えられます！"
+  },
+  {
+   "en": "+ Boltslinger Template",
+   "ja": "+ ボルトスリンガーのテンプレート"
+  },
+  {
+   "en": "Add Boltslinger Template",
+   "ja": "ボルトスリンガーのテンプレートを追加"
+  },
+  {
+   "en": "Add a status tracker slot with Boltslinger template, you may further customize it to your liking!",
+   "ja": "ボルトスリンガーのテンプレートで状態効果トラッカーの枠を追加します。あとから好きなように変えられます！"
+  },
+  {
+   "en": "+ Summoner Template",
+   "ja": "+ サモナーのテンプレート"
+  },
+  {
+   "en": "Add Summoner Template",
+   "ja": "サモナーのテンプレートを追加"
+  },
+  {
+   "en": "Add a status tracker slot with Summoner template, you may further customize it to your liking!",
+   "ja": "サモナーのテンプレートで状態効果トラッカーの枠を追加します。あとから好きなように変えられます！"
+  },
+  {
+   "en": "+ Shadestepper Template",
+   "ja": "+ シェイドステッパーのテンプレート"
+  },
+  {
+   "en": "Add Shadestepper Template",
+   "ja": "シェイドステッパーのテンプレートを追加"
+  },
+  {
+   "en": "Add a status tracker slot with Shadestepper template, you may further customize it to your liking!",
+   "ja": "シェイドステッパーのテンプレートで状態効果トラッカーの枠を追加します。あとから好きなように変えられます！"
+  },
+  {
+   "en": "Hide Blood Pool Boss Bar",
+   "ja": "ブラッドプールのボスバーを隠す"
+  },
+  {
+   "en": "Hide the vanilla blood pool boss bar while this overlay tracks it.",
+   "ja": "このオーバーレイで追跡している間、元のブラッドプールのボスバーを隠します。"
+  },
+  {
+   "en": "Any Class",
+   "ja": "全クラス"
+  },
+  {
+   "en": "Warrior / Knight",
+   "ja": "戦士 / 騎士"
+  },
+  {
+   "en": "Archer / Hunter",
+   "ja": "弓使い / 狩人"
+  },
+  {
+   "en": "Mage / Dark Wizard",
+   "ja": "魔術師 / 闇の魔術師"
+  },
+  {
+   "en": "Assassin / Ninja",
+   "ja": "暗殺者 / 忍者"
+  },
+  {
+   "en": "Shaman / Skyseer",
+   "ja": "呪術師 / 星詠み"
+  },
+  {
+   "en": "Show Clone With Icon",
+   "ja": "クローンをアイコンで表示"
+  },
+  {
+   "en": "Display clone count with icon instead of a colored number.",
+   "ja": "クローンの数を、色付きの数字ではなくアイコンで表示します。"
+  },
+  {
+   "en": "EC Refresh Warning Threshold",
+   "ja": "EC 掛け直し警告の秒数"
+  },
+  {
+   "en": "Warn to refresh Eldritch Call when the totem timer reaches this many seconds (1-9).",
+   "ja": "トーテムの残り時間がこの秒数になったら、エルドリッチコールを掛け直すよう警告します（1〜9）。"
+  },
+  {
+   "en": "EC Refresh Reminder",
+   "ja": "EC 掛け直しの通知"
+  },
+  {
+   "en": "Flashes 'REFRESH ECALL!' when the Eldritch Call totem timer hits the warning threshold.",
+   "ja": "エルドリッチコールのトーテムの残り時間が警告の秒数になると、「ECALL 掛け直し！」を点滅させます。"
+  },
+  {
+   "en": "REFRESH ECALL!",
+   "ja": "ECALL 掛け直し！"
+  },
+  {
+   "en": "Flaming Tongue Timer",
+   "ja": "フレイミングタンのタイマー"
+  },
+  {
+   "en": "Show the Flaming Tongue duration countdown after casting.",
+   "ja": "フレイミングタンを使ったあと、効果の残り時間を表示します。"
+  },
+  {
+   "en": "Flaming Tongue Hit Counter",
+   "ja": "フレイミングタンの残りヒット数"
+  },
+  {
+   "en": "Show remaining hits on the active Flaming Tongue.",
+   "ja": "発動中のフレイミングタンの残りヒット数を表示します。"
+  },
+  {
+   "en": "Header Text",
+   "ja": "見出しの文字"
+  },
+  {
+   "en": "Text shown in the overlay header banner. Also used as the name in the config list.",
+   "ja": "オーバーレイの見出しに出す文字です。設定一覧での名前にも使います。"
+  },
+  {
+   "en": "Header Color",
+   "ja": "見出しの色"
+  },
+  {
+   "en": "Background color of the overlay header banner.",
+   "ja": "オーバーレイの見出しの背景色です。"
+  },
+  {
+   "en": "Status List",
+   "ja": "状態効果の一覧"
+  },
+  {
+   "en": "Comma-separated list of status\neffect names to track.\nOptionally, prefix each name\nwith a color code like &X or\n&#XXXXXX to set display color.\n(e.g. &cMirror Image,\n&#BF74EDRiftbound).",
+   "ja": "追跡する状態効果の名前を\nカンマ区切りで並べます。\n名前の前に &X や &#XXXXXX\nのような色コードを付けると、\n表示の色を変えられます。\n（例: &cMirror Image,\n&#BF74EDRiftbound）。"
+  },
+  {
+   "en": "Show READY!",
+   "ja": "「READY!」を表示"
+  },
+  {
+   "en": "When a status is inactive, show 'READY!' instead of hiding the line.",
+   "ja": "状態効果が切れているとき、行を隠さずに「READY!」を表示します。"
+  },
+  {
+   "en": "Class Filter",
+   "ja": "クラスで絞り込み"
+  },
+  {
+   "en": "Only show this overlay when playing the selected class.",
+   "ja": "選んだクラスで遊んでいるときだけ、このオーバーレイを表示します。"
+  },
+  {
+   "en": "Adjust the position, scale, and alignment of this tracker overlay.",
+   "ja": "このトラッカーの位置・大きさ・揃え方を調整します。"
+  },
+  {
+   "en": "Delete Slot",
+   "ja": "枠を削除"
+  },
+  {
+   "en": "Delete this overlay slot",
+   "ja": "このオーバーレイ枠を削除します"
+  },
+  {
+   "en": "Statistic Command",
+   "ja": "統計コマンド"
+  },
+  {
+   "en": "/statistics <player name>",
+   "ja": "/statistics <プレイヤー名>"
+  },
+  {
+   "en": "Preview Number",
+   "ja": "プレビューに数を表示"
+  },
+  {
+   "en": "Replace the Profession, Dungeon and Raid component preview with their total count",
+   "ja": "職業・ダンジョン・レイドの項目のプレビューを、それぞれの合計数に置き換えます"
+  },
+  {
+   "en": "Cannot ping: §fParty Ping §cis §4disabled§c, you may enable it in config menu §f/wmcfg",
+   "ja": "ピンを送れません: §fパーティーピン §cが §4オフ §cになっています。設定画面でオンにできます §f/wmcfg"
+  },
+  {
+   "en": "You can only ping while in a party!",
+   "ja": "ピンはパーティーにいるときしか使えません！"
+  },
+  {
+   "en": "Cannot output ping: not connected to the Wynnmod Server",
+   "ja": "ピンを送れません: Wynnmod サーバーに接続していません"
+  },
+  {
+   "en": "Party Ping",
+   "ja": "パーティーピン"
+  },
+  {
+   "en": "🔑 §7Options §8➜ §7Controls §8➜ §7Key Binds §8➜ §7wynnmod §8➜ §7Ping World\n\n§f⚠ Dependency\nWynnmod User Configuration ➜ Party List Telemetry\n\n§8 • §7Enable to send or receive pings from other wynnmod users\n§8 • §7You must be in a party with them\n§8 • §7Pressing keybind will ping on where you're looking at",
+   "ja": "🔑 §7設定 §8➜ §7操作設定 §8➜ §7キー割り当て §8➜ §7wynnmod §8➜ §7ピンを打つ\n\n§f⚠ 必要な設定\nWynnmod ユーザーの設定 ➜ パーティー一覧の記録送信\n\n§8 • §7オンにすると、ほかの wynnmod ユーザーとピンを送り合えます\n§8 • §7相手と同じパーティーにいる必要があります\n§8 • §7キーを押すと、見ている場所にピンを打ちます"
+  },
+  {
+   "en": "Maximum Ping",
+   "ja": "ピンの最大数"
+  },
+  {
+   "en": "Maximum of concurrent pings allowed",
+   "ja": "同時に出せるピンの最大数です"
+  },
+  {
+   "en": "Ping Color",
+   "ja": "ピンの色"
+  },
+  {
+   "en": "Color of the ping",
+   "ja": "ピンの色です"
+  },
+  {
+   "en": "Chat Notification",
+   "ja": "チャット通知"
+  },
+  {
+   "en": "Sends a chat message when a ping is received",
+   "ja": "ピンを受け取ったら、チャットで知らせます"
+  },
+  {
+   "en": "Coordinate Copy",
+   "ja": "座標のコピー"
+  },
+  {
+   "en": "Highlight coordinates in ping messages; click them to copy in wynnmod's coordinate format",
+   "ja": "ピンのメッセージの座標を目立たせ、クリックで wynnmod の座標の形でコピーします"
+  },
+  {
+   "en": "Duration",
+   "ja": "表示時間"
+  },
+  {
+   "en": "In seconds, duration of a ping",
+   "ja": "ピンを表示しておく秒数です"
+  },
+  {
+   "en": "Maximum Output Distance",
+   "ja": "送れる最大距離"
+  },
+  {
+   "en": "Maximum distance for your output ping",
+   "ja": "自分が打つピンの最大距離です"
+  },
+  {
+   "en": "Maximum Display Distance",
+   "ja": "表示する最大距離"
+  },
+  {
+   "en": "Maximum distance for displaying pings, value must be equal or greater than output distance",
+   "ja": "ピンを表示する最大距離です。送れる最大距離と同じか、それより大きくしてください"
+  },
+  {
+   "en": "Pinger Indicator",
+   "ja": "打った人の表示"
+  },
+  {
+   "en": "Render a text above the ping indicating who it belongs to",
+   "ja": "ピンの上に、誰のピンかを文字で表示します"
+  },
+  {
+   "en": "Distance Indicator",
+   "ja": "距離の表示"
+  },
+  {
+   "en": "Render a text above the ping indicating its distance from you",
+   "ja": "ピンの上に、自分からの距離を文字で表示します"
+  },
+  {
+   "en": "Distance Indicator Color",
+   "ja": "距離の文字の色"
+  },
+  {
+   "en": "Color of the distance indicator text",
+   "ja": "距離の文字の色です"
+  },
+  {
+   "en": "Sound Cue",
+   "ja": "効果音"
+  },
+  {
+   "en": "Play a sound when receiving a ping",
+   "ja": "ピンを受け取ったら音を鳴らします"
+  },
+  {
+   "en": "Nametag Ping Icon",
+   "ja": "名札のピンアイコン"
+  },
+  {
+   "en": "Show a ping icon on the nametag of party members whose pings you can see, dimmed when ignored in /ping",
+   "ja": "ピンが見えるパーティーメンバーの名札にピンアイコンを表示します。/ping で無視した人は暗く表示します"
+  },
+  {
+   "en": "Show Self Ping Icon",
+   "ja": "自分のピンアイコンを表示"
+  },
+  {
+   "en": "Shows the ping icon on your own nametag for yourself",
+   "ja": "自分の名札にもピンアイコンを表示します（自分にだけ見えます）"
+  },
+  {
+   "en": "/ping",
+   "ja": ""
+  },
+  {
+   "en": "Wynnmod Config",
+   "ja": "Wynnmod の設定"
+  },
+  {
+   "en": "Party ping is enabled.",
+   "ja": "パーティーピンはオンです。"
+  },
+  {
+   "en": "opens the party list, where you can see who else is using ping and ignore people. Settings are in",
+   "ja": "でパーティー一覧を開き、ほかに誰がピンを使っているかを見たり、人を無視したりできます。設定の場所:"
+  },
+  {
+   "en": "pinged",
+   "ja": "がピンを打ちました"
+  },
+  {
+   "en": "Click to copy coordinates",
+   "ja": "クリックで座標をコピー"
+  },
+  {
+   "en": "Copied coordinates to clipboard!",
+   "ja": "座標をクリップボードにコピーしました！"
+  },
+  {
+   "en": "Open Party Ping settings",
+   "ja": "パーティーピンの設定を開く"
+  },
+  {
+   "en": "Open the party list",
+   "ja": "パーティー一覧を開く"
+  },
+  {
+   "en": "Public Party",
+   "ja": "公開パーティー"
+  },
+  {
+   "en": "Sends automatic invitations when receiving direct messages \"!pme\" (Works on nicked players)\n⚠ Make sure you're the party leader!",
+   "ja": "個人メッセージで \"!pme\" を受け取ると、自動で招待を送ります（ニックネームのプレイヤーにも使えます）\n⚠ パーティーリーダーになっているか確かめてください！"
+  },
+  {
+   "en": "Your party is not public §f(§b/public_party§f)",
+   "ja": "パーティーは公開されていません §f(§b/public_party§f)"
+  },
+  {
+   "en": "Example Child Feature",
+   "ja": "子機能の例"
+  },
+  {
+   "en": "Example Description for a Feature",
+   "ja": "機能の説明の例"
+  },
+  {
+   "en": "Example Feature",
+   "ja": "機能の例"
+  },
+  {
+   "en": "Display Name",
+   "ja": "表示名"
+  },
+  {
+   "en": "Test Description",
+   "ja": "テストの説明"
+  },
+  {
+   "en": "Overlay Color",
+   "ja": "オーバーレイの色"
+  },
+  {
+   "en": "Test",
+   "ja": "テスト"
+  },
+  {
+   "en": "Blacksmith Repair Overlay",
+   "ja": "鍛冶屋の修理オーバーレイ"
+  },
+  {
+   "en": "Overlays for blacksmith repair menu",
+   "ja": "鍛冶屋の修理メニューにオーバーレイを表示します"
+  },
+  {
+   "en": "Durability Overlay",
+   "ja": "耐久値の表示"
+  },
+  {
+   "en": "Display text overlay of items' durability in %",
+   "ja": "アイテムの耐久値を % で表示します"
+  },
+  {
+   "en": "Durability Color Range",
+   "ja": "耐久値の色の範囲"
+  },
+  {
+   "en": "Color range for durability text overlay",
+   "ja": "耐久値の文字の色の範囲です"
+  },
+  {
+   "en": "Item Overlay",
+   "ja": "アイテムのオーバーレイ"
+  },
+  {
+   "en": "Item overlays for Wynncraft items",
+   "ja": "Wynncraft のアイテムにオーバーレイを表示します"
+  },
+  {
+   "en": "Hotbar",
+   "ja": "ホットバー"
+  },
+  {
+   "en": "Renders overlays for hotbar HUD",
+   "ja": "ホットバーにもオーバーレイを表示します"
+  },
+  {
+   "en": "Trade Market Only",
+   "ja": "トレードマーケットだけ"
+  },
+  {
+   "en": "Only renders overlays when in a Trade Market menu",
+   "ja": "トレードマーケットのメニューにいるときだけ、オーバーレイを表示します"
+  },
+  {
+   "en": "Item Name",
+   "ja": "アイテム名"
+  },
+  {
+   "en": "Renders item name overlays for Wynncraft items",
+   "ja": "Wynncraft のアイテムに名前を重ねて表示します"
+  },
+  {
+   "en": "Max Length",
+   "ja": "最大の長さ"
+  },
+  {
+   "en": "Maximum length before cutting off characters for rendering item name overlay",
+   "ja": "アイテム名の表示で、この長さを超えた文字を切ります"
+  },
+  {
+   "en": "Overall Tag",
+   "ja": "総合値のタグ"
+  },
+  {
+   "en": "Renders item overall percentage tag overlays for Wynncraft items",
+   "ja": "Wynncraft のアイテムに総合値（%）をタグで表示します"
+  },
+  {
+   "en": "Overall Background",
+   "ja": "総合値の背景"
+  },
+  {
+   "en": "Renders item overall percentage background color overlays for Wynncraft items",
+   "ja": "Wynncraft のアイテムの背景を、総合値に合った色にします"
+  },
+  {
+   "en": "Background Opacity",
+   "ja": "背景の不透明度"
+  },
+  {
+   "en": "Opacity for overall background, 0 - 255",
+   "ja": "総合値の背景の不透明度です（0 - 255）"
+  },
+  {
+   "en": "Overall Label",
+   "ja": "総合値のラベル"
+  },
+  {
+   "en": "Renders item overall percentage labels on the item's top right for Wynncraft items",
+   "ja": "Wynncraft のアイテムの右上に総合値を表示します"
+  },
+  {
+   "en": "Repair Notification",
+   "ja": "修理の通知"
+  },
+  {
+   "en": "Sends notification when crafted items or tools fall below the configured durability thresholds",
+   "ja": "手製アイテムや道具の耐久値が、設定した値を下回ったら知らせます"
+  },
+  {
+   "en": "Notifications",
+   "ja": "通知"
+  },
+  {
+   "en": "Chat Repair Notification",
+   "ja": "チャットで修理を通知"
+  },
+  {
+   "en": "Sends a chat notification",
+   "ja": "チャットで知らせます"
+  },
+  {
+   "en": "Audio Repair Notification",
+   "ja": "音で修理を通知"
+  },
+  {
+   "en": "Play a sound notification",
+   "ja": "音を鳴らして知らせます"
+  },
+  {
+   "en": "Overlay Repair Notification",
+   "ja": "画面で修理を通知"
+  },
+  {
+   "en": "Renders an overlay Notification",
+   "ja": "画面にオーバーレイで知らせます"
+  },
+  {
+   "en": "Repair Items!",
+   "ja": "アイテムを修理しよう！"
+  },
+  {
+   "en": "Duration of the overlay notification",
+   "ja": "画面の通知を表示しておく時間です"
+  },
+  {
+   "en": "Thresholds",
+   "ja": "通知の基準"
+  },
+  {
+   "en": "Crafted Durability",
+   "ja": "手製アイテムの耐久値"
+  },
+  {
+   "en": "Notifies you if a crafted item has a durability below the configurable threshold",
+   "ja": "手製アイテムの耐久値が、設定した値を下回ったら知らせます"
+  },
+  {
+   "en": "Crafted Durability Threshold",
+   "ja": "手製アイテムの基準値"
+  },
+  {
+   "en": "In percentage, the durability threshold for crafted items",
+   "ja": "手製アイテムの耐久値の基準です（%）"
+  },
+  {
+   "en": "Tool Durability",
+   "ja": "道具の耐久値"
+  },
+  {
+   "en": "Notifies you if a tool has a durability below the configurable threshold",
+   "ja": "道具の耐久値が、設定した値を下回ったら知らせます"
+  },
+  {
+   "en": "Tool Durability Threshold",
+   "ja": "道具の基準値"
+  },
+  {
+   "en": "In percentage, the durability threshold for tools",
+   "ja": "道具の耐久値の基準です（%）"
+  },
+  {
+   "en": "Triggers",
+   "ja": "確認のタイミング"
+  },
+  {
+   "en": "On triggered, compares your crafted items and tools with threshold rules and notifies you if needed",
+   "ja": "このタイミングで手製アイテムと道具を基準と比べ、必要なら知らせます"
+  },
+  {
+   "en": "Raid Ready Up Prompt",
+   "ja": "レイドの準備確認"
+  },
+  {
+   "en": "Scan inventory when your party is prompted to ready up for a raid",
+   "ja": "パーティーにレイドの準備確認が出たとき、インベントリを確認します"
+  },
+  {
+   "en": "Buff Room Entry",
+   "ja": "バフ部屋に入ったとき"
+  },
+  {
+   "en": "Scan inventory when you enter buff room",
+   "ja": "バフ部屋に入ったとき、インベントリを確認します"
+  },
+  {
+   "en": "Profession Bomb End",
+   "ja": "職業ボムの終了"
+  },
+  {
+   "en": "Scan inventory when a profession bomb in your world ends",
+   "ja": "いるワールドの職業ボムが終わったとき、インベントリを確認します"
+  },
+  {
+   "en": "Scheduler",
+   "ja": "定期確認"
+  },
+  {
+   "en": "Periodically scan inventory at the configured interval",
+   "ja": "設定した間隔で、インベントリを定期的に確認します"
+  },
+  {
+   "en": "Scheduler Interval",
+   "ja": "定期確認の間隔"
+  },
+  {
+   "en": "Interval between inventory scans when scheduler is enabled",
+   "ja": "定期確認がオンのときの、確認の間隔です"
+  },
+  {
+   "en": "Short Price",
+   "ja": "短い価格"
+  },
+  {
+   "en": "Only the amount of the largest currency group of the price",
+   "ja": "価格のうち、いちばん大きい通貨の単位の数だけを表示します"
+  },
+  {
+   "en": "Detailed Price",
+   "ja": "詳しい価格"
+  },
+  {
+   "en": "First and second largest currency group of the price",
+   "ja": "価格のうち、大きい通貨の単位を上から2つ表示します"
+  },
+  {
+   "en": "Full Price",
+   "ja": "全額"
+  },
+  {
+   "en": "Full price in emeralds",
+   "ja": "価格をすべてエメラルドで表示します"
+  },
+  {
+   "en": "Trade Market Price Overlay",
+   "ja": "トレードマーケットの価格表示"
+  },
+  {
+   "en": "Price overlay on items for Trade Market",
+   "ja": "トレードマーケットのアイテムに価格を重ねて表示します"
+  },
+  {
+   "en": "Override Item Overlay",
+   "ja": "ほかの表示を上書き"
+  },
+  {
+   "en": "Cancels other item text overlay and only render the price",
+   "ja": "アイテムのほかの文字表示を消して、価格だけを表示します"
+  },
+  {
+   "en": "Style",
+   "ja": "スタイル"
+  },
+  {
+   "en": "Style of displaying the price overlay",
+   "ja": "価格の表示のしかたです"
+  },
+  {
+   "en": "Price Threshold",
+   "ja": "表示する最低価格"
+  },
+  {
+   "en": "Minimum cost of an item for the item price overlay to render",
+   "ja": "この価格以上のアイテムにだけ価格を表示します"
+  },
+  {
+   "en": "None",
+   "ja": "なし"
+  },
+  {
+   "en": "Do not decorate tooltip",
+   "ja": "ツールチップを変えません"
+  },
+  {
+   "en": "Roll Percentage",
+   "ja": "識別値の割合"
+  },
+  {
+   "en": "Display the percentage of the rolls according to Min & Max value",
+   "ja": "最小値と最大値から見た、識別値の割合を表示します"
+  },
+  {
+   "en": "Min & Max Values",
+   "ja": "最小値と最大値"
+  },
+  {
+   "en": "Show minimum and maximum values for each stat",
+   "ja": "ステータスごとに最小値と最大値を表示します"
+  },
+  {
+   "en": "Roll Chances",
+   "ja": "リロールの確率"
+  },
+  {
+   "en": "Show chances to increase and decrease this stat upon rerolling, and the chance for rolling perfect\nScroll while holding keybind to select an amplifier modification",
+   "ja": "リロールでこのステータスが上がる確率・下がる確率と、最大値になる確率を表示します\nキーを押しながらスクロールすると、アンプリファイアーの段階を選べます"
+  },
+  {
+   "en": "True Roll Range",
+   "ja": "実際の値の範囲"
+  },
+  {
+   "en": "Show the range of true rolls for this stat",
+   "ja": "このステータスが実際に取りうる値の範囲を表示します"
+  },
+  {
+   "en": "Item Weights",
+   "ja": "アイテムの重み付け"
+  },
+  {
+   "en": "Display the item weights\nChoose weighting preference in Wynncraft Item\nScroll while holding keybind to select scales",
+   "ja": "アイテムの重み付けの評価を表示します\n重み付けの好みは「Wynncraft のアイテム」で選びます\nキーを押しながらスクロールすると、評価の基準を選べます"
+  },
+  {
+   "en": "Decorate Item Tooltip",
+   "ja": "ツールチップを飾る"
+  },
+  {
+   "en": "Modifies tooltips of Wynncraft items to reorder stats, show stats & overall percentage and more\nStyle customizable via parent configuration \"Wynncraft Item\"\nInformation to display while holding certain keybinds can be customized below",
+   "ja": "Wynncraft のアイテムのツールチップを変え、ステータスの並べ替えや、ステータスと総合値の表示などをします\nスタイルは親の設定「Wynncraft のアイテム」で変えられます\n特定のキーを押している間に出す情報は、下で決められます"
+  },
+  {
+   "en": "Gear",
+   "ja": "装備"
+  },
+  {
+   "en": "Decorate Gear",
+   "ja": "装備を飾る"
+  },
+  {
+   "en": "Modified gear tooltip, style customizable via parent configuration \"Wynncraft Item\"",
+   "ja": "装備のツールチップを変えます。スタイルは親の設定「Wynncraft のアイテム」で変えられます"
+  },
+  {
+   "en": "Gear - Keybind Options",
+   "ja": "装備 - キーごとの表示"
+  },
+  {
+   "en": "Default",
+   "ja": "通常"
+  },
+  {
+   "en": "Information to show when no additional keybinds are pressed",
+   "ja": "ほかのキーを押していないときに出す情報です"
+  },
+  {
+   "en": "Shift",
+   "ja": ""
+  },
+  {
+   "en": "Information to show when holding Shift",
+   "ja": "Shift を押している間に出す情報です"
+  },
+  {
+   "en": "Ctrl",
+   "ja": ""
+  },
+  {
+   "en": "Information to show when holding Ctrl",
+   "ja": "Ctrl を押している間に出す情報です"
+  },
+  {
+   "en": "Shift + Ctrl",
+   "ja": ""
+  },
+  {
+   "en": "Information to show when holding Shift & Ctrl",
+   "ja": "Shift と Ctrl を押している間に出す情報です"
+  },
+  {
+   "en": "Miscellaneous",
+   "ja": "その他"
+  },
+  {
+   "en": "Materials Mount Stats",
+   "ja": "素材のマウント能力"
+  },
+  {
+   "en": "Add mount stats that the material increases to the tooltip",
+   "ja": "素材で上がるマウントの能力を、ツールチップに追加します"
+  },
+  {
+   "en": "Hierarchy (95)",
+   "ja": "段階 (95)"
+  },
+  {
+   "en": "Blue threshold at 95%",
+   "ja": "95% から青"
+  },
+  {
+   "en": "Hierarchy (96)",
+   "ja": "段階 (96)"
+  },
+  {
+   "en": "Blue threshold at 96%",
+   "ja": "96% から青"
+  },
+  {
+   "en": "Lerp",
+   "ja": "グラデーション"
+  },
+  {
+   "en": "Faded",
+   "ja": "淡い"
+  },
+  {
+   "en": "Faded version of Lerp",
+   "ja": "グラデーションを淡くしたもの"
+  },
+  {
+   "en": "Custom",
+   "ja": "カスタム"
+  },
+  {
+   "en": "Modify custom color via setting below",
+   "ja": "下の設定で好きな色にします"
+  },
+  {
+   "en": "Legacy",
+   "ja": "旧式"
+  },
+  {
+   "en": "Wynncraft",
+   "ja": ""
+  },
+  {
+   "en": "Only Percentage",
+   "ja": "割合だけ"
+  },
+  {
+   "en": "Truncate overflow only when displaying stat percentage tags",
+   "ja": "ステータスの割合のタグを表示するときだけ、はみ出した部分を切ります"
+  },
+  {
+   "en": "Disabled",
+   "ja": "オフ"
+  },
+  {
+   "en": "Wynncraft Item",
+   "ja": "Wynncraft のアイテム"
+  },
+  {
+   "en": "Settings for Wynncraft items utilities and display style\nEnable child feature \"Item Statistic Tooltip\" to modify in game item tooltips",
+   "ja": "Wynncraft のアイテムの便利機能と表示スタイルの設定です\nゲーム内のツールチップを変えるには、子機能「Item Statistic Tooltip」をオンにします"
+  },
+  {
+   "en": "Utilities",
+   "ja": "便利機能"
+  },
+  {
+   "en": "Item Page Scrolling",
+   "ja": "アイテムのページ送り"
+  },
+  {
+   "en": "Using the scroll wheel will cycle through item tabs while hovering over a Wynncraft item",
+   "ja": "Wynncraft のアイテムにカーソルを合わせてホイールを回すと、アイテムのタブを切り替えます"
+  },
+  {
+   "en": "Enable in Bank",
+   "ja": "銀行でも使う"
+  },
+  {
+   "en": "Enable/Disable this feature while in the Bank menu",
+   "ja": "銀行のメニューでこの機能を使うかどうかを決めます"
+  },
+  {
+   "en": "Enable in Trade Market",
+   "ja": "トレードマーケットでも使う"
+  },
+  {
+   "en": "Enable/Disable this feature while in the Trade Market menu",
+   "ja": "トレードマーケットのメニューでこの機能を使うかどうかを決めます"
+  },
+  {
+   "en": "Stats Style",
+   "ja": "ステータスのスタイル"
+  },
+  {
+   "en": "Stat Order",
+   "ja": "ステータスの順番"
+  },
+  {
+   "en": "Style for the ordering of item stats and identifications",
+   "ja": "ステータスと識別値の並べ方です"
+  },
+  {
+   "en": "ID Percentage Precision",
+   "ja": "識別値の割合の桁数"
+  },
+  {
+   "en": "Precision of identification and overall percentage (Decimal Places)",
+   "ja": "識別値と総合値の割合を、小数点以下何桁まで出すかです"
+  },
+  {
+   "en": "ID Percentage Color Style",
+   "ja": "識別値の割合の色"
+  },
+  {
+   "en": "Custom Color",
+   "ja": "カスタムの色"
+  },
+  {
+   "en": "Set \"ID Percentage Color Style\" to \"Custom\" to use this color",
+   "ja": "この色を使うには「識別値の割合の色」を「カスタム」にします"
+  },
+  {
+   "en": "Perfect Item",
+   "ja": "完璧なアイテム"
+  },
+  {
+   "en": "Label item with 100% overall percentage as Perfect",
+   "ja": "総合値が 100% のアイテムに「Perfect」の印を付けます"
+  },
+  {
+   "en": "Defective Item",
+   "ja": "欠陥品"
+  },
+  {
+   "en": "Label item with 0% overall percentage as Defective",
+   "ja": "総合値が 0% のアイテムに「Defective」の印を付けます"
+  },
+  {
+   "en": "Nori",
+   "ja": ""
+  },
+  {
+   "en": "Display Nori weight info in tooltip",
+   "ja": "Nori の重み付けの情報をツールチップに表示します"
+  },
+  {
+   "en": "Wynnpool",
+   "ja": ""
+  },
+  {
+   "en": "Display Wynnpool weight info in tooltip",
+   "ja": "Wynnpool の重み付けの情報をツールチップに表示します"
+  },
+  {
+   "en": "Tooltip Style",
+   "ja": "ツールチップのスタイル"
+  },
+  {
+   "en": "Legacy Tooltip",
+   "ja": "旧式のツールチップ"
+  },
+  {
+   "en": "Old item tooltip style",
+   "ja": "以前のアイテムのツールチップのスタイルです"
+  },
+  {
+   "en": "Add an overall roll percentage tag next to the item name, color and precision configurable in \"Wynncraft Item\"",
+   "ja": "アイテム名の横に、全体のロールの割合（%）のタグを付けます。色と小数の桁は「Wynncraft Item」で変えられます"
+  },
+  {
+   "en": "Alternate Reroll Icon",
+   "ja": "別のリロールアイコン"
+  },
+  {
+   "en": "Use an alternate style for the ID and Shiny Tracker reroll icon",
+   "ja": "ID とシャイニートラッカーのリロールアイコンを、別の見た目にします"
+  },
+  {
+   "en": "Hide Gear Icon",
+   "ja": "装備のアイコンを隠す"
+  },
+  {
+   "en": "Hide the gear's icon in the item name",
+   "ja": "アイテム名の中にある装備のアイコンを隠します"
+  },
+  {
+   "en": "Text Line Requirements",
+   "ja": "必要値を文字で表示"
+  },
+  {
+   "en": "Replace skill icon requirements to text lines",
+   "ja": "スキルのアイコンで表す必要値を、文字の行に置き換えます"
+  },
+  {
+   "en": "Stat Percentage Tags",
+   "ja": "ステータスの割合タグ"
+  },
+  {
+   "en": "While displaying stat percentages\nReplace stat wheels with roll percentage tags\nAppend percentage tags after stat name for Legacy Tooltip",
+   "ja": "ステータスの割合を表示しているとき\nステータスの円の表示を、ロールの割合のタグに置き換えます\n旧ツールチップでは、ステータス名の後ろに割合のタグを付けます"
+  },
+  {
+   "en": "Show Stars",
+   "ja": "星を表示"
+  },
+  {
+   "en": "Display stars on beneficial stats, when applicable",
+   "ja": "当てはまるときは、有利なステータスに星を表示します"
+  },
+  {
+   "en": "Truncate Overflow",
+   "ja": "はみ出しを省略"
+  },
+  {
+   "en": "Truncate stat name if the stat line is too wide after modification",
+   "ja": "書き換えたあとで行が長すぎるときは、ステータス名を省略します"
+  },
+  {
+   "en": "Style for the identification percentage color",
+   "ja": "識別値の割合の色の付け方"
+  },
+  {
+   "en": "Current Style:",
+   "ja": "今の見た目:"
+  },
+  {
+   "en": "Chat: Pages",
+   "ja": "チャット: ページごと"
+  },
+  {
+   "en": "Prints tree pages in chat",
+   "ja": "ツリーをページごとにチャットに出します"
+  },
+  {
+   "en": "Chat: Full",
+   "ja": "チャット: 全部"
+  },
+  {
+   "en": "Prints full tree in chat",
+   "ja": "ツリー全体をチャットに出します"
+  },
+  {
+   "en": "Opens a GUI",
+   "ja": "画面を開きます"
+  },
+  {
+   "en": "Ability Tree Command",
+   "ja": "アビリティツリーのコマンド"
+  },
+  {
+   "en": "Ability Tree can be displayed by clicking on level badge of Raid Info & Statistic command and Skill Point component of Statistic command",
+   "ja": "レイド情報と統計コマンドのレベル表示や、統計コマンドのスキルポイントの欄をクリックすると、アビリティツリーを表示できます"
+  },
+  {
+   "en": "Display Style",
+   "ja": "表示のしかた"
+  },
+  {
+   "en": "Displaying style of ability tree",
+   "ja": "アビリティツリーの表示のしかた"
+  },
+  {
+   "en": "Spell Cast Sound Cue",
+   "ja": "スペル発動の効果音"
+  },
+  {
+   "en": "Play a sound cue when casting a spell\nThis used to be a vanilla Wynncraft feature which was removed in Fruma update",
+   "ja": "スペルを発動したときに効果音を鳴らします\n以前は Wynncraft にあった機能で、フルーマのアップデートでなくなりました"
+  },
+  {
+   "en": "Status Effect Tracker (Test)",
+   "ja": "状態効果トラッカー（テスト）"
+  },
+  {
+   "en": "Track any status effect cooldown from the tab list by exact name",
+   "ja": "タブリストにある状態効果のクールダウンを、正確な名前で指定して追跡します"
+  },
+  {
+   "en": "Ability Name",
+   "ja": "アビリティ名"
+  },
+  {
+   "en": "Exact name to track (case-sensitive, must match tab list).",
+   "ja": "追跡する正確な名前（大文字と小文字を区別します。タブリストと同じにしてください）。"
+  },
+  {
+   "en": "Status Effect Overlay",
+   "ja": "状態効果オーバーレイ"
+  },
+  {
+   "en": "Shows the cooldown of the tracked status effect.",
+   "ja": "追跡している状態効果のクールダウンを表示します。"
+  },
+  {
+   "en": "Wynnmod Leaderboards",
+   "ja": "Wynnmod ランキング"
+  },
+  {
+   "en": "Wynnmod Leaderboards Menu",
+   "ja": "Wynnmod ランキングのメニュー"
+  },
+  {
+   "en": "Lootrun Beacons Overlay",
+   "ja": "ルートランのビーコンオーバーレイ"
+  },
+  {
+   "en": "⚠ Important Note\n§7Make sure /toggle beacon is §f§n§lON",
+   "ja": "⚠ 大事な注意\n§7/toggle beacon を必ず §f§n§lオンにしてください"
+  },
+  {
+   "en": "Overlay Scale",
+   "ja": "オーバーレイの大きさ"
+  },
+  {
+   "en": "Hide Vanilla Beacons",
+   "ja": "元のビーコンを隠す"
+  },
+  {
+   "en": "May take a challenge or /class & rejoin to take effect after toggling",
+   "ja": "切り替えたあと、反映にはチャレンジを1つ進めるか、/class で入り直す必要があるかもしれません"
+  },
+  {
+   "en": "All",
+   "ja": "すべて"
+  },
+  {
+   "en": "Display counts for all beacons",
+   "ja": "すべてのビーコンの数を表示します"
+  },
+  {
+   "en": "Taken",
+   "ja": "取ったもの"
+  },
+  {
+   "en": "Display counts for only beacons you've taken",
+   "ja": "取ったビーコンだけ、数を表示します"
+  },
+  {
+   "en": "Limited",
+   "ja": "回数制限あり"
+  },
+  {
+   "en": "Display counts for only limited beacons",
+   "ja": "回数制限のあるビーコンだけ、数を表示します"
+  },
+  {
+   "en": "Informative",
+   "ja": "情報あり"
+  },
+  {
+   "en": "Display counts for only beacons that give extra information",
+   "ja": "追加の情報がわかるビーコンだけ、数を表示します"
+  },
+  {
+   "en": "Useful",
+   "ja": "役立つもの"
+  },
+  {
+   "en": "Display counts for beacons from both the Limited and Informative settings",
+   "ja": "「回数制限あり」と「情報あり」の両方のビーコンの数を表示します"
+  },
+  {
+   "en": "Advanced",
+   "ja": "詳しく"
+  },
+  {
+   "en": "Show the active curse count and all enemy modifiers",
+   "ja": "かかっている呪いの数と、敵の補正をすべて表示します"
+  },
+  {
+   "en": "Basic",
+   "ja": "かんたん"
+  },
+  {
+   "en": "Show the active curse count and enemy EHP modifier",
+   "ja": "かかっている呪いの数と、敵の実質体力（EHP）の補正を表示します"
+  },
+  {
+   "en": "Combined",
+   "ja": "まとめる"
+  },
+  {
+   "en": "Have all lootrun information combined into one overlay",
+   "ja": "ルートランの情報を1つのオーバーレイにまとめます"
+  },
+  {
+   "en": "Separate",
+   "ja": "分ける"
+  },
+  {
+   "en": "Separate lootrun information into several smaller overlays",
+   "ja": "ルートランの情報を、いくつかの小さなオーバーレイに分けます"
+  },
+  {
+   "en": "Lootrun Overlays",
+   "ja": "ルートランのオーバーレイ"
+  },
+  {
+   "en": "HUD Overlays that display various statistics during a lootrun\n\n§f⚠ Important Note\n§7Make sure /toggle beacon is §f§n§lON",
+   "ja": "ルートラン中のいろいろな統計を表示する HUD オーバーレイ\n\n§f⚠ 大事な注意\n§7/toggle beacon を必ず §f§n§lオンにしてください"
+  },
+  {
+   "en": "Overlay Configuration",
+   "ja": "オーバーレイの設定"
+  },
+  {
+   "en": "Lootrun Overlay Type",
+   "ja": "ルートランオーバーレイの種類"
+  },
+  {
+   "en": "How to organize the lootrun overlay",
+   "ja": "ルートランのオーバーレイの分け方"
+  },
+  {
+   "en": "Display Overall Info",
+   "ja": "全体の情報を表示"
+  },
+  {
+   "en": "Display overall information about the lootrun in the overlay",
+   "ja": "ルートランの全体の情報をオーバーレイに表示します"
+  },
+  {
+   "en": "Display Taken Beacons",
+   "ja": "取ったビーコンを表示"
+  },
+  {
+   "en": "Display what beacons you've taken, and relevant info about them",
+   "ja": "取ったビーコンと、それに関わる情報を表示します"
+  },
+  {
+   "en": "Display Beacon Offers",
+   "ja": "ビーコンの候補を表示"
+  },
+  {
+   "en": "Display what beacons you're currently being offered",
+   "ja": "今出ているビーコンの候補を表示します"
+  },
+  {
+   "en": "Display Missions and Trials",
+   "ja": "ミッションとトライアルを表示"
+  },
+  {
+   "en": "Display your current and completed missions and trials",
+   "ja": "今のミッション・トライアルと、達成したものを表示します"
+  },
+  {
+   "en": "Display Curse Info",
+   "ja": "呪いの情報を表示"
+  },
+  {
+   "en": "Display information about active curses and enemy modifiers",
+   "ja": "かかっている呪いと、敵の補正の情報を表示します"
+  },
+  {
+   "en": "Curse Overlay Style",
+   "ja": "呪いオーバーレイの表示"
+  },
+  {
+   "en": "Amount of info in the curse overlay",
+   "ja": "呪いオーバーレイに出す情報の量"
+  },
+  {
+   "en": "Beacon Counter Preset",
+   "ja": "ビーコン数の表示セット"
+  },
+  {
+   "en": "Choose which beacons should be displayed in the Taken Beacons overlay",
+   "ja": "「取ったビーコン」オーバーレイにどのビーコンを表示するか選びます"
+  },
+  {
+   "en": "Lootrun Overlay",
+   "ja": "ルートランオーバーレイ"
+  },
+  {
+   "en": "Lootrun Info Overlay",
+   "ja": "ルートランの情報オーバーレイ"
+  },
+  {
+   "en": "Display overall information about your active lootrun",
+   "ja": "進行中のルートランの全体の情報を表示します"
+  },
+  {
+   "en": "Lootrun Beacon Overlay",
+   "ja": "ルートランのビーコンオーバーレイ"
+  },
+  {
+   "en": "Display what beacons you've taken, and relevant information about them",
+   "ja": "取ったビーコンと、それに関わる情報を表示します"
+  },
+  {
+   "en": "Lootrun Beacon Offer Overlay",
+   "ja": "ルートランのビーコン候補オーバーレイ"
+  },
+  {
+   "en": "Display your current beacon offers",
+   "ja": "今のビーコンの候補を表示します"
+  },
+  {
+   "en": "Lootrun Mission/Trial Overlay",
+   "ja": "ルートランのミッション/トライアルオーバーレイ"
+  },
+  {
+   "en": "Lootrun Curse Overlay",
+   "ja": "ルートランの呪いオーバーレイ"
+  },
+  {
+   "en": "Obscured Beacon Warning",
+   "ja": "隠れビーコンの警告"
+  },
+  {
+   "en": "Send a notification in when taking an obscured beacon, reminding the user that the lootrun overlay will likely desync",
+   "ja": "隠れビーコンを取ったときに、ルートランのオーバーレイがずれやすいことを知らせる通知を出します"
+  },
+  {
+   "en": "Click to disable this warning",
+   "ja": "クリックでこの警告をオフにします"
+  },
+  {
+   "en": "Warning: §fSince you have taken an",
+   "ja": "警告: §f取ったのが"
+  },
+  {
+   "en": "Obscured",
+   "ja": "隠れ"
+  },
+  {
+   "en": "beacon,",
+   "ja": "ビーコンなので、"
+  },
+  {
+   "en": "the lootrun overlay will likely desync.",
+   "ja": "ルートランのオーバーレイがずれる可能性が高いです。"
+  },
+  {
+   "en": "Turned off obscured beacon warnings",
+   "ja": "隠れビーコンの警告をオフにしました"
+  },
+  {
+   "en": "Re-enable them in the Lootrun Overlays config",
+   "ja": "「ルートランのオーバーレイ」の設定で、またオンにできます"
+  },
+  {
+   "en": "Lootrun Reward Statistics Tracker",
+   "ja": "ルートラン報酬の統計トラッカー"
+  },
+  {
+   "en": "Tracks reward rolls, pulls and major rewards",
+   "ja": "報酬のリロール、プル、大きな報酬を記録します"
+  },
+  {
+   "en": "Lootrun Reward Statistics Overlay",
+   "ja": "ルートラン報酬の統計オーバーレイ"
+  },
+  {
+   "en": "While near a lootrun camp, display reward statistics of that camp",
+   "ja": "ルートランキャンプの近くにいるとき、そのキャンプの報酬の統計を表示します"
+  },
+  {
+   "en": "Statistics",
+   "ja": "統計"
+  },
+  {
+   "en": "View",
+   "ja": "見る"
+  },
+  {
+   "en": "Lootrun Reward Statistics",
+   "ja": "ルートラン報酬の統計"
+  },
+  {
+   "en": "Lootrun Warnings",
+   "ja": "ルートランの警告"
+  },
+  {
+   "en": "Warnings for lootrun",
+   "ja": "ルートラン用の警告"
+  },
+  {
+   "en": "Timer Warning",
+   "ja": "タイマーの警告"
+  },
+  {
+   "en": "Activation Time",
+   "ja": "警告を出す時間"
+  },
+  {
+   "en": "Amount of time left on timer to display warning",
+   "ja": "タイマーの残りがこの時間になったら警告を出します"
+  },
+  {
+   "en": "Timer Warning Overlay",
+   "ja": "タイマー警告オーバーレイ"
+  },
+  {
+   "en": "Render a warning if you pass below the Activation Time on the timer (also triggers if you re-enter a lootrun and have less time than the Activation Time)",
+   "ja": "タイマーの残りが「警告を出す時間」を下回ったら警告を表示します（ルートランに入り直したとき、残りが「警告を出す時間」より少なくても出ます）"
+  },
+  {
+   "en": "Warning! §6Only §c2:00 §6Left!",
+   "ja": "警告！ §6残り §c2:00 §6だけ！"
+  },
+  {
+   "en": "Timer Warning Duration",
+   "ja": "タイマー警告の表示時間"
+  },
+  {
+   "en": "How long the warning should stay on screen",
+   "ja": "警告を画面に出しておく時間"
+  },
+  {
+   "en": "Timer Warning Sound",
+   "ja": "タイマー警告の音"
+  },
+  {
+   "en": "Play a sound effect when the warning is triggered",
+   "ja": "警告が出たときに効果音を鳴らします"
+  },
+  {
+   "en": "Challenge Warning",
+   "ja": "チャレンジの警告"
+  },
+  {
+   "en": "Challenge Threshold",
+   "ja": "チャレンジの残り数"
+  },
+  {
+   "en": "Amount of challenges left in lootrun needed to start displaying warnings upon challenge completion",
+   "ja": "ルートランの残りチャレンジ数がこの数になったら、チャレンジを達成するたびに警告を出します"
+  },
+  {
+   "en": "Challenge Warning Overlay",
+   "ja": "チャレンジ警告オーバーレイ"
+  },
+  {
+   "en": "Render a warning if, after you complete a challenge, you are below the threshold (also triggers if you re-enter a lootrun)",
+   "ja": "チャレンジを達成したあと、残りが設定した数を下回っていたら警告を表示します（ルートランに入り直したときも出ます）"
+  },
+  {
+   "en": "Warning! §6Only §c5 §6Challenges Left!",
+   "ja": "警告！ §6チャレンジ残り §c5 §6回だけ！"
+  },
+  {
+   "en": "Challenge Warning Duration",
+   "ja": "チャレンジ警告の表示時間"
+  },
+  {
+   "en": "Disguised Tag",
+   "ja": "変装タグ"
+  },
+  {
+   "en": "Modifications for disguised player nametag, inherits features from Player Nametag",
+   "ja": "変装したプレイヤーの名札を変えます。「プレイヤーの名札」の機能を引き継ぎます"
+  },
+  {
+   "en": "Hide Disguised Tag",
+   "ja": "変装タグを隠す"
+  },
+  {
+   "en": "Hide the suffix tag of disguised players' nametag",
+   "ja": "変装したプレイヤーの名札の後ろに付くタグを隠します"
+  },
+  {
+   "en": "Disguised Tag Content",
+   "ja": "変装タグの中身"
+  },
+  {
+   "en": "Customize the content of disguised tag",
+   "ja": "変装タグの中身を変えます"
+  },
+  {
+   "en": "Rank Badge",
+   "ja": "ランクバッジ"
+  },
+  {
+   "en": "Color Only",
+   "ja": "色だけ"
+  },
+  {
+   "en": "Player Nametag",
+   "ja": "プレイヤーの名札"
+  },
+  {
+   "en": "Modifications for player nametag",
+   "ja": "プレイヤーの名札を変えます"
+  },
+  {
+   "en": "Wynncraft Rank",
+   "ja": "Wynncraft のランク"
+  },
+  {
+   "en": "Shows players' Wynncraft ranks on their name tags",
+   "ja": "プレイヤーの名札に Wynncraft のランクを表示します"
+  },
+  {
+   "en": "Rank Display Style",
+   "ja": "ランクの表示のしかた"
+  },
+  {
+   "en": "Style of the rank nametag",
+   "ja": "名札のランクの見た目"
+  },
+  {
+   "en": "Stylized PVP Tag",
+   "ja": "PVP タグの見た目"
+  },
+  {
+   "en": "Changes the PVP tag style",
+   "ja": "PVP タグの見た目を変えます"
+  },
+  {
+   "en": "PVP Tag content",
+   "ja": "PVP タグの中身"
+  },
+  {
+   "en": "String content of the PVP tag",
+   "ja": "PVP タグに出す文字"
+  },
+  {
+   "en": "Show Self Nametag",
+   "ja": "自分の名札を表示"
+  },
+  {
+   "en": "Shows your own nametag while in third-person view",
+   "ja": "三人称視点のとき、自分の名札を表示します"
+  },
+  {
+   "en": "Hide Self Wynnmod Star",
+   "ja": "自分の Wynnmod の星を隠す"
+  },
+  {
+   "en": "Hides the wynnmod star on your own nametag for yourself",
+   "ja": "自分の名札にある Wynnmod の星を、自分の画面でだけ隠します"
+  },
+  {
+   "en": "Player Titles",
+   "ja": "プレイヤーの称号"
+  },
+  {
+   "en": "Wynnmod cosmetic: custom player titles render beneath nametags. Equip yours via /wynnmod cosmetics -> Player Title",
+   "ja": "Wynnmod の見た目アイテム: 名札の下に好きな称号を表示します。/wynnmod cosmetics -> プレイヤーの称号 から付けられます"
+  },
+  {
+   "en": "Title Scale",
+   "ja": "称号の大きさ"
+  },
+  {
+   "en": "Scale for Player Titles",
+   "ja": "プレイヤーの称号の大きさ"
+  },
+  {
+   "en": "Minecraft Session",
+   "ja": "Minecraft の起動ごと"
+  },
+  {
+   "en": "Resets on minecraft launch",
+   "ja": "Minecraft を起動するとリセットします"
+  },
+  {
+   "en": "Inactivity",
+   "ja": "放置"
+  },
+  {
+   "en": "Resets after a configurable amount of time of not gathering a node",
+   "ja": "ノードを採集しない時間が設定した長さになるとリセットします"
+  },
+  {
+   "en": "Daily",
+   "ja": "毎日"
+  },
+  {
+   "en": "Resets at a configurable time daily",
+   "ja": "毎日、設定した時刻にリセットします"
+  },
+  {
+   "en": "Do not reset automatically",
+   "ja": "自動でリセットしない"
+  },
+  {
+   "en": "Gathering Session",
+   "ja": "採集セッション"
+  },
+  {
+   "en": "Display various gathering statistics for your current session\n\n§f⚠ Important Note\n§7If character profession data is hidden on your Wynncraft API, you will need to\npaste an API key into the §fAccess Token§7 field in the §fWynncraft API§7 feature config\n\nIf Wynnmod is unable to retrieve your character profession data,\nthe XP and Level lines in the Session overlay will be omitted",
+   "ja": "今のセッションの採集の統計をいろいろ表示します\n\n§f⚠ 大事な注意\n§7Wynncraft API でキャラクターの職業データを非公開にしている場合は、\n§fWynncraft API§7 機能の設定で §fアクセストークン§7 欄に API キーを貼る必要があります\n\nWynnmod がキャラクターの職業データを取れないときは、\nセッションオーバーレイの経験値とレベルの行は出ません"
+  },
+  {
+   "en": "Gathering Session Data",
+   "ja": "採集セッションのデータ"
+  },
+  {
+   "en": "Reset Session",
+   "ja": "セッションをリセット"
+  },
+  {
+   "en": "Reset Gathering Session",
+   "ja": "採集セッションをリセット"
+  },
+  {
+   "en": "Click the button to reset your gathering session\nResetting gathering session does not affect overall data",
+   "ja": "ボタンを押すと採集セッションをリセットします\n採集セッションをリセットしても、全体のデータには影響しません"
+  },
+  {
+   "en": "Auto Reset",
+   "ja": "自動リセット"
+  },
+  {
+   "en": "When should the session data reset",
+   "ja": "セッションのデータをいつリセットするか"
+  },
+  {
+   "en": "Inactive Threshold",
+   "ja": "放置の時間"
+  },
+  {
+   "en": "Duration without gathering nodes collected required to reset your session",
+   "ja": "採集ノードを集めないままこの時間がたつと、セッションをリセットします"
+  },
+  {
+   "en": "Daily Time",
+   "ja": "毎日の時刻"
+  },
+  {
+   "en": "Which time of the day should the session reset",
+   "ja": "毎日何時にセッションをリセットするか"
+  },
+  {
+   "en": "Overlay",
+   "ja": "オーバーレイ"
+  },
+  {
+   "en": "Gathering Session Overlay",
+   "ja": "採集セッションオーバーレイ"
+  },
+  {
+   "en": "Show Reset Timer",
+   "ja": "リセットまでの時間を表示"
+  },
+  {
+   "en": "Displays how long until next reset",
+   "ja": "次のリセットまでの時間を表示します"
+  },
+  {
+   "en": "Hide Zeros",
+   "ja": "0 を隠す"
+  },
+  {
+   "en": "Hide values in session overlay that are zero",
+   "ja": "セッションオーバーレイで、値が 0 のものを隠します"
+  },
+  {
+   "en": "Color theme of the Session overlay",
+   "ja": "セッションオーバーレイの色のテーマ"
+  },
+  {
+   "en": "Always Active",
+   "ja": "いつも表示"
+  },
+  {
+   "en": "Gathering overlays are always displayed",
+   "ja": "採集オーバーレイをいつも表示します"
+  },
+  {
+   "en": "Tool in Inventory",
+   "ja": "インベントリに道具"
+  },
+  {
+   "en": "Gathering overlays only show when a gathering tool is in your inventory",
+   "ja": "インベントリに採集道具があるときだけ、採集オーバーレイを表示します"
+  },
+  {
+   "en": "Holding Tool",
+   "ja": "道具を持っているとき"
+  },
+  {
+   "en": "Gathering overlays only show when you are holding a gathering tool",
+   "ja": "採集道具を手に持っているときだけ、採集オーバーレイを表示します"
+  },
+  {
+   "en": "Bomb Active",
+   "ja": "ボム発動中"
+  },
+  {
+   "en": "Gathering overlays only show when you're on a world with a Profession bomb active",
+   "ja": "職業ボムが発動中のワールドにいるときだけ、採集オーバーレイを表示します"
+  },
+  {
+   "en": "Time Since Last Node",
+   "ja": "最後の採集から"
+  },
+  {
+   "en": "Gathering overlays only show for a configurable amount of time after gathering a node",
+   "ja": "ノードを採集してから設定した時間のあいだだけ、採集オーバーレイを表示します"
+  },
+  {
+   "en": "Gathering Statistics Tracker",
+   "ja": "採集の統計トラッカー"
+  },
+  {
+   "en": "Tracks your gathering statistics",
+   "ja": "採集の統計を記録します"
+  },
+  {
+   "en": "Gathering Overlay Display Type",
+   "ja": "採集オーバーレイの表示条件"
+  },
+  {
+   "en": "When to display the gathering overlays",
+   "ja": "採集オーバーレイをいつ表示するか"
+  },
+  {
+   "en": "How long the gathering overlays should be displayed after gathering a node",
+   "ja": "ノードを採集したあと、採集オーバーレイを表示しておく時間"
+  },
+  {
+   "en": "Tracker Timer Strictness",
+   "ja": "トラッカーのタイマーの厳しさ"
+  },
+  {
+   "en": "How long after you gather a node should that gathering type stop accumulating time spent gathering",
+   "ja": "ノードを採集してからどれだけたったら、その種類の採集時間を数えるのをやめるか"
+  },
+  {
+   "en": "General Gathering Statistics",
+   "ja": "採集の統計（全般）"
+  },
+  {
+   "en": "Gathering Material Statistics",
+   "ja": "採集素材の統計"
+  },
+  {
+   "en": "Display Colors",
+   "ja": "色を付けて表示"
+  },
+  {
+   "en": "Gathering Stats Overlays",
+   "ja": "採集の統計オーバーレイ"
+  },
+  {
+   "en": "Display various statistics about your all-time gathering data\n\n§f⚠ Important Note\n§7If character profession data is hidden on your Wynncraft API, you will need to\npaste an API key into the §fAccess Token§7 field in the §fWynncraft API§7 feature config\n\nIf Wynnmod is unable to retrieve your character profession data,\nthe XP and Level lines in the Gathering Overview overlay will be omitted",
+   "ja": "これまでの採集データのいろいろな統計を表示します\n\n§f⚠ 大事な注意\n§7Wynncraft API でキャラクターの職業データを非公開にしている場合は、\n§fWynncraft API§7 機能の設定で §fアクセストークン§7 欄に API キーを貼る必要があります\n\nWynnmod がキャラクターの職業データを取れないときは、\n採集の概要オーバーレイの経験値とレベルの行は出ません"
+  },
+  {
+   "en": "Gathering Overview Overlay",
+   "ja": "採集の概要オーバーレイ"
+  },
+  {
+   "en": "Predictions",
+   "ja": "予測"
+  },
+  {
+   "en": "Display predictions in Gathering Overview Overlay",
+   "ja": "採集の概要オーバーレイに予測を表示します"
+  },
+  {
+   "en": "Gathering Material Data Overlay",
+   "ja": "採集素材データオーバーレイ"
+  },
+  {
+   "en": "Gambits",
+   "ja": "ギャンビット"
+  },
+  {
+   "en": "Gambit overlays",
+   "ja": "ギャンビットのオーバーレイ"
+  },
+  {
+   "en": "Gambit Tracker Overlay",
+   "ja": "ギャンビットトラッカーオーバーレイ"
+  },
+  {
+   "en": "Overlay for displaying enabled gambits and related extra info",
+   "ja": "有効なギャンビットと、関わる追加情報を表示するオーバーレイ"
+  },
+  {
+   "en": "In Raids Only",
+   "ja": "レイド中だけ"
+  },
+  {
+   "en": "Only renders the overlay in raids",
+   "ja": "レイド中だけオーバーレイを表示します"
+  },
+  {
+   "en": "Raid Menu Gambit Overlay",
+   "ja": "レイドメニューのギャンビットオーバーレイ"
+  },
+  {
+   "en": "Renders overlays of gambit names on top of gambit slots",
+   "ja": "ギャンビットの枠の上に、ギャンビット名を重ねて表示します"
+  },
+  {
+   "en": "Show Fallen Angel Timer",
+   "ja": "フォールンエンジェルのタイマーを表示"
+  },
+  {
+   "en": "Display the Airborne/Gambit Active timer for Fallen Angel's Gambit",
+   "ja": "フォールンエンジェルズギャンビットの、空中/ギャンビット発動中のタイマーを表示します"
+  },
+  {
+   "en": "Misfire Warn",
+   "ja": "暴発の警告"
+  },
+  {
+   "en": "If Maddening Mage's Gambit is enabled, warns you one spell before misfiring spell until it misfires",
+   "ja": "マッドニングメイジズギャンビットが有効なとき、スペルが暴発する1回前から、暴発するまで警告します"
+  },
+  {
+   "en": "Warn Message",
+   "ja": "警告の文"
+  },
+  {
+   "en": "Text for Misfire Warn overlay",
+   "ja": "暴発警告オーバーレイに出す文"
+  },
+  {
+   "en": "Play Sound",
+   "ja": "音を鳴らす"
+  },
+  {
+   "en": "Warn with an anvil land sound one spell before misfiring",
+   "ja": "暴発する1回前に、金床が落ちる音で知らせます"
+  },
+  {
+   "en": "Potion Refill Notification",
+   "ja": "ポーション補充の通知"
+  },
+  {
+   "en": "Notification after completing a raid to refill your potions",
+   "ja": "レイドを達成したあと、ポーションの補充を知らせます"
+  },
+  {
+   "en": "Potion Refill Threshold",
+   "ja": "補充を知らせる残り回数"
+  },
+  {
+   "en": "Sends a notification to refill your potions upon completing a raid if you have less than this amount of remaining potion charges",
+   "ja": "レイドを達成したとき、ポーションの残り回数がこの数より少ないと、補充するよう通知します"
+  },
+  {
+   "en": "Notify If No Stack",
+   "ja": "スタックがなくても通知"
+  },
+  {
+   "en": "Send the notification if you don't have any potion stacks in your inventory",
+   "ja": "インベントリにポーションのスタックが1つもないときも通知します"
+  },
+  {
+   "en": "Raid Party Scan",
+   "ja": "レイドのパーティ確認"
+  },
+  {
+   "en": "Automatically run /scan-party on raid entry",
+   "ja": "レイドに入ったとき、自動で /scan-party を実行します"
+  },
+  {
+   "en": "Always Fetch",
+   "ja": "毎回取得"
+  },
+  {
+   "en": "Fetch data every scan instead of using cached data",
+   "ja": "保存したデータを使わず、確認のたびにデータを取り直します"
+  },
+  {
+   "en": "Resets after a configurable amount of time of not participating in raids",
+   "ja": "レイドに参加しない時間が設定した長さになるとリセットします"
+  },
+  {
+   "en": "Gambit Reset",
+   "ja": "ギャンビット更新時"
+  },
+  {
+   "en": "Resets when gambit refreshes",
+   "ja": "ギャンビットが入れ替わるとリセットします"
+  },
+  {
+   "en": "Raid Session",
+   "ja": "レイドセッション"
+  },
+  {
+   "en": "Tracks your session raid statistics",
+   "ja": "セッション中のレイドの統計を記録します"
+  },
+  {
+   "en": "Raid Session Data",
+   "ja": "レイドセッションのデータ"
+  },
+  {
+   "en": "Reset Raid Session",
+   "ja": "レイドセッションをリセット"
+  },
+  {
+   "en": "Click the button to reset your raid session\nResetting raid session does not affect raid streak",
+   "ja": "ボタンを押すとレイドセッションをリセットします\nレイドセッションをリセットしても、レイドの連続達成には影響しません"
+  },
+  {
+   "en": "Duration without raid participation required to reset your session",
+   "ja": "レイドに参加しないままこの時間がたつと、セッションをリセットします"
+  },
+  {
+   "en": "Raid Statistic Overlay",
+   "ja": "レイド統計オーバーレイ"
+  },
+  {
+   "en": "Overlay for displaying session raid statistics",
+   "ja": "セッション中のレイドの統計を表示するオーバーレイ"
+  },
+  {
+   "en": "In Raid Only",
+   "ja": "レイド中だけ"
+  },
+  {
+   "en": "Only render the overlay when in a raid",
+   "ja": "レイド中だけオーバーレイを表示します"
+  },
+  {
+   "en": "Show Session Timer",
+   "ja": "セッションのタイマーを表示"
+  },
+  {
+   "en": "Displays the session duration",
+   "ja": "セッションの経過時間を表示します"
+  },
+  {
+   "en": "Show Emeralds",
+   "ja": "エメラルドを表示"
+  },
+  {
+   "en": "Displays amount of emeralds earned in the session",
+   "ja": "セッション中に稼いだエメラルドの量を表示します"
+  },
+  {
+   "en": "Display Order",
+   "ja": "表示の順番"
+  },
+  {
+   "en": "Display order for stats\n\nStats: c(Completion), f(Fail), sr(Score), sk(Streak)\nHighest Stats: Prefix \"h\" on stats (hc, hf, hsr, hsk)\n\nAccepted separators: Any non-English character\n\nExample input: c/f/sr/sk",
+   "ja": "統計を表示する順番\n\n統計: c（達成）、f（失敗）、sr（スコア）、sk（連続達成）\n最高記録: 統計の前に \"h\" を付ける（hc, hf, hsr, hsk）\n\n区切りに使える文字: 英字以外の文字\n\n入力の例: c/f/sr/sk"
+  },
+  {
+   "en": "Hide Empty",
+   "ja": "空の行を隠す"
+  },
+  {
+   "en": "Hide raid statistic line which all values are 0",
+   "ja": "値がすべて 0 のレイド統計の行を隠します"
+  },
+  {
+   "en": "Empty Raid Statistic!",
+   "ja": "レイドの統計がありません！"
+  },
+  {
+   "en": "Raid Statistics Tracker",
+   "ja": "レイドの統計トラッカー"
+  },
+  {
+   "en": "Tracks your raid statistics",
+   "ja": "レイドの統計を記録します"
+  },
+  {
+   "en": "Raid Statistics",
+   "ja": "レイドの統計"
+  },
+  {
+   "en": "Room Statistics",
+   "ja": "部屋ごとの統計"
+  },
+  {
+   "en": "Raid Progress Overlay",
+   "ja": "レイド進行オーバーレイ"
+  },
+  {
+   "en": "Overlay for displaying raid progress",
+   "ja": "レイドの進み具合を表示するオーバーレイ"
+  },
+  {
+   "en": "Show Diff",
+   "ja": "差を表示"
+  },
+  {
+   "en": "Show time difference from previous best on completed rooms",
+   "ja": "終わった部屋で、これまでの最速タイムとの差を表示します"
+  },
+  {
+   "en": "Show Previous Best",
+   "ja": "これまでの最速を表示"
+  },
+  {
+   "en": "Show previous best time when a room is still in progress",
+   "ja": "部屋の途中で、これまでの最速タイムを表示します"
+  },
+  {
+   "en": "Show Total Timer",
+   "ja": "合計タイムを表示"
+  },
+  {
+   "en": "Show total time on the overlay",
+   "ja": "オーバーレイに合計タイムを表示します"
+  },
+  {
+   "en": "Show Intermission",
+   "ja": "合間の時間を表示"
+  },
+  {
+   "en": "Show intermission time next to challenge time",
+   "ja": "チャレンジの時間の横に、合間の時間を表示します"
+  },
+  {
+   "en": "Summary",
+   "ja": "まとめ"
+  },
+  {
+   "en": "Raid Summary",
+   "ja": "レイドのまとめ"
+  },
+  {
+   "en": "Send a raid summary message on raid end",
+   "ja": "レイドが終わったら、まとめのメッセージを出します"
+  },
+  {
+   "en": "Total Time & Damage:",
+   "ja": "合計タイムとダメージ:"
+  },
+  {
+   "en": "Challenge time",
+   "ja": "チャレンジの時間"
+  },
+  {
+   "en": "Intermission time",
+   "ja": "合間の時間"
+  },
+  {
+   "en": "Damage",
+   "ja": "ダメージ"
+  },
+  {
+   "en": "Raid Streak",
+   "ja": "レイドの連続達成"
+  },
+  {
+   "en": "Tracks your raid completing streak\n\n§f⚠ Dependency\nWynnmod User Configuration ➜ Raid Telemetry\n\n§fStreak Rules\n§7There are two types of streaks: individual raid streaks and an overall streak\nSuccessfully completing a raid increases your streaks\nFailing a raid resets your streaks",
+   "ja": "レイドの連続達成を記録します\n\n§f⚠ 必要な設定\nWynnmod ユーザーの設定 ➜ レイドの記録送信\n\n§f連続達成のルール\n§7連続達成には、レイドごとの連続達成と全体の連続達成の 2 種類があります\nレイドを達成すると連続達成が増えます\nレイドに失敗すると連続達成がリセットされます"
+  },
+  {
+   "en": "Raid Streak Overlay",
+   "ja": "レイド連続達成オーバーレイ"
+  },
+  {
+   "en": "Overlay In Raid Only",
+   "ja": "レイド中だけ表示"
+  },
+  {
+   "en": "Show Highest Streaks",
+   "ja": "最高の連続達成を表示"
+  },
+  {
+   "en": "Shows the highest streaks you're ever reached in the overlay",
+   "ja": "これまでの最高の連続達成をオーバーレイに表示します"
+  },
+  {
+   "en": "Streak Update Feedback",
+   "ja": "連続達成の更新を知らせる"
+  },
+  {
+   "en": "Sends a chat feedback when your raid streak updates",
+   "ja": "レイドの連続達成が変わったら、チャットで知らせます"
+  },
+  {
+   "en": "Leaderboard",
+   "ja": "ランキング"
+  },
+  {
+   "en": "Raid Streak Leaderboards",
+   "ja": "レイド連続達成のランキング"
+  },
+  {
+   "en": "No difference!",
+   "ja": "差はありません！"
+  },
+  {
+   "en": "Range Circle",
+   "ja": "範囲の円"
+  },
+  {
+   "en": "Renders circle indicators for Range Limit Gambits",
+   "ja": "距離制限のギャンビットの範囲を円で表示します"
+  },
+  {
+   "en": "Farsighted Range Circle",
+   "ja": "ファーサイテッドの範囲の円"
+  },
+  {
+   "en": "If Farsighted's Gambit is enabled, renders a circle indicator on the client player",
+   "ja": "ファーサイテッズギャンビットが有効なとき、自分のまわりに円を表示します"
+  },
+  {
+   "en": "Farsighted Circle Color",
+   "ja": "ファーサイテッドの円の色"
+  },
+  {
+   "en": "Myopic Range Circle",
+   "ja": "マイオピックの範囲の円"
+  },
+  {
+   "en": "If Myopic's Gambit is enabled, render a circle indicator on the client player",
+   "ja": "マイオピックスギャンビットが有効なとき、自分のまわりに円を表示します"
+  },
+  {
+   "en": "Myopic Circle Color",
+   "ja": "マイオピックの円の色"
+  },
+  {
+   "en": "Empath Range Circle",
+   "ja": "エンパスの範囲の円"
+  },
+  {
+   "en": "If Empath's Gambit is enabled, render a circle indicator on the client player",
+   "ja": "エンパスズギャンビットが有効なとき、自分のまわりに円を表示します"
+  },
+  {
+   "en": "Empath Circle Color",
+   "ja": "エンパスの円の色"
+  },
+  {
+   "en": "Range Limit Gambits",
+   "ja": "距離制限のギャンビット"
+  },
+  {
+   "en": "Farsighted's Gambit (>3 blocks) & Myopic's Gambit (<12 blocks)",
+   "ja": "ファーサイテッズギャンビット（3 ブロックより遠く）とマイオピックスギャンビット（12 ブロックより近く）"
+  },
+  {
+   "en": "Mob Damageability Shader",
+   "ja": "モブの攻撃可否の色分け"
+  },
+  {
+   "en": "Render mobs with a color shader for ranged gambits",
+   "ja": "距離のギャンビットのとき、モブに色を付けて表示します"
+  },
+  {
+   "en": "Farsighted Damageable Shader",
+   "ja": "ファーサイテッド: 攻撃できるモブ"
+  },
+  {
+   "en": "Renders damageable shader when Farsighted's Gambit is enabled",
+   "ja": "ファーサイテッズギャンビットが有効なとき、攻撃できるモブに色を付けます"
+  },
+  {
+   "en": "Farsighted Undamageable Shader",
+   "ja": "ファーサイテッド: 攻撃できないモブ"
+  },
+  {
+   "en": "Renders undamageable shader when Farsighted's Gambit is enabled",
+   "ja": "ファーサイテッズギャンビットが有効なとき、攻撃できないモブに色を付けます"
+  },
+  {
+   "en": "Myopic Damageable Shader",
+   "ja": "マイオピック: 攻撃できるモブ"
+  },
+  {
+   "en": "Renders damageable shader when Myopic's Gambit is enabled",
+   "ja": "マイオピックスギャンビットが有効なとき、攻撃できるモブに色を付けます"
+  },
+  {
+   "en": "Myopic Undamageable Shader",
+   "ja": "マイオピック: 攻撃できないモブ"
+  },
+  {
+   "en": "Renders undamageable shader when Myopic's Gambit is enabled",
+   "ja": "マイオピックスギャンビットが有効なとき、攻撃できないモブに色を付けます"
+  },
+  {
+   "en": "Overlap Damageable Shader",
+   "ja": "両方: 攻撃できるモブ"
+  },
+  {
+   "en": "Renders damageable shader when both range gambits are enabled",
+   "ja": "距離のギャンビットが両方有効なとき、攻撃できるモブに色を付けます"
+  },
+  {
+   "en": "Overlap Undamageable Shader",
+   "ja": "両方: 攻撃できないモブ"
+  },
+  {
+   "en": "Renders undamageable shader when both range gambits are is enabled",
+   "ja": "距離のギャンビットが両方有効なとき、攻撃できないモブに色を付けます"
+  },
+  {
+   "en": "Damageable Shader Color",
+   "ja": "攻撃できるモブの色"
+  },
+  {
+   "en": "Undamageable Shader Color",
+   "ja": "攻撃できないモブの色"
+  },
+  {
+   "en": "Shiny Swap Reminder",
+   "ja": "シャイニー持ち替えの通知"
+  },
+  {
+   "en": "Reminds you to swap to a Shiny Raid Won item when raid completes if one present in your hotbar\nAttempts to find Guild Raid Won or Raid Won item after finishing a guild raid",
+   "ja": "レイドを達成したとき、ホットバーにレイド達成数のシャイニーアイテムがあれば、持ち替えるよう知らせます\nギルドレイドを終えたときは、ギルドレイド達成数かレイド達成数のアイテムを探します"
+  },
+  {
+   "en": "Chat Reminder",
+   "ja": "チャットで通知"
+  },
+  {
+   "en": "Send the reminder as a chat message, enabling this does not disable the overlay",
+   "ja": "通知をチャットのメッセージで送ります。オンにしてもオーバーレイは消えません"
+  },
+  {
+   "en": "Shiny Swap Overlay Reminder",
+   "ja": "シャイニー持ち替えのオーバーレイ通知"
+  },
+  {
+   "en": "Overlay reminder for swaping to a Shiny Raid Won item when raid completes, enabling this does not disable the chat message",
+   "ja": "レイドを達成したとき、レイド達成数のシャイニーアイテムに持ち替えるよう、オーバーレイで知らせます。オンにしてもチャットのメッセージは消えません"
+  },
+  {
+   "en": "A Reminder to:",
+   "ja": "お知らせ:"
+  },
+  {
+   "en": "Swap to your",
+   "ja": "持ち替えよう:"
+  },
+  {
+   "en": "Slot 1",
+   "ja": "スロット 1"
+  },
+  {
+   "en": "Shiny Epoch §a[88.9%]",
+   "ja": "シャイニーエポック §a[88.9%]"
+  },
+  {
+   "en": "Tracker Preview:",
+   "ja": "トラッカーの見本:"
+  },
+  {
+   "en": ": §f111",
+   "ja": ""
+  },
+  {
+   "en": "How long should the overlay last on your screen",
+   "ja": "オーバーレイを画面に出しておく時間"
+  },
+  {
+   "en": "Off",
+   "ja": "オフ"
+  },
+  {
+   "en": "The Canyon Colossus",
+   "ja": "キャニオンコロッサス"
+  },
+  {
+   "en": "Utilities for The Canyon Colossus raid rooms",
+   "ja": "キャニオンコロッサスのレイドの部屋で使う機能"
+  },
+  {
+   "en": "The Canyon Colossus (Boss Room)",
+   "ja": "キャニオンコロッサス（ボス部屋）"
+  },
+  {
+   "en": "Cores Display",
+   "ja": "コアの表示"
+  },
+  {
+   "en": "Overlay showing active core count in the Colossus boss room",
+   "ja": "コロッサスのボス部屋で、動いているコアの数を表示するオーバーレイ"
+  },
+  {
+   "en": "Core Warning",
+   "ja": "コアの警告"
+  },
+  {
+   "en": "Warning overlay shown when spawned cores reach the configured threshold",
+   "ja": "出てきたコアが設定した数に届いたら表示する警告オーバーレイ"
+  },
+  {
+   "en": "Core Warning Threshold",
+   "ja": "コア警告の数"
+  },
+  {
+   "en": "Show warning when cores spawned reaches this value. Off = disabled.",
+   "ja": "出てきたコアがこの数になったら警告を表示します。オフにすると使いません。"
+  },
+  {
+   "en": "Warning Text",
+   "ja": "警告の文"
+  },
+  {
+   "en": "Text shown in the warning overlay when the threshold is reached",
+   "ja": "数に届いたときに、警告オーバーレイに出す文"
+  },
+  {
+   "en": "2/3 Cores",
+   "ja": "コア 2/3"
+  },
+  {
+   "en": "KILL CORES",
+   "ja": "コアを壊せ"
+  },
+  {
+   "en": "TCC Hitbox Waypoint",
+   "ja": "TCC の当たり判定の目印"
+  },
+  {
+   "en": "Display predefined waypoint for The Canyon Colossus' hitbox",
+   "ja": "キャニオンコロッサスの当たり判定に、決まった位置の目印を表示します"
+  },
+  {
+   "en": "The Nameless Anomaly",
+   "ja": "ネームレスアノマリー"
+  },
+  {
+   "en": "Utilities for The Nameless Anomaly raid rooms",
+   "ja": "ネームレスアノマリーのレイドの部屋で使う機能"
+  },
+  {
+   "en": "Weeping Soulroot - Overlays",
+   "ja": "ウィーピングソウルルート - オーバーレイ"
+  },
+  {
+   "en": "Grotto Display",
+   "ja": "グロットの表示"
+  },
+  {
+   "en": "Display the Interdimensional Isoptera location as a title on tree entry",
+   "ja": "木に入ったとき、インターディメンショナルイソプテラの場所をタイトルで表示します"
+  },
+  {
+   "en": "Void Hole Timer",
+   "ja": "ヴォイドホールのタイマー"
+  },
+  {
+   "en": "Countdown and status overlay for void holes in Weeping Soulroot",
+   "ja": "ウィーピングソウルルートのヴォイドホールの、残り時間と状態を表示するオーバーレイ"
+  },
+  {
+   "en": "Weeping Soulroot - Tree Path",
+   "ja": "ウィーピングソウルルート - 木の道"
+  },
+  {
+   "en": "Tree Path",
+   "ja": "木の道"
+  },
+  {
+   "en": "Renders a path to the detected grotto color",
+   "ja": "見つけたグロットの色まで、道を表示します"
+  },
+  {
+   "en": "Path Style",
+   "ja": "道の見た目"
+  },
+  {
+   "en": "Display style of the path line",
+   "ja": "道の線の表示のしかた"
+  },
+  {
+   "en": "Path Color",
+   "ja": "道の色"
+  },
+  {
+   "en": "Color of the path line",
+   "ja": "道の線の色"
+  },
+  {
+   "en": "Blueshift Wilds",
+   "ja": "ブルーシフトワイルズ"
+  },
+  {
+   "en": "Bulb Keeper Warning",
+   "ja": "バルブキーパーの警告"
+  },
+  {
+   "en": "Display warning overlay when a Bulb Keeper spawn audio cue is detected",
+   "ja": "バルブキーパーが出てくる音を聞き取ったら、警告オーバーレイを表示します"
+  },
+  {
+   "en": "Bulb Keeper Arrow",
+   "ja": "バルブキーパーの矢印"
+  },
+  {
+   "en": "Display direction arrow to the Bulb Keeper spawn audio cue",
+   "ja": "バルブキーパーが出てくる音のほうへ矢印を表示します"
+  },
+  {
+   "en": "Twisted Jungle",
+   "ja": "ツイステッドジャングル"
+  },
+  {
+   "en": "Ascendancy Aim Waypoint",
+   "ja": "アセンダンシーの狙いの目印"
+  },
+  {
+   "en": "Aim/stand waypoint for the Twisted Jungle room. Requires Warrior with Half-Moon Swipe, Sacred Surge and Aspect of Skyward Strikes active. Scan your ability tree first.",
+   "ja": "ツイステッドジャングルの部屋で、狙う場所と立つ場所の目印を出します。ハーフムーンスワイプ、セイクリッドサージ、アスペクト・オブ・スカイワードストライクスが有効な戦士が必要です。先にアビリティツリーをスキャンしてください。"
+  },
+  {
+   "en": "Aim Ping Scale",
+   "ja": "狙いの目印の大きさ"
+  },
+  {
+   "en": "Scale of the Aim Here waypoint icon and text",
+   "ja": "「ここを狙う」の目印のアイコンと文字の大きさ"
+  },
+  {
+   "en": "Ascendancy Stand Position",
+   "ja": "アセンダンシーの立ち位置"
+  },
+  {
+   "en": "Stand-here waypoint coordinates for the Twisted Jungle Ascendancy Aim Waypoint",
+   "ja": "ツイステッドジャングルのアセンダンシー用の目印で、立つ場所の座標"
+  },
+  {
+   "en": "Ascendancy Aim Position",
+   "ja": "アセンダンシーの狙う位置"
+  },
+  {
+   "en": "Aim-here waypoint coordinates for the Twisted Jungle Ascendancy Aim Waypoint",
+   "ja": "ツイステッドジャングルのアセンダンシー用の目印で、狙う場所の座標"
+  },
+  {
+   "en": "GRAY",
+   "ja": ""
+  },
+  {
+   "en": "Void Hole Opened! Closing in 8.0 s!",
+   "ja": "ヴォイドホールが開いた！ 8.0 秒で閉じます！"
+  },
+  {
+   "en": "BULB KEEPER SPAWNED!",
+   "ja": "バルブキーパーが出た！"
+  },
+  {
+   "en": "Void Hole Closed!",
+   "ja": "ヴォイドホールが閉じた！"
+  },
+  {
+   "en": "The Wartorn Palace",
+   "ja": "ザ・ウォートーンパレス"
+  },
+  {
+   "en": "Utilities for The Wartorn Palace raid rooms",
+   "ja": "ザ・ウォートーンパレスのレイドの部屋で使える便利機能"
+  },
+  {
+   "en": "The Spire's Shadow",
+   "ja": "ザ・スパイアズシャドウ"
+  },
+  {
+   "en": "Render Charge Box",
+   "ja": "突進の範囲を表示"
+  },
+  {
+   "en": "Render the charge box from the Bane holder",
+   "ja": "ベインを持っている人の突進の範囲を箱で表示します"
+  },
+  {
+   "en": "Charge Box Idle Color",
+   "ja": "突進範囲の待機中の色"
+  },
+  {
+   "en": "Charge Box Charging Color",
+   "ja": "突進範囲のため中の色"
+  },
+  {
+   "en": "Charge Warning",
+   "ja": "突進の警告"
+  },
+  {
+   "en": "Warns you when the bane holder is about to charge",
+   "ja": "ベインを持っている人が突進しそうなときに知らせます"
+  },
+  {
+   "en": "CHARGING",
+   "ja": "突進してくる"
+  },
+  {
+   "en": "⚠ §cYou must be in a safe zone to assign a new tree",
+   "ja": "⚠ §c新しいツリーを割り振るには安全地帯にいる必要があります"
+  },
+  {
+   "en": "Ability Tree UI Extension",
+   "ja": "アビリティツリー画面の拡張"
+  },
+  {
+   "en": "Add ability loadout UIs to ability screen\nIncludes Auto Assign, Scan Tree & Aspects, an ability loadout display & a selector for it",
+   "ja": "アビリティ画面にロードアウト用の表示を足します\n自動割り振り・ツリーとアスペクトの読み取り・ロードアウトの表示と選択を含みます"
+  },
+  {
+   "en": "Allow Modify",
+   "ja": "編集を許可"
+  },
+  {
+   "en": "Allows modifications to saved loadouts in the extension loadout display",
+   "ja": "拡張のロードアウト表示で、保存したロードアウトを編集できるようにします"
+  },
+  {
+   "en": "Auto Tree Assign",
+   "ja": "ツリーの自動割り振り"
+  },
+  {
+   "en": "Delay",
+   "ja": "間隔"
+  },
+  {
+   "en": "Delay of instructions for auto assign, failsafe system automatically adjusts delay",
+   "ja": "自動割り振りで操作を送る間隔です。失敗を防ぐしくみが自動で間隔を調整します"
+  },
+  {
+   "en": "Always automatically reset the ability tree before assigning\nWynnmod recognizes if your tree is already modifiable without resetting with shards",
+   "ja": "割り振る前に、いつもアビリティツリーを自動でリセットします\nシャードを使わずにリセットなしで変更できる状態かどうかは Wynnmod が見分けます"
+  },
+  {
+   "en": "Open Ability Loadouts",
+   "ja": "ロードアウトを開く"
+  },
+  {
+   "en": "Click to open wynnmod ability loadouts management menu",
+   "ja": "クリックで Wynnmod のロードアウト管理メニューを開きます"
+  },
+  {
+   "en": "Scan Tree & Aspects",
+   "ja": "ツリーとアスペクトを読み取る"
+  },
+  {
+   "en": "Auto Tree & Aspects",
+   "ja": "ツリーとアスペクトを自動で"
+  },
+  {
+   "en": "Click to scan your current ability tree and aspects",
+   "ja": "クリックで今のアビリティツリーとアスペクトを読み取ります"
+  },
+  {
+   "en": "⚠ §cNo selected ability loadout",
+   "ja": "⚠ §cロードアウトが選ばれていません"
+  },
+  {
+   "en": "⚠ §cSelected ability loadout is for",
+   "ja": "⚠ §c選んだロードアウトのクラスは"
+  },
+  {
+   "en": ", your current character is",
+   "ja": "、今のキャラクターは"
+  },
+  {
+   "en": "⚠ §cSelected ability loadout does not contain aspects information",
+   "ja": "⚠ §c選んだロードアウトにはアスペクトの情報がありません"
+  },
+  {
+   "en": "Already instructing",
+   "ja": "すでに操作中です"
+  },
+  {
+   "en": "Shared §2Ability Loadout of",
+   "ja": "共有された §2ロードアウト:"
+  },
+  {
+   "en": "Click to view!",
+   "ja": "クリックで見る！"
+  },
+  {
+   "en": "Wynnmod Ability Tree Loadouts",
+   "ja": "Wynnmod のアビリティツリーのロードアウト"
+  },
+  {
+   "en": "Class -",
+   "ja": "クラス -"
+  },
+  {
+   "en": "Identified -",
+   "ja": "識別済み -"
+  },
+  {
+   "en": "Shared Invalid Ability Loadout",
+   "ja": "共有されたロードアウトが正しくありません"
+  },
+  {
+   "en": "Ability Tree Loadouts",
+   "ja": "アビリティツリーのロードアウト"
+  },
+  {
+   "en": "Ability Tree loadouts can be obtained from:\n  - Commands (/ri, /stats)\n  - Scanning your tree in the Ability UI\n  - Shared from another wynnmod user via chat\n\nThese loadouts can be saved and automatically assigned\nSaved loadouts can be freely modified in a management menu\nAccess the management menu with (/tree)",
+   "ja": "アビリティツリーのロードアウトは次から手に入ります:\n  - コマンド（/ri、/stats）\n  - アビリティ画面でツリーを読み取る\n  - ほかの Wynnmod ユーザーからチャットで共有してもらう\n\nロードアウトは保存して自動で割り振れます\n保存したロードアウトは管理メニューで自由に編集できます\n管理メニューは（/tree）で開きます"
+  },
+  {
+   "en": "Management Menu",
+   "ja": "管理メニュー"
+  },
+  {
+   "en": "Ability Loadouts Management Menu",
+   "ja": "ロードアウト管理メニュー"
+  },
+  {
+   "en": "A GUI for managing your ability loadouts\nYou may view and save recent loadouts or add empty loadouts\nSaved loadouts can be freely modified\nYou may also share a loadout with another wynnmod user via chat\nThe menu can be accessed by using (/tree) or the button on the right",
+   "ja": "ロードアウトを管理する画面です\n最近のロードアウトを見て保存したり、空のロードアウトを足したりできます\n保存したロードアウトは自由に編集できます\nほかの Wynnmod ユーザーにチャットでロードアウトを共有することもできます\nメニューは（/tree）か右のボタンで開けます"
+  },
+  {
+   "en": "Page Indicator",
+   "ja": "ページ表示"
+  },
+  {
+   "en": "Shows page indicators in Ability Tree tab",
+   "ja": "アビリティツリーのタブにページの目印を表示します"
+  },
+  {
+   "en": "Archetype Glow",
+   "ja": "型の色付け"
+  },
+  {
+   "en": "Render archetype ability nodes with an archetype color background",
+   "ja": "型のアビリティの枠の背景を、その型の色にします"
+  },
+  {
+   "en": "Aspect Text",
+   "ja": "アスペクト名の表示"
+  },
+  {
+   "en": "Shows active aspects' names on top of their displays in Aspects tab",
+   "ja": "アスペクトのタブで、使っているアスペクトの名前を上に表示します"
+  },
+  {
+   "en": "Mount Overlays",
+   "ja": "マウントの表示"
+  },
+  {
+   "en": "Info and Statistics Overlays that display while riding a mount",
+   "ja": "マウントに乗っている間に出る、情報と能力値の表示"
+  },
+  {
+   "en": "Mount Info Overlay",
+   "ja": "マウント情報の表示"
+  },
+  {
+   "en": "General information about your mount, and its current energy",
+   "ja": "マウントの基本情報と、今のエネルギー"
+  },
+  {
+   "en": "Mount Stats Overlay",
+   "ja": "マウント能力値の表示"
+  },
+  {
+   "en": "Your active mount's current stat levels, and their limits",
+   "ja": "乗っているマウントの今の能力値と、その上限"
+  },
+  {
+   "en": "Update Overlays to Held Mount",
+   "ja": "手に持ったマウントを表示"
+  },
+  {
+   "en": "Mount overlays will display the mount currently held in your main hand",
+   "ja": "マウントの表示に、メインハンドに持っているマウントを出します"
+  },
+  {
+   "en": "Display Held Mount While Dismounted",
+   "ja": "降りている間も手のマウントを表示"
+  },
+  {
+   "en": "Will show the overlays for a held mount item while not riding a mount",
+   "ja": "マウントに乗っていないときも、手に持ったマウントアイテムの表示を出します"
+  },
+  {
+   "en": "Wynncraft API",
+   "ja": ""
+  },
+  {
+   "en": "Wynncraft API configuration\n\nVisit the §f§lWynncraft API Privacy Bypass §7forum post in the §f#faq §7channel\nof our discord (/wynnmod discord) for help on how to set up your §fAccess Token",
+   "ja": "Wynncraft API の設定\n\n§f§lWynncraft API Privacy Bypass §7の投稿（Discord（/wynnmod discord）の §f#faq §7チャンネル）に\n設定のしかたが載っています: §fアクセストークン"
+  },
+  {
+   "en": "Invalid Token Warn",
+   "ja": "トークンの警告"
+  },
+  {
+   "en": "Warns in chat if your access token is suspected to be invalid",
+   "ja": "アクセストークンが無効そうなときにチャットで知らせます"
+  },
+  {
+   "en": "Access Token",
+   "ja": "アクセストークン"
+  },
+  {
+   "en": "Access tokens can be used to bypass private access fields\nVisit https://wynncraft.com/account/dashboard?section=dev",
+   "ja": "アクセストークンを使うと、非公開の項目も読めるようになります\nhttps://wynncraft.com/account/dashboard?section=dev を開いてください"
+  },
+  {
+   "en": "Wynnmod User Configuration",
+   "ja": "Wynnmod ユーザーの設定"
+  },
+  {
+   "en": "Configure your user settings for the Wynnmod Server.\nSome options are required for certain features.\nSee wynnmod.com/privacy for details on data collection and sharing.",
+   "ja": "Wynnmod サーバー用のユーザー設定です。\n機能によっては必要な項目があります。\nデータの集め方と共有については wynnmod.com/privacy を見てください。"
+  },
+  {
+   "en": "Gameplay Telemetries",
+   "ja": "プレイ記録の送信"
+  },
+  {
+   "en": "Features",
+   "ja": "機能"
+  },
+  {
+   "en": "Cosmetics",
+   "ja": "見た目アイテム"
+  },
+  {
+   "en": "Menu",
+   "ja": "メニュー"
+  },
+  {
+   "en": "Player Title",
+   "ja": "プレイヤーの称号"
+  },
+  {
+   "en": "Start",
+   "ja": "始め"
+  },
+  {
+   "en": "Anchors at starting point",
+   "ja": "始めの位置に合わせます"
+  },
+  {
+   "en": "Center",
+   "ja": "中央"
+  },
+  {
+   "en": "Anchors at center",
+   "ja": "中央に合わせます"
+  },
+  {
+   "en": "End",
+   "ja": "終わり"
+  },
+  {
+   "en": "Anchors at ending point",
+   "ja": "終わりの位置に合わせます"
+  },
+  {
+   "en": "Normal",
+   "ja": "通常"
+  },
+  {
+   "en": "Main HUD",
+   "ja": "メイン HUD"
+  },
+  {
+   "en": "Focused",
+   "ja": "選択中"
+  },
+  {
+   "en": "Main HUD and Inventory",
+   "ja": "メイン HUD とインベントリ"
+  },
+  {
+   "en": "Inventory Only",
+   "ja": "インベントリだけ"
+  },
+  {
+   "en": "Inventory",
+   "ja": "インベントリ"
+  },
+  {
+   "en": "Content Scale",
+   "ja": "中身の大きさ"
+  },
+  {
+   "en": "Horizontal Anchor",
+   "ja": "横の基準"
+  },
+  {
+   "en": "Vertical Anchor",
+   "ja": "縦の基準"
+  },
+  {
+   "en": "Text Alignment",
+   "ja": "文字のそろえ"
+  },
+  {
+   "en": "Display Layer",
+   "ja": "表示の層"
+  },
+  {
+   "en": "Show Header",
+   "ja": "見出しを表示"
+  },
+  {
+   "en": "Show the banner header at the top of the overlay.",
+   "ja": "表示の上に見出しの帯を出します。"
+  },
+  {
+   "en": "Interpolate Color",
+   "ja": "色をなめらかに変える"
+  },
+  {
+   "en": "Build & Gear",
+   "ja": "ビルドと装備"
+  },
+  {
+   "en": "Chat",
+   "ja": "チャット"
+  },
+  {
+   "en": "Combat",
+   "ja": "戦闘"
+  },
+  {
+   "en": "Communication",
+   "ja": "連絡"
+  },
+  {
+   "en": "Lootrun",
+   "ja": "ルートラン"
+  },
+  {
+   "en": "Player",
+   "ja": "プレイヤー"
+  },
+  {
+   "en": "Professions",
+   "ja": "職業"
+  },
+  {
+   "en": "Raid",
+   "ja": "レイド"
+  },
+  {
+   "en": "Uncategorized",
+   "ja": "その他"
+  },
+  {
+   "en": "Minimal",
+   "ja": "最小"
+  },
+  {
+   "en": "Only the core passive & lightweight features",
+   "ja": "軽い基本機能だけ"
+  },
+  {
+   "en": "Endgame",
+   "ja": "エンドゲーム"
+  },
+  {
+   "en": "Balanced preset for endgame players (Recommended for new users)",
+   "ja": "エンドゲーム向けのほどよい組み合わせ（はじめての人におすすめ）"
+  },
+  {
+   "en": "Enables more aggressive features, such as combat and session overlays",
+   "ja": "戦闘やセッションの表示など、より踏み込んだ機能もオンにします"
+  },
+  {
+   "en": "Advanced+",
+   "ja": "上級+"
+  },
+  {
+   "en": "Enables more features similar to Wynntils, both mods' effects may appear at once",
+   "ja": "Wynntils に近い機能も多くオンにします。両方の MOD の効果が同時に出ることがあります"
+  },
+  {
+   "en": "Done",
+   "ja": "完了"
+  },
+  {
+   "en": "Loading...",
+   "ja": "読み込み中..."
+  },
+  {
+   "en": "🔍 Search...",
+   "ja": "🔍 検索..."
+  },
+  {
+   "en": "Clear search bar",
+   "ja": "検索欄を空にする"
+  },
+  {
+   "en": "← Select a type",
+   "ja": "← 種類を選ぶ"
+  },
+  {
+   "en": "Wynnmod",
+   "ja": ""
+  },
+  {
+   "en": "Create new profile",
+   "ja": "新しいプロファイルを作る"
+  },
+  {
+   "en": "Create",
+   "ja": "作る"
+  },
+  {
+   "en": "Cancel",
+   "ja": "やめる"
+  },
+  {
+   "en": "Only affects defaults for new settings. Use Apply Preset to reset all values.",
+   "ja": "新しい設定の初期値だけが変わります。全部の値を戻すには「プリセットを当てる」を使ってください。"
+  },
+  {
+   "en": "Switch to this profile",
+   "ja": "このプロファイルに切り替える"
+  },
+  {
+   "en": "Apply Preset",
+   "ja": "プリセットを当てる"
+  },
+  {
+   "en": "Delete",
+   "ja": "消す"
+  },
+  {
+   "en": "Config Profiles",
+   "ja": "設定プロファイル"
+  },
+  {
+   "en": "← Select a profile",
+   "ja": "← プロファイルを選ぶ"
+  },
+  {
+   "en": "+ Create Profile",
+   "ja": "+ プロファイルを作る"
+  },
+  {
+   "en": "Profile name cannot be empty!",
+   "ja": "プロファイル名を空にはできません！"
+  },
+  {
+   "en": "Profile operation failed. Check logs for details.",
+   "ja": "プロファイルの操作に失敗しました。くわしくはログを見てください。"
+  },
+  {
+   "en": "Name:",
+   "ja": "名前:"
+  },
+  {
+   "en": "Name",
+   "ja": "名前"
+  },
+  {
+   "en": "Profile display name",
+   "ja": "プロファイルの表示名"
+  },
+  {
+   "en": "Yes",
+   "ja": "はい"
+  },
+  {
+   "en": "No",
+   "ja": "いいえ"
+  },
+  {
+   "en": "Wynnmod Configuration",
+   "ja": "Wynnmod の設定"
+  },
+  {
+   "en": "Move Overlay",
+   "ja": "表示を動かす"
+  },
+  {
+   "en": "Profiles",
+   "ja": "プロファイル"
+  },
+  {
+   "en": "Previous",
+   "ja": "前へ"
+  },
+  {
+   "en": "Next",
+   "ja": "次へ"
+  },
+  {
+   "en": "Reset to default",
+   "ja": "初期値に戻す"
+  },
+  {
+   "en": "Move buttons",
+   "ja": "ボタンを動かす"
+  },
+  {
+   "en": "Apply hex",
+   "ja": "16 進の色を当てる"
+  },
+  {
+   "en": "Enabled",
+   "ja": "オン"
+  },
+  {
+   "en": "Edit Minimum Color",
+   "ja": "最小の色を編集"
+  },
+  {
+   "en": "Edit Maximum Color",
+   "ja": "最大の色を編集"
+  },
+  {
+   "en": "Parent Feature Disabled",
+   "ja": "親の機能がオフです"
+  },
+  {
+   "en": "Edit Overlay",
+   "ja": "表示を編集"
+  },
+  {
+   "en": "Paste coordinates from clipboard",
+   "ja": "クリップボードから座標を貼り付け"
+  },
+  {
+   "en": "Clipboard does not contain wynnmod coordinates!",
+   "ja": "クリップボードに Wynnmod の座標がありません！"
+  },
+  {
+   "en": "Pasted coordinates!",
+   "ja": "座標を貼り付けました！"
+  },
+  {
+   "en": "Add a color",
+   "ja": "色を足す"
+  },
+  {
+   "en": "Remove this color",
+   "ja": "この色を消す"
+  },
+  {
+   "en": "Threshold for this color, accepts double value 0 to 1\nClick to edit & Press enter or unfocus to update",
+   "ja": "この色になるしきい値です。0〜1 の小数が使えます\nクリックで編集し、Enter か選択を外すと更新します"
+  },
+  {
+   "en": "Type...",
+   "ja": "入力..."
+  },
+  {
+   "en": "Edit Color",
+   "ja": "色を編集"
+  },
+  {
+   "en": "🔍 Search for a feature...",
+   "ja": "🔍 機能を検索..."
+  },
+  {
+   "en": "Drag to edit overlay position",
+   "ja": "ドラッグで表示の位置を変えます"
+  },
+  {
+   "en": "Arrow keys §f- §8Move overlay by 5 pixels, 1 pixel if §7shift §8is held",
+   "ja": "矢印キー §f- §85 ピクセルずつ動かす（§7Shift §8を押しながらなら 1 ピクセル）"
+  },
+  {
+   "en": "Ctrl §f- §8Toggle background blur",
+   "ja": "Ctrl §f- §8背景のぼかしを切り替え"
+  },
+  {
+   "en": "Caps Lock §f- §8Toggle content preview",
+   "ja": "Caps Lock §f- §8中身のプレビューを切り替え"
+  },
+  {
+   "en": "Tab §f- §8Toggle all overlay preview",
+   "ja": "Tab §f- §8全部の表示のプレビューを切り替え"
+  },
+  {
+   "en": "Double-Click to edit this overlay!",
+   "ja": "ダブルクリックでこの表示を編集！"
+  },
+  {
+   "en": "Select a Feature from the left panel to configure its settings, filter features using category buttons on the top and the search bar above feature list",
+   "ja": "左の一覧から機能を選ぶと設定を変えられます。上の分類ボタンと、機能一覧の上の検索欄で絞り込めます"
+  },
+  {
+   "en": "Wynnmod Cosmetics",
+   "ja": "Wynnmod の見た目アイテム"
+  },
+  {
+   "en": "No Preview",
+   "ja": "プレビューなし"
+  },
+  {
+   "en": "Loading titles...",
+   "ja": "称号を読み込み中..."
+  },
+  {
+   "en": "Service unavailable, please come back later.",
+   "ja": "サービスが使えません。時間をおいてまた来てください。"
+  },
+  {
+   "en": "Retry",
+   "ja": "やり直す"
+  },
+  {
+   "en": "Failed to load titles",
+   "ja": "称号を読み込めませんでした"
+  },
+  {
+   "en": "No titles match filters",
+   "ja": "条件に合う称号がありません"
+  },
+  {
+   "en": "Search",
+   "ja": "検索"
+  },
+  {
+   "en": "Search...",
+   "ja": "検索..."
+  },
+  {
+   "en": "All Categories",
+   "ja": "全部の分類"
+  },
+  {
+   "en": "Unlocked",
+   "ja": "解放済み"
+  },
+  {
+   "en": "Locked",
+   "ja": "未解放"
+  },
+  {
+   "en": "Claimable",
+   "ja": "受け取れる"
+  },
+  {
+   "en": "← Back to titles",
+   "ja": "← 称号に戻る"
+  },
+  {
+   "en": "Title not found",
+   "ja": "称号が見つかりません"
+  },
+  {
+   "en": "Shader",
+   "ja": "シェーダー"
+  },
+  {
+   "en": "Progress",
+   "ja": "進み具合"
+  },
+  {
+   "en": "All Completed",
+   "ja": "全部完了"
+  },
+  {
+   "en": "Not started yet",
+   "ja": "まだ始めていません"
+  },
+  {
+   "en": "Completed",
+   "ja": "完了"
+  },
+  {
+   "en": "Tasks",
+   "ja": "課題"
+  },
+  {
+   "en": "Player titles are cosmetic tags displayed beneath nametags. They can be toggled under 'Player Nametag' in the config.\nYou can enable 'Show Self Nametag' in config ➜ 'Player Nametag' to see your own nametag and title in third-person.\nChanges may take up to 2 minutes before they are visible to all players.",
+   "ja": "称号は名前の下に出る見た目だけのタグです。設定の「Player Nametag」でオン・オフできます。\n設定 ➜「Player Nametag」で「Show Self Nametag」をオンにすると、三人称視点で自分の名前と称号が見えます。\n変更がほかのプレイヤー全員に見えるまで、最大 2 分かかることがあります。"
+  },
+  {
+   "en": "Left-Click to view progress",
+   "ja": "左クリックで進み具合を見る"
+  },
+  {
+   "en": "Currently equipped",
+   "ja": "装備中"
+  },
+  {
+   "en": "Highest Streak - TWP",
+   "ja": "最高連続記録 - TWP"
+  },
+  {
+   "en": "Highest Streak - TNA",
+   "ja": "最高連続記録 - TNA"
+  },
+  {
+   "en": "Highest Streak - TCC",
+   "ja": "最高連続記録 - TCC"
+  },
+  {
+   "en": "Highest Streak - NOL",
+   "ja": "最高連続記録 - NOL"
+  },
+  {
+   "en": "Highest Streak - NOG",
+   "ja": "最高連続記録 - NOG"
+  },
+  {
+   "en": "Highest Raid Streak",
+   "ja": "レイドの最高連続記録"
+  },
+  {
+   "en": "UUID:",
+   "ja": ""
+  },
+  {
+   "en": "Rank:",
+   "ja": "ランク:"
+  },
+  {
+   "en": "Position:",
+   "ja": "順位:"
+  },
+  {
+   "en": "Score:",
+   "ja": "スコア:"
+  },
+  {
+   "en": "Empty...",
+   "ja": "空っぽ..."
+  },
+  {
+   "en": "Error, try again later",
+   "ja": "エラー。あとでもう一度試してください"
+  },
+  {
+   "en": "Wynncraft Loot Pools",
+   "ja": "Wynncraft のルートプール"
+  },
+  {
+   "en": "Refresh",
+   "ja": "更新"
+  },
+  {
+   "en": "Failed",
+   "ja": "失敗"
+  },
+  {
+   "en": "Popular",
+   "ja": "人気"
+  },
+  {
+   "en": "Popular!",
+   "ja": "人気！"
+  },
+  {
+   "en": "Average Pulls Per Item",
+   "ja": "アイテム 1 個あたりの平均引き回数"
+  },
+  {
+   "en": "Not enough data yet this week, results may not be accurate.",
+   "ja": "今週はまだデータが少ないので、結果が正しくないかもしれません。"
+  },
+  {
+   "en": "Shiny:",
+   "ja": "シャイニー:"
+  },
+  {
+   "en": "Mythic Gear:",
+   "ja": "ミシック装備:"
+  },
+  {
+   "en": "Corkian Augment:",
+   "ja": "コーカス製オーグメント:"
+  },
+  {
+   "en": "Ward:",
+   "ja": "ウォード:"
+  },
+  {
+   "en": "Any:",
+   "ja": "どれか:"
+  },
+  {
+   "en": "Terminating instructor: Uncaught exception during instructions",
+   "ja": "操作を止めました: 操作中に想定外のエラーが起きました"
+  },
+  {
+   "en": "You have disabled Party Ping",
+   "ja": "パーティーピンをオフにしています"
+  },
+  {
+   "en": "Click to allow",
+   "ja": "クリックで許可"
+  },
+  {
+   "en": "Click to ignore",
+   "ja": "クリックで無視"
+  },
+  {
+   "en": "You",
+   "ja": "自分"
+  },
+  {
+   "en": "Party List",
+   "ja": "パーティー一覧"
+  },
+  {
+   "en": "Party Ping Settings",
+   "ja": "パーティーピンの設定"
+  },
+  {
+   "en": "Click the ping icon to ignore a player's wynnmod pings",
+   "ja": "ピンのアイコンをクリックすると、そのプレイヤーの Wynnmod のピンを無視します"
+  },
+  {
+   "en": "No party members found",
+   "ja": "パーティーメンバーがいません"
+  },
+  {
+   "en": "You are not in a party",
+   "ja": "パーティーに入っていません"
+  },
+  {
+   "en": "Wynnmod Statistics",
+   "ja": "Wynnmod の統計"
+  },
+  {
+   "en": "Click to toggle Cumulative Mode",
+   "ja": "クリックで累計モードを切り替え"
+  },
+  {
+   "en": "Cumulative mode is not available",
+   "ja": "累計モードは使えません"
+  },
+  {
+   "en": "Cumulative",
+   "ja": "累計"
+  },
+  {
+   "en": "Average Time",
+   "ja": "平均時間"
+  },
+  {
+   "en": "Completions",
+   "ja": "クリア数"
+  },
+  {
+   "en": "Fails",
+   "ja": "失敗数"
+  },
+  {
+   "en": "spent",
+   "ja": "かかった"
+  },
+  {
+   "en": "Completions:",
+   "ja": "クリア数:"
+  },
+  {
+   "en": "Fails:",
+   "ja": "失敗数:"
+  },
+  {
+   "en": "Best Time:",
+   "ja": "最速タイム:"
+  },
+  {
+   "en": "Average Time:",
+   "ja": "平均時間:"
+  },
+  {
+   "en": "Consecutive Encounters:",
+   "ja": "連続の回数:"
+  },
+  {
+   "en": "- Current:",
+   "ja": "- 今:"
+  },
+  {
+   "en": "- Highest:",
+   "ja": "- 最高:"
+  },
+  {
+   "en": "Raid Details",
+   "ja": "レイドの詳細"
+  },
+  {
+   "en": "Hover a material to view its statistics",
+   "ja": "素材にカーソルを合わせると統計が見られます"
+  },
+  {
+   "en": "Total Gathered",
+   "ja": "集めた合計"
+  },
+  {
+   "en": "Tier 3 Gathered",
+   "ja": "ティア 3 の数"
+  },
+  {
+   "en": "Tier 3 Chance",
+   "ja": "ティア 3 の確率"
+  },
+  {
+   "en": "Lv.",
+   "ja": ""
+  },
+  {
+   "en": "Total Gathered:",
+   "ja": "集めた合計:"
+  },
+  {
+   "en": "T1",
+   "ja": ""
+  },
+  {
+   "en": "T2",
+   "ja": ""
+  },
+  {
+   "en": "T3",
+   "ja": ""
+  },
+  {
+   "en": "Time Spent:",
+   "ja": "かけた時間:"
+  },
+  {
+   "en": "Time Per T3:",
+   "ja": "T3 1 個あたりの時間:"
+  },
+  {
+   "en": "Gathering Materials",
+   "ja": "採集した素材"
+  },
+  {
+   "en": "All-time Statistics",
+   "ja": "全期間の統計"
+  },
+  {
+   "en": "XP Gained",
+   "ja": "得た経験値"
+  },
+  {
+   "en": "Mats Gathered",
+   "ja": "集めた素材"
+  },
+  {
+   "en": "Gathering",
+   "ja": "採集"
+  },
+  {
+   "en": "Nodes Destroyed:",
+   "ja": "壊したノード:"
+  },
+  {
+   "en": "Material Gathered:",
+   "ja": "集めた素材:"
+  },
+  {
+   "en": "Failed:",
+   "ja": "失敗:"
+  },
+  {
+   "en": "Times shown here are from the Wynncraft timer. For real times, see Raid Details.",
+   "ja": "ここの時間は Wynncraft のタイマーのものです。実際の時間はレイドの詳細を見てください。"
+  },
+  {
+   "en": "Win Rate",
+   "ja": "勝率"
+  },
+  {
+   "en": "Sr Gained",
+   "ja": "得た SR"
+  },
+  {
+   "en": "Emeralds Gained",
+   "ja": "得たエメラルド"
+  },
+  {
+   "en": "Win Rate:",
+   "ja": "勝率:"
+  },
+  {
+   "en": "Worst Time:",
+   "ja": "最遅タイム:"
+  },
+  {
+   "en": "Emeralds:",
+   "ja": "エメラルド:"
+  },
+  {
+   "en": "Reward Breakdown",
+   "ja": "報酬の内訳"
+  },
+  {
+   "en": "Recent Offers",
+   "ja": "最近出た報酬"
+  },
+  {
+   "en": "Recent Accepts",
+   "ja": "最近受け取った報酬"
+  },
+  {
+   "en": "Reward Rolls",
+   "ja": "報酬の抽選"
+  },
+  {
+   "en": "Accepts",
+   "ja": "受け取り"
+  },
+  {
+   "en": "Effective Pulls",
+   "ja": "実質の引き回数"
+  },
+  {
+   "en": "Accepted Emeralds",
+   "ja": "受け取ったエメラルド"
+  },
+  {
+   "en": "Major Rewards Offered",
+   "ja": "出た大きな報酬"
+  },
+  {
+   "en": "Major Rewards Accepted",
+   "ja": "受け取った大きな報酬"
+  },
+  {
+   "en": "No rewards tracked yet.",
+   "ja": "まだ記録した報酬がありません。"
+  },
+  {
+   "en": "Lootrun Rewards",
+   "ja": "ルートランの報酬"
+  },
+  {
+   "en": "Major Rewards:",
+   "ja": "大きな報酬:"
+  },
+  {
+   "en": "Select",
+   "ja": "選ぶ"
+  },
+  {
+   "en": "Overview",
+   "ja": "概要"
+  },
+  {
+   "en": "Toggle",
+   "ja": "切り替え"
+  },
+  {
+   "en": "in graph",
+   "ja": "（グラフ）"
+  },
+  {
+   "en": "Click to claim",
+   "ja": "クリックで受け取る"
+  },
+  {
+   "en": "Requirement cannot progress:",
+   "ja": "条件が進められません:"
+  },
+  {
+   "en": "Click to claim the rewards",
+   "ja": "クリックで報酬を受け取る"
+  },
+  {
+   "en": "Complete tasks",
+   "ja": "課題をこなす"
+  },
+  {
+   "en": "No tasks",
+   "ja": "課題なし"
+  },
+  {
+   "en": "Rewards",
+   "ja": "報酬"
+  },
+  {
+   "en": "Rewards:",
+   "ja": "報酬:"
+  },
+  {
+   "en": "Click to edit & Press enter or unfocus to update",
+   "ja": "クリックで編集し、Enter か選択を外すと更新します"
+  },
+  {
+   "en": "Click to edit & Press enter or unfocus to update\n\nMinecraft formatting codes and custom color codes of the form &#ABCDEF are allowed",
+   "ja": "クリックで編集し、Enter か選択を外すと更新します\n\nMinecraft の書式コードと、&#ABCDEF の形の色コードが使えます"
+  },
+  {
+   "en": "Equip",
+   "ja": "装備する"
+  },
+  {
+   "en": "Equipped",
+   "ja": "装備中"
+  },
+  {
+   "en": "Click to unequip",
+   "ja": "クリックで外す"
+  },
+  {
+   "en": "This wynnmod version is for beta Wynncraft, features and services may not function properly on main server!",
+   "ja": "この Wynnmod はベータ版 Wynncraft 用です。本サーバーでは機能やサービスが正しく動かないことがあります！"
+  },
+  {
+   "en": "Welcome to wynnmod!",
+   "ja": "Wynnmod へようこそ！"
+  },
+  {
+   "en": "Pick a preset for your config profile",
+   "ja": "設定プロファイルのプリセットを選んでください"
+  },
+  {
+   "en": "Settings can be changed later",
+   "ja": "設定はあとから変えられます"
+  },
+  {
+   "en": "Your wynnmod config was migrated to the new profile system!",
+   "ja": "Wynnmod の設定を新しいプロファイルのしくみに移しました！"
+  },
+  {
+   "en": "Your settings were kept in a Default profile",
+   "ja": "今までの設定は Default プロファイルに残してあります"
+  },
+  {
+   "en": "Manage profiles and presets in the profile screen",
+   "ja": "プロファイルとプリセットはプロファイル画面で管理できます"
+  },
+  {
+   "en": "Open config profiles",
+   "ja": "設定プロファイルを開く"
+  },
+  {
+   "en": "Join wynnmod discord to report bugs and suggest changes!",
+   "ja": "Wynnmod の Discord に入って、不具合の報告や改善の提案をしてください！"
+  },
+  {
+   "en": "[Don't show again]",
+   "ja": "[次から出さない]"
+  },
+  {
+   "en": "Click to never show this message again!",
+   "ja": "クリックすると、このメッセージは二度と出ません！"
+  },
+  {
+   "en": "Turned off discord invitation on join",
+   "ja": "参加時の Discord の案内をオフにしました"
+  },
+  {
+   "en": "Use §b/wynnmod discord §ffor wynnmod discord invite link",
+   "ja": "Wynnmod の Discord の招待リンクは §b/wynnmod discord §fで出せます"
+  },
+  {
+   "en": "Raid Telemetry",
+   "ja": "レイドの記録送信"
+  },
+  {
+   "en": "Gathering Telemetry",
+   "ja": "採集の記録送信"
+  },
+  {
+   "en": "Lootrun Rewards Telemetry",
+   "ja": "ルートラン報酬の記録送信"
+  },
+  {
+   "en": "Party List Telemetry",
+   "ja": "パーティー一覧の記録送信"
+  },
+  {
+   "en": "Building tree...",
+   "ja": "ツリーを作っています..."
+  },
+  {
+   "en": "Ability Loadout",
+   "ja": "ロードアウト"
+  },
+  {
+   "en": "No selected loadout",
+   "ja": "ロードアウトが選ばれていません"
+  },
+  {
+   "en": "Manage",
+   "ja": "管理"
+  },
+  {
+   "en": "Edit Title",
+   "ja": "名前を編集"
+  },
+  {
+   "en": "Click the title or this to start editing & Press enter to update\n\nMinecraft formatting codes and custom color codes of the form &#ABCDEF are allowed",
+   "ja": "名前かここをクリックで編集を始め、Enter で更新します\n\nMinecraft の書式コードと、&#ABCDEF の形の色コードが使えます"
+  },
+  {
+   "en": "Save Loadout",
+   "ja": "ロードアウトを保存"
+  },
+  {
+   "en": "Delete Loadout",
+   "ja": "ロードアウトを消す"
+  },
+  {
+   "en": "Double-Click §cto delete this ability loadout from saved records",
+   "ja": "ダブルクリック§cで、このロードアウトを保存記録から消します"
+  },
+  {
+   "en": "Ability Tree",
+   "ja": "アビリティツリー"
+  },
+  {
+   "en": "Undo",
+   "ja": "元に戻す"
+  },
+  {
+   "en": "Click to undo",
+   "ja": "クリックで元に戻す"
+  },
+  {
+   "en": "Redo",
+   "ja": "やり直す"
+  },
+  {
+   "en": "Click to redo",
+   "ja": "クリックでやり直す"
+  },
+  {
+   "en": "Share",
+   "ja": "共有"
+  },
+  {
+   "en": "Share with Party",
+   "ja": "パーティーに共有"
+  },
+  {
+   "en": "Click to share this ability loadout with your party members",
+   "ja": "クリックでこのロードアウトをパーティーメンバーに共有します"
+  },
+  {
+   "en": "Copy Share String",
+   "ja": "共有用の文字列をコピー"
+  },
+  {
+   "en": "Click to copy ability loadout share string to your clipboard, send it in any chat to share the tree with wynnmod users",
+   "ja": "クリックでロードアウトの共有用の文字列をクリップボードにコピーします。どのチャットに送っても、Wynnmod ユーザーにツリーを共有できます"
+  },
+  {
+   "en": "Metadata",
+   "ja": "情報"
+  },
+  {
+   "en": "File location",
+   "ja": "ファイルの場所"
+  },
+  {
+   "en": "Creation date",
+   "ja": "作った日"
+  },
+  {
+   "en": "Copied Ability Loadout share string to clipboard!",
+   "ja": "ロードアウトの共有用の文字列をクリップボードにコピーしました！"
+  },
+  {
+   "en": "Copy of",
+   "ja": "コピー:"
+  },
+  {
+   "en": "Click to retry (May take a few seconds!)",
+   "ja": "クリックでやり直す（数秒かかることがあります！）"
+  },
+  {
+   "en": "Loading character data...",
+   "ja": "キャラクターのデータを読み込み中..."
+  },
+  {
+   "en": "Reloading data...",
+   "ja": "データを読み込み直しています..."
+  },
+  {
+   "en": "Select this loadout",
+   "ja": "このロードアウトを選ぶ"
+  },
+  {
+   "en": "Open in management menu",
+   "ja": "管理メニューで開く"
+  },
+  {
+   "en": "Share loadout with party",
+   "ja": "ロードアウトをパーティーに共有"
+  },
+  {
+   "en": "Add loadout of your current class",
+   "ja": "今のクラスのロードアウトを足す"
+  },
+  {
+   "en": "Add empty",
+   "ja": "空の"
+  },
+  {
+   "en": "loadout",
+   "ja": "ロードアウト"
+  },
+  {
+   "en": "Open Folder",
+   "ja": "フォルダーを開く"
+  },
+  {
+   "en": "Open folder in file explorer",
+   "ja": "エクスプローラーでフォルダーを開きます"
+  },
+  {
+   "en": "Reload Data",
+   "ja": "データを読み込み直す"
+  },
+  {
+   "en": "Reload loadout data from files",
+   "ja": "ファイルからロードアウトのデータを読み込み直します"
+  },
+  {
+   "en": "Show all classes",
+   "ja": "全部のクラスを表示"
+  },
+  {
+   "en": "Show only",
+   "ja": "絞り込み:"
+  },
+  {
+   "en": "loadouts",
+   "ja": "ロードアウト"
+  },
+  {
+   "en": "Cannot add tree while reloading data!",
+   "ja": "データの読み込み直し中はツリーを足せません！"
+  },
+  {
+   "en": "Cannot add loadout because we cannot detect your current character! Try /class",
+   "ja": "今のキャラクターがわからないので、ロードアウトを足せません！ /class を試してください"
+  },
+  {
+   "en": "Failed to add tree",
+   "ja": "ツリーを足せませんでした"
+  },
+  {
+   "en": "Show recently viewed ability loadouts",
+   "ja": "最近見たロードアウトを表示します"
+  },
+  {
+   "en": "Recents",
+   "ja": "最近"
+  },
+  {
+   "en": "Show saved ability loadouts",
+   "ja": "保存したロードアウトを表示します"
+  },
+  {
+   "en": "Saved",
+   "ja": "保存済み"
+  },
+  {
+   "en": "Show ability loadouts of your characters",
+   "ja": "自分のキャラクターのロードアウトを表示します"
+  },
+  {
+   "en": "{p} Enabled",
+   "ja": "{p} オン"
+  }
+ ]
+}

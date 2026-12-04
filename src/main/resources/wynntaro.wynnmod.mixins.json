@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wynntaro.compat.mixin.wynnmod",
+  "plugin": "wynntaro.compat.Gate$ForWynnMod",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "DrawItemTooltipMixin",
+    "UiTextInterfaceMixin",
+    "UiTextMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

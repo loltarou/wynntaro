@@ -1,0 +1,14 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "wynntaro:mplus1p-regular.ttf",
+      "size": 9,
+      "oversample": 4,
+      "shift": [
+        0,
+        10
+      ]
+    }
+  ]
+}

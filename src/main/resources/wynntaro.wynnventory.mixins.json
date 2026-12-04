@@ -1,0 +1,16 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wynntaro.compat.mixin.wynnventory",
+  "plugin": "wynntaro.compat.Gate$ForWynnventory",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ButtonLabelMixin",
+    "FavouriteToastMixin",
+    "PriceWindowMixin",
+    "TextWidgetMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

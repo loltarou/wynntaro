@@ -1,0 +1,22 @@
+{
+ "format": 1,
+ "note": "遊んでいる間に受け口に届いた「訳のなかった文」を Claude が訳したもの（tools/届いた文を訳す.cjs）",
+ "entries": [
+  {"en":"Character Info","ja":"キャラクター情報"},
+  {"en":"Upgrade your Strength skill","ja":"筋力のスキルを上げる"},
+  {"en":"Upgrade your Intelligence skill","ja":"知力のスキルを上げる"},
+  {"en":"Upgrade your Dexterity skill","ja":"器用さのスキルを上げる"},
+  {"en":"Upgrade your Defence skill","ja":"防御力のスキルを上げる"},
+  {"en":"Upgrade your Agility skill","ja":"敏捷のスキルを上げる"},
+  {"en":"Unidentified Relik","ja":"未鑑定のレリック"},
+  {"en":"Unidentified Wand","ja":"未鑑定のワンド"},
+  {"en":"Unidentified Dagger","ja":"未鑑定のダガー"},
+  {"en":"Unidentified Chestplate","ja":"未鑑定のチェストプレート"},
+  {"en":"Upgrade your {#} Strength skill","ja":"{#} 筋力のスキルを上げる"},
+  {"en":"Upgrade your {#} Dexterity skill","ja":"{#} 器用さのスキルを上げる"},
+  {"en":"Upgrade your {#} Intelligence skill","ja":"{#} 知力のスキルを上げる"},
+  {"en":"Upgrade your {#} Defence skill","ja":"{#} 防御力のスキルを上げる"},
+  {"en":"Upgrade your {#} Agility skill","ja":"{#} 敏捷のスキルを上げる"},
+  {"en":"Content Book","ja":"コンテンツブック"}
+ ]
+}

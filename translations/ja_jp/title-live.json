@@ -1,0 +1,10 @@
+{
+ "format": 1,
+ "note": "遊んでいる間に受け口に届いた「訳のなかった文」を Claude が訳したもの（tools/届いた文を訳す.cjs）",
+ "entries": [
+  {"en":"Joining queue in {~} seconds","ja":"{~1} 秒後に順番待ちに入る"},
+  {"en":"Joining queue now","ja":"順番待ちに入る"},
+  {"en":"You are AFK","ja":"放置中"},
+  {"en":"Move to rejoin","ja":"動くと戻る"}
+ ]
+}

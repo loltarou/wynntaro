@@ -1,0 +1,23 @@
+{
+ "format": 1,
+ "note": "遊んでいる間に受け口に届いた「訳のなかった文」を Claude が訳したもの（tools/届いた文を訳す.cjs）",
+ "entries": [
+  {"en":"Find a party or queue for a raid","ja":"パーティーを探すか、レイドの順番待ちに並ぶ"},
+  {"en":"Free Crate Available!","ja":"無料クレートを受け取れる！"},
+  {"en":"Click to claim","ja":"クリックで受け取る"},
+  {"en":"Click to browse Store","ja":"クリックでストアを見る"},
+  {"en":"Ranks, Crates,","ja":"ランク・クレート・"},
+  {"en":"Pets & more!","ja":"ペットなど！"},
+  {"en":"Grook Pet","ja":"グルークのペット"},
+  {"en":"Claim for free!","ja":"無料で受け取れる！"},
+  {"en":"Buy & sell items","ja":"アイテムの売り買いは"},
+  {"en":"on the market","ja":"マーケットで"},
+  {"en":"Corkus Citizen","ja":"コーカスの住民"},
+  {"en":"Exchange Merchant","ja":"両替商人"},
+  {"en":"Corkus City","ja":"コーカスシティ"},
+  {"en":"Click for Options","ja":"クリックで操作を選ぶ"},
+  {"en":"< Season {~} - Top {~} >","ja":"< シーズン {~1} - 上位 {~2} >"},
+  {"en":"Click to go to your housing plot","ja":"クリックで自分のハウジングの土地へ行く"},
+  {"en":"Embrace consumerism","ja":"消費を楽しもう"}
+ ]
+}

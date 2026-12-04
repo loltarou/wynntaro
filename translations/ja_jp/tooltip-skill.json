@@ -1,0 +1,24 @@
+{
+ "format": 1,
+ "note": "スキルポイントを振る画面（キャラクター情報の 筋力・器用さ・知力・防御力・敏捷）の説明。英文は Wynncraft のもの。アイコンは照合で外れるので鍵にも訳にも入れない。",
+ "entries": [
+  {"en":"Upgrade your Strength skill","ja":"筋力のスキルを上げる"},
+  {"en":"Upgrade your Dexterity skill","ja":"器用さのスキルを上げる"},
+  {"en":"Upgrade your Intelligence skill","ja":"知力のスキルを上げる"},
+  {"en":"Upgrade your Defence skill","ja":"防御力のスキルを上げる"},
+  {"en":"Upgrade your Agility skill","ja":"敏捷のスキルを上げる"},
+  {"en":"Now","ja":"今"},
+  {"en":"Next","ja":"次"},
+  {"en":"{~} points","ja":"{~1} ポイント"},
+  {"en":"* Modified by your gear (+{~})","ja":"* 装備で +{~1} されている"},
+  {"en":"Each point in this skill will increase any damage you deal, and increase the Earth damage you may inflict","ja":"このスキルに 1 ポイント振るごとに、与えるダメージがすべて増え、地ダメージも増える"},
+  {"en":"Each point in this skill will increase the chance to do a critical hit (doubling damage), and increase the Thunder damage you may inflict","ja":"このスキルに 1 ポイント振るごとに、クリティカル（ダメージ 2 倍）が出やすくなり、雷ダメージも増える"},
+  {"en":"Each point in this skill will increase your maximum mana, the Water damage you may inflict, and reduce spell costs","ja":"このスキルに 1 ポイント振るごとに、最大マナと水ダメージが増え、スペルの消費マナが減る"},
+  {"en":"Each point in this skill will reduce any damage you take, and increase the Fire damage you may inflict","ja":"このスキルに 1 ポイント振るごとに、受けるダメージが減り、火ダメージが増える"},
+  {"en":"Each point in this skill will increase the chance to dodge attacks ({~}% damage reduction), and increase the Air damage you may inflict","ja":"このスキルに 1 ポイント振るごとに、攻撃をかわしやすくなり（かわすとダメージ {~1}% 減）、風ダメージも増える"},
+  {"en":"Spell Cost Reduction: {~}%","ja":"スペルの消費マナ軽減: {~1}%"},
+  {"en":"Left-Click to add {~} point","ja":"左クリックで {~1} ポイント振る"},
+  {"en":"Right-Click to remove {~} point","ja":"右クリックで {~1} ポイント戻す"},
+  {"en":"Hold Shift to modify by {~}","ja":"Shift を押しながらだと {~1} ずつ変わる"}
+ ]
+}

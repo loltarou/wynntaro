@@ -1,0 +1,7 @@
+{
+ "format": 1,
+ "note": "アクションバー（体力の上の文字）。会話は dialogue.json。Wynnscribe の形（翻訳口/public/ja_jp.json）から変換した行（note が「Wynnscribe から」）と、手で足した行。変換し直しても手で足した行は残る。",
+ "entries": [
+
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wynntaro.compat.mixin.wms",
+  "plugin": "wynntaro.compat.Gate$ForWms",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ItemRowMixin",
+    "UiTextMixin",
+    "WynnItemSearchMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

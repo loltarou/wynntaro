@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "note": "遊んでいる間に受け口に届いた「訳のなかった文」を Claude が訳したもの（tools/届いた文を訳す.cjs）",
+ "entries": [
+  {"en":"Purchase crates for cosmetic items like Weapon Skins,","ja":"クレートを買うと、武器スキン・"},
+  {"en":"Pets, Particle Effects, Hats and much more! Visit","ja":"ペット・パーティクル・帽子など見た目のアイテムがいろいろ手に入る！詳しくは"},
+  {"en":"Did you know you can purchase Wynncraft store perks","ja":"Wynncraft ストアの特典は、"},
+  {"en":"without having to spend money? Simply purchase Silverbull","ja":"お金を使わなくても手に入る。シルバーブルシェアを"},
+  {"en":"Shares on the Trade Market with emeralds! Visit","ja":"トレードマーケットでエメラルドで買うだけ！詳しくは"},
+  {"en":"[!] Congratulations to {u} for reaching combat level {~}!","ja":"[!] {u} が戦闘レベル {~1} になった！おめでとう！"}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "format": 1,
+ "note": "Wynntils の地図の領地の説明（資源・財源・防衛・持っている時間）。英文は Wynncraft・Wynntils のもの。",
+ "entries": [
+  {"en":"+{~} Emeralds per Hour","ja":"+{~1} エメラルド/時"},
+  {"en":"+{~} Ore per Hour","ja":"+{~1} 鉱石/時"},
+  {"en":"+{~} Wood per Hour","ja":"+{~1} 木材/時"},
+  {"en":"+{~} Fish per Hour","ja":"+{~1} 魚/時"},
+  {"en":"+{~} Crops per Hour","ja":"+{~1} 作物/時"},
+  {"en":"{~}/{~} Emeralds stored","ja":"エメラルドの蓄え {~1}/{~2}"},
+  {"en":"{~}/{~} Ore stored","ja":"鉱石の蓄え {~1}/{~2}"},
+  {"en":"{~}/{~} Wood stored","ja":"木材の蓄え {~1}/{~2}"},
+  {"en":"{~}/{~} Fish stored","ja":"魚の蓄え {~1}/{~2}"},
+  {"en":"{~}/{~} Crops stored","ja":"作物の蓄え {~1}/{~2}"},
+  {"en":"Treasury:","ja":"財源:"},
+  {"en":"Territory Defences:","ja":"領地の守り:"},
+  {"en":"Time Held:","ja":"持っている時間:"}
+ ]
+}

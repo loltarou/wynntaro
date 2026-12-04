@@ -1,0 +1,1092 @@
+種類	鍵・英語	見つけた場所	今の訳
+言葉	Copy Item NBT	Copy Item NBT	
+言葉	Copy Mount Stats	Copy Mount Stats	
+言葉	Hotkey 1	Hotkey 1	
+言葉	Hotkey 2	Hotkey 2	
+言葉	Hotkey 3	Hotkey 3	
+言葉	Hotkey 4	Hotkey 4	
+言葉	Hotkey 5	Hotkey 5	
+言葉	Hotkey 6	Hotkey 6	
+言葉	Open Config	Open Config	
+言葉	Ping World	Ping World	
+言葉	Scan Party	Scan Party	
+言葉	key.category.wynnmod.default	Wynnmod	
+焼き込み	Unable to execute!	ChatClickActionCommand	
+焼き込み	Wynnmod Emojis	EmojisCommand	
+焼き込み	Finding Wynncraft Item:	FindItemCommand	
+焼き込み	/wynnmod§7§n §b§ncommand§r §7to view available commands	HelpCommand	
+焼き込み	/wynnmod§7§n §e§nconfig§r §7to open config menu	HelpCommand	
+焼き込み	Report bugs §7or§6 suggest features §7in our discord!	HelpCommand	
+焼き込み	/wynnmod§7§n §9§ndiscord§r §7for discord invite link	HelpCommand	
+焼き込み	Click to run §f/wynnmod §9discord	HelpCommand	
+焼き込み	Click to run §f/wynnmod §econfig	HelpCommand	
+焼き込み	Click to run §f/wynnmod §bcommand	HelpCommand	
+焼き込み	Wynncraft Leaderboards	LeaderboardCommands	
+焼き込み	:/	LeaderboardCommands	
+焼き込み	Invalid object identifier!	LeaderboardCommands	
+焼き込み	Not in your favourite list!	LeaderboardCommands	
+焼き込み	Click to add to favorite	LeaderboardCommands, FeatureFavoriteWidget	
+焼き込み	Your party is no longer public.	PublicPartyCommand	
+焼き込み	Your party is now public. §aAutomatic invitations will be sent when receiving direct messages §f"!pme§f" §aor §f"!p <ign>§f" \n§4⚠ §r§cMake sure you're the party leader!	PublicPartyCommand	
+焼き込み	- Total -	RaidInfoCommand	
+焼き込み	- Raids -	RaidInfoCommand	
+焼き込み	This player has Main Access as private!	RaidInfoCommand	
+焼き込み	W/L	RaidInfoCommand	
+焼き込み	- Completions -	RaidInfoCommand	
+焼き込み	- Guild Raids -	RaidInfoCommand	
+焼き込み	- Rankings -	RaidInfoCommand	
+焼き込み	- No Ranking Info -	RaidInfoCommand	
+焼き込み	Total wynncraft playtime	RaidInfoCommand	
+焼き込み	Empty party info	ScanPartyCommand	
+焼き込み	Scanning party members:	ScanPartyCommand	
+焼き込み	,	ScanPartyCommand	
+焼き込み	and	ScanPartyCommand	
+焼き込み	Error fetching raid session data!	SessionCommand	
+焼き込み	You have no active gathering sessions!	SessionCommand	
+焼き込み	Error fetching gather session data!	SessionCommand	
+焼き込み	- Combat Level -	StatisticsCommand	
+焼き込み	Level Progress	StatisticsCommand	
+焼き込み	- Total Level -	StatisticsCommand	
+焼き込み	- Skill Points -	StatisticsCommand	
+焼き込み	View ability tree	StatisticsCommand	
+焼き込み	- Profession Levels -	StatisticsCommand	
+焼き込み	Total Level	StatisticsCommand	
+焼き込み	- Total Character Statistics -	StatisticsCommand	
+焼き込み	Total	StatisticsCommand	
+焼き込み	Average	StatisticsCommand	
+焼き込み	- Global Data -	StatisticsCommand	
+焼き込み	- Featured Stats -	StatisticsCommand	
+焼き込み	Invalid Player Uuid	TreeDisplayCommand	
+焼き込み	Already connected!	WynnmodCommands	
+焼き込み	Connecting...	WynnmodCommands	
+焼き込み	Cleared all session caches	WynnmodCommands	
+焼き込み	Click to join our discord!	WynnmodCommands	
+焼き込み	Click to open	WynnmodCommands, OnJoinHintService	
+焼き込み	Example Header	OverlaysConfiguration$OverlayFont	
+焼き込み	Example Text	OverlaysConfiguration$OverlayFont	
+焼き込み	Overlays Configuration	OverlaysConfiguration	
+焼き込み	Find all available overlays and modify them to your liking	OverlaysConfiguration	
+焼き込み	Open Menu	OverlaysConfiguration, WynnmodLeaderboardsFeature, RaidStreakFeature	
+焼き込み	Overlay Management	OverlaysConfiguration, LootrunOverlaysFeature	
+焼き込み	Select and configure overlays	OverlaysConfiguration	
+焼き込み	Overlay Font Style	OverlaysConfiguration	
+焼き込み	Change what style text on applicable overlays should be	OverlaysConfiguration	
+焼き込み	Overlays	OverlaysConfiguration, ItemOverlayFeature	
+焼き込み	Whole Message	ChatCopyFeature$CopyStyle	
+焼き込み	Copies original whole message	ChatCopyFeature$CopyStyle	
+焼き込み	Chat Line	ChatCopyFeature$CopyStyle	
+焼き込み	Only copies selected chat line	ChatCopyFeature$CopyStyle	
+焼き込み	Copies the message as json string	ChatCopyFeature$CopyStyle	
+焼き込み	Chat Copy	ChatCopyFeature	
+焼き込み	Right-click chat to copy	ChatCopyFeature	
+焼き込み	No Special Characters	ChatCopyFeature	
+焼き込み	Filters out special characters before copying chat to your clipboard	ChatCopyFeature	
+焼き込み	Chat Feedback	ChatCopyFeature	
+焼き込み	Sends chat feedback after successfully copying to clipboard	ChatCopyFeature	
+焼き込み	Copy Content	ChatCopyFeature	
+焼き込み	Behavior of copying chat	ChatCopyFeature	
+焼き込み	Chat Emojis	EmojiFeature	
+焼き込み	Custom chat emojis, use "/wynnmod emoji" to show list	EmojiFeature	
+焼き込み	Chat Suggestions	EmojiFeature	
+焼き込み	Suggest emojis while an unclosed :emoji is in chat	EmojiFeature	
+焼き込み	Hotkey	HotkeyFeature	
+焼き込み	Sends chat message on pressing keybind, prefix with "/" to send a command instead\nSet up keybind in Options -> Controls -> Key Binds -> Wynnmod	HotkeyFeature	
+焼き込み	Hotkey 1	HotkeyFeature	
+焼き込み	Hotkey 2	HotkeyFeature	
+焼き込み	Hotkey 3	HotkeyFeature	
+焼き込み	Hotkey 4	HotkeyFeature	
+焼き込み	Hotkey 5	HotkeyFeature	
+焼き込み	Hotkey 6	HotkeyFeature	
+焼き込み	Reveal Nickname	NicknameFeature	
+焼き込み	Reveal nicknamed players in chat	NicknameFeature	
+焼き込み	's nickname is	NicknameFeature	
+焼き込み	Radiance Reminder	RadianceReminderFeature	
+焼き込み	Reminds you to cast radiance whenever it's off cooldown	RadianceReminderFeature	
+焼き込み	Overlay Duration	RadianceReminderFeature, RepairNotificationFeature, GatheringStatTrackerFeature	
+焼き込み	How long should the reminder be displayed on the screen	RadianceReminderFeature	
+焼き込み	Reminder Delay	RadianceReminderFeature	
+焼き込み	How long should the feature wait to remind you after radiance is off cooldown	RadianceReminderFeature	
+焼き込み	Radiance Reminder Overlay	RadianceReminderFeature	
+焼き込み	Overlay reminder for casting radiance, enabling this does not disable the chat message	RadianceReminderFeature	
+焼き込み	RADIANCE	RadianceReminderFeature	
+焼き込み	Status Tracker	StatusTrackerFeature	
+焼き込み	Create customizable overlays that track any status effects by name.	StatusTrackerFeature	
+焼き込み	Countdown Colors	StatusTrackerFeature	
+焼き込み	Color for the countdown text, as a fraction of the total countdown time	StatusTrackerFeature	
+焼き込み	+ Add Overlay	StatusTrackerFeature	
+焼き込み	Add Overlay Slot	StatusTrackerFeature	
+焼き込み	Add a status tracker slot	StatusTrackerFeature	
+焼き込み	Archetype Templates	StatusTrackerFeature	
+焼き込み	+ Acolyte Template	StatusTrackerFeature	
+焼き込み	Add Acolyte Template	StatusTrackerFeature	
+焼き込み	Add a status tracker slot with Acolyte template, you may further customize it to your liking!	StatusTrackerFeature	
+焼き込み	+ Trickster Template	StatusTrackerFeature	
+焼き込み	Add Trickster Template	StatusTrackerFeature	
+焼き込み	Add a status tracker slot with Trickster template, you may further customize it to your liking!	StatusTrackerFeature	
+焼き込み	+ Riftwalker Template	StatusTrackerFeature	
+焼き込み	Add Riftwalker Template	StatusTrackerFeature	
+焼き込み	Add a status tracker slot with Riftwalker template, you may further customize it to your liking!	StatusTrackerFeature	
+焼き込み	+ Light Bender Template	StatusTrackerFeature	
+焼き込み	Add Light Bender Template	StatusTrackerFeature	
+焼き込み	Add a status tracker slot with Light Bender template, you may further customize it to your liking!	StatusTrackerFeature	
+焼き込み	+ Paladin Template	StatusTrackerFeature	
+焼き込み	Add Paladin Template	StatusTrackerFeature	
+焼き込み	Add a status tracker slot with Paladin template, you may further customize it to your liking!	StatusTrackerFeature	
+焼き込み	+ Ritualist Template	StatusTrackerFeature	
+焼き込み	Add Ritualist Template	StatusTrackerFeature	
+焼き込み	Add a status tracker slot with Ritualist template, you may further customize it to your liking!	StatusTrackerFeature	
+焼き込み	+ Boltslinger Template	StatusTrackerFeature	
+焼き込み	Add Boltslinger Template	StatusTrackerFeature	
+焼き込み	Add a status tracker slot with Boltslinger template, you may further customize it to your liking!	StatusTrackerFeature	
+焼き込み	+ Summoner Template	StatusTrackerFeature	
+焼き込み	Add Summoner Template	StatusTrackerFeature	
+焼き込み	Add a status tracker slot with Summoner template, you may further customize it to your liking!	StatusTrackerFeature	
+焼き込み	+ Shadestepper Template	StatusTrackerFeature	
+焼き込み	Add Shadestepper Template	StatusTrackerFeature	
+焼き込み	Add a status tracker slot with Shadestepper template, you may further customize it to your liking!	StatusTrackerFeature	
+焼き込み	Hide Blood Pool Boss Bar	StatusTrackerProfile$BpFunction	
+焼き込み	Hide the vanilla blood pool boss bar while this overlay tracks it.	StatusTrackerProfile$BpFunction	
+焼き込み	Any Class	StatusTrackerProfile$ClassFilterType	
+焼き込み	Warrior / Knight	StatusTrackerProfile$ClassFilterType	
+焼き込み	Archer / Hunter	StatusTrackerProfile$ClassFilterType	
+焼き込み	Mage / Dark Wizard	StatusTrackerProfile$ClassFilterType	
+焼き込み	Assassin / Ninja	StatusTrackerProfile$ClassFilterType	
+焼き込み	Shaman / Skyseer	StatusTrackerProfile$ClassFilterType	
+焼き込み	Show Clone With Icon	StatusTrackerProfile$CloneFunction	
+焼き込み	Display clone count with icon instead of a colored number.	StatusTrackerProfile$CloneFunction	
+焼き込み	EC Refresh Warning Threshold	StatusTrackerProfile$EcFunction	
+焼き込み	Warn to refresh Eldritch Call when the totem timer reaches this many seconds (1-9).	StatusTrackerProfile$EcFunction	
+焼き込み	EC Refresh Reminder	StatusTrackerProfile$EcFunction	
+焼き込み	Flashes 'REFRESH ECALL!' when the Eldritch Call totem timer hits the warning threshold.	StatusTrackerProfile$EcFunction	
+焼き込み	REFRESH ECALL!	StatusTrackerProfile$EcFunction	
+焼き込み	Flaming Tongue Timer	StatusTrackerProfile$TungFunction	
+焼き込み	Show the Flaming Tongue duration countdown after casting.	StatusTrackerProfile$TungFunction	
+焼き込み	Flaming Tongue Hit Counter	StatusTrackerProfile$TungFunction	
+焼き込み	Show remaining hits on the active Flaming Tongue.	StatusTrackerProfile$TungFunction	
+焼き込み	Header Text	StatusTrackerProfile	
+焼き込み	Text shown in the overlay header banner. Also used as the name in the config list.	StatusTrackerProfile	
+焼き込み	Header Color	StatusTrackerProfile	
+焼き込み	Background color of the overlay header banner.	StatusTrackerProfile	
+焼き込み	Status List	StatusTrackerProfile	
+焼き込み	Comma-separated list of status\neffect names to track.\nOptionally, prefix each name\nwith a color code like &X or\n&#XXXXXX to set display color.\n(e.g. &cMirror Image,\n&#BF74EDRiftbound).	StatusTrackerProfile	
+焼き込み	Show READY!	StatusTrackerProfile	
+焼き込み	When a status is inactive, show 'READY!' instead of hiding the line.	StatusTrackerProfile	
+焼き込み	Class Filter	StatusTrackerProfile	
+焼き込み	Only show this overlay when playing the selected class.	StatusTrackerProfile	
+焼き込み	Adjust the position, scale, and alignment of this tracker overlay.	StatusTrackerProfile	
+焼き込み	Delete Slot	StatusTrackerProfile	
+焼き込み	Delete this overlay slot	StatusTrackerProfile	
+焼き込み	Statistic Command	StatisticCommandConfiguration	
+焼き込み	/statistics <player name>	StatisticCommandConfiguration	
+焼き込み	Preview Number	StatisticCommandConfiguration	
+焼き込み	Replace the Profession, Dungeon and Raid component preview with their total count	StatisticCommandConfiguration	
+焼き込み	Cannot ping: §fParty Ping §cis §4disabled§c, you may enable it in config menu §f/wmcfg	PartyPingFeature$KeyBindListener	
+焼き込み	You can only ping while in a party!	PartyPingFeature$KeyBindListener	
+焼き込み	Cannot output ping: not connected to the Wynnmod Server	PartyPingFeature$KeyBindListener	
+焼き込み	Party Ping	PartyPingFeature, Setting	
+焼き込み	🔑 §7Options §8➜ §7Controls §8➜ §7Key Binds §8➜ §7wynnmod §8➜ §7Ping World\n\n§f⚠ Dependency\nWynnmod User Configuration ➜ Party List Telemetry\n\n§8 • §7Enable to send or receive pings from other wynnmod users\n§8 • §7You must be in a party with them\n§8 • §7Pressing keybind will ping on where you're looking at	PartyPingFeature	
+焼き込み	Maximum Ping	PartyPingFeature	
+焼き込み	Maximum of concurrent pings allowed	PartyPingFeature	
+焼き込み	Ping Color	PartyPingFeature	
+焼き込み	Color of the ping	PartyPingFeature	
+焼き込み	Chat Notification	PartyPingFeature	
+焼き込み	Sends a chat message when a ping is received	PartyPingFeature	
+焼き込み	Coordinate Copy	PartyPingFeature	
+焼き込み	Highlight coordinates in ping messages; click them to copy in wynnmod's coordinate format	PartyPingFeature	
+焼き込み	Duration	PartyPingFeature	
+焼き込み	In seconds, duration of a ping	PartyPingFeature	
+焼き込み	Maximum Output Distance	PartyPingFeature	
+焼き込み	Maximum distance for your output ping	PartyPingFeature	
+焼き込み	Maximum Display Distance	PartyPingFeature	
+焼き込み	Maximum distance for displaying pings, value must be equal or greater than output distance	PartyPingFeature	
+焼き込み	Pinger Indicator	PartyPingFeature	
+焼き込み	Render a text above the ping indicating who it belongs to	PartyPingFeature	
+焼き込み	Distance Indicator	PartyPingFeature, LootrunBeaconsOverlayFeature	
+焼き込み	Render a text above the ping indicating its distance from you	PartyPingFeature	
+焼き込み	Distance Indicator Color	PartyPingFeature	
+焼き込み	Color of the distance indicator text	PartyPingFeature	
+焼き込み	Sound Cue	PartyPingFeature	
+焼き込み	Play a sound when receiving a ping	PartyPingFeature	
+焼き込み	Nametag Ping Icon	PartyPingFeature	
+焼き込み	Show a ping icon on the nametag of party members whose pings you can see, dimmed when ignored in /ping	PartyPingFeature	
+焼き込み	Show Self Ping Icon	PartyPingFeature	
+焼き込み	Shows the ping icon on your own nametag for yourself	PartyPingFeature	
+焼き込み	/ping	PartyPingFeature	
+焼き込み	Wynnmod Config	PartyPingFeature	
+焼き込み	Party ping is enabled.	PartyPingFeature	
+焼き込み	opens the party list, where you can see who else is using ping and ignore people. Settings are in	PartyPingFeature	
+焼き込み	pinged	PartyPingFeature	
+焼き込み	Click to copy coordinates	PartyPingFeature	
+焼き込み	Copied coordinates to clipboard!	PartyPingFeature	
+焼き込み	Open Party Ping settings	PartyPingFeature	
+焼き込み	Open the party list	PartyPingFeature	
+焼き込み	Public Party	PublicPartyFeature	
+焼き込み	Sends automatic invitations when receiving direct messages "!pme" (Works on nicked players)\n⚠ Make sure you're the party leader!	PublicPartyFeature	
+焼き込み	Your party is not public §f(§b/public_party§f)	PublicPartyFeature	
+焼き込み	Example Child Feature	ExampleChildFeature	
+焼き込み	Example Description for a Feature	ExampleChildFeature, ExampleFeature	
+焼き込み	Example Feature	ExampleFeature	
+焼き込み	Display Name	ExampleFeature, RaidStatTrackerFeature	
+焼き込み	Test Description	ExampleFeature	
+焼き込み	Overlay Color	ExampleFeature, GatheringSessionFeature	
+焼き込み	Test	ExampleFeature	
+焼き込み	Blacksmith Repair Overlay	BlacksmithItemOverlayFeature	
+焼き込み	Overlays for blacksmith repair menu	BlacksmithItemOverlayFeature	
+焼き込み	Durability Overlay	BlacksmithItemOverlayFeature	
+焼き込み	Display text overlay of items' durability in %	BlacksmithItemOverlayFeature	
+焼き込み	Durability Color Range	BlacksmithItemOverlayFeature	
+焼き込み	Color range for durability text overlay	BlacksmithItemOverlayFeature	
+焼き込み	Item Overlay	ItemOverlayFeature	
+焼き込み	Item overlays for Wynncraft items	ItemOverlayFeature	
+焼き込み	Hotbar	ItemOverlayFeature	
+焼き込み	Renders overlays for hotbar HUD	ItemOverlayFeature	
+焼き込み	Trade Market Only	ItemOverlayFeature	
+焼き込み	Only renders overlays when in a Trade Market menu	ItemOverlayFeature	
+焼き込み	Item Name	ItemOverlayFeature	
+焼き込み	Renders item name overlays for Wynncraft items	ItemOverlayFeature	
+焼き込み	Max Length	ItemOverlayFeature	
+焼き込み	Maximum length before cutting off characters for rendering item name overlay	ItemOverlayFeature	
+焼き込み	Overall Tag	ItemOverlayFeature, WynnItemConfig	
+焼き込み	Renders item overall percentage tag overlays for Wynncraft items	ItemOverlayFeature	
+焼き込み	Overall Background	ItemOverlayFeature	
+焼き込み	Renders item overall percentage background color overlays for Wynncraft items	ItemOverlayFeature	
+焼き込み	Background Opacity	ItemOverlayFeature	
+焼き込み	Opacity for overall background, 0 - 255	ItemOverlayFeature	
+焼き込み	Overall Label	ItemOverlayFeature	
+焼き込み	Renders item overall percentage labels on the item's top right for Wynncraft items	ItemOverlayFeature	
+焼き込み	Repair Notification	RepairNotificationFeature	
+焼き込み	Sends notification when crafted items or tools fall below the configured durability thresholds	RepairNotificationFeature	
+焼き込み	Notifications	RepairNotificationFeature	
+焼き込み	Chat Repair Notification	RepairNotificationFeature	
+焼き込み	Sends a chat notification	RepairNotificationFeature	
+焼き込み	Audio Repair Notification	RepairNotificationFeature	
+焼き込み	Play a sound notification	RepairNotificationFeature	
+焼き込み	Overlay Repair Notification	RepairNotificationFeature	
+焼き込み	Renders an overlay Notification	RepairNotificationFeature	
+焼き込み	Repair Items!	RepairNotificationFeature	
+焼き込み	Duration of the overlay notification	RepairNotificationFeature	
+焼き込み	Thresholds	RepairNotificationFeature	
+焼き込み	Crafted Durability	RepairNotificationFeature	
+焼き込み	Notifies you if a crafted item has a durability below the configurable threshold	RepairNotificationFeature	
+焼き込み	Crafted Durability Threshold	RepairNotificationFeature	
+焼き込み	In percentage, the durability threshold for crafted items	RepairNotificationFeature	
+焼き込み	Tool Durability	RepairNotificationFeature	
+焼き込み	Notifies you if a tool has a durability below the configurable threshold	RepairNotificationFeature	
+焼き込み	Tool Durability Threshold	RepairNotificationFeature	
+焼き込み	In percentage, the durability threshold for tools	RepairNotificationFeature	
+焼き込み	Triggers	RepairNotificationFeature	
+焼き込み	On triggered, compares your crafted items and tools with threshold rules and notifies you if needed	RepairNotificationFeature	
+焼き込み	Raid Ready Up Prompt	RepairNotificationFeature	
+焼き込み	Scan inventory when your party is prompted to ready up for a raid	RepairNotificationFeature	
+焼き込み	Buff Room Entry	RepairNotificationFeature	
+焼き込み	Scan inventory when you enter buff room	RepairNotificationFeature	
+焼き込み	Profession Bomb End	RepairNotificationFeature	
+焼き込み	Scan inventory when a profession bomb in your world ends	RepairNotificationFeature	
+焼き込み	Scheduler	RepairNotificationFeature	
+焼き込み	Periodically scan inventory at the configured interval	RepairNotificationFeature	
+焼き込み	Scheduler Interval	RepairNotificationFeature	
+焼き込み	Interval between inventory scans when scheduler is enabled	RepairNotificationFeature	
+焼き込み	Short Price	TradeMarketPriceOverlayFeature$PriceStyle	
+焼き込み	Only the amount of the largest currency group of the price	TradeMarketPriceOverlayFeature$PriceStyle	
+焼き込み	Detailed Price	TradeMarketPriceOverlayFeature$PriceStyle	
+焼き込み	First and second largest currency group of the price	TradeMarketPriceOverlayFeature$PriceStyle	
+焼き込み	Full Price	TradeMarketPriceOverlayFeature$PriceStyle	
+焼き込み	Full price in emeralds	TradeMarketPriceOverlayFeature$PriceStyle	
+焼き込み	Trade Market Price Overlay	TradeMarketPriceOverlayFeature	
+焼き込み	Price overlay on items for Trade Market	TradeMarketPriceOverlayFeature	
+焼き込み	Override Item Overlay	TradeMarketPriceOverlayFeature	
+焼き込み	Cancels other item text overlay and only render the price	TradeMarketPriceOverlayFeature	
+焼き込み	Style	TradeMarketPriceOverlayFeature	
+焼き込み	Style of displaying the price overlay	TradeMarketPriceOverlayFeature	
+焼き込み	Price Threshold	TradeMarketPriceOverlayFeature	
+焼き込み	Minimum cost of an item for the item price overlay to render	TradeMarketPriceOverlayFeature	
+焼き込み	None	DecorateTooltipFeature$KeybindOptions	
+焼き込み	Do not decorate tooltip	DecorateTooltipFeature$KeybindOptions	
+焼き込み	Roll Percentage	DecorateTooltipFeature$KeybindOptions	
+焼き込み	Display the percentage of the rolls according to Min & Max value	DecorateTooltipFeature$KeybindOptions	
+焼き込み	Min & Max Values	DecorateTooltipFeature$KeybindOptions	
+焼き込み	Show minimum and maximum values for each stat	DecorateTooltipFeature$KeybindOptions	
+焼き込み	Roll Chances	DecorateTooltipFeature$KeybindOptions	
+焼き込み	Show chances to increase and decrease this stat upon rerolling, and the chance for rolling perfect\nScroll while holding keybind to select an amplifier modification	DecorateTooltipFeature$KeybindOptions	
+焼き込み	True Roll Range	DecorateTooltipFeature$KeybindOptions	
+焼き込み	Show the range of true rolls for this stat	DecorateTooltipFeature$KeybindOptions	
+焼き込み	Item Weights	DecorateTooltipFeature$KeybindOptions, WynnItemConfig	
+焼き込み	Display the item weights\nChoose weighting preference in Wynncraft Item\nScroll while holding keybind to select scales	DecorateTooltipFeature$KeybindOptions	
+焼き込み	Decorate Item Tooltip	DecorateTooltipFeature	
+焼き込み	Modifies tooltips of Wynncraft items to reorder stats, show stats & overall percentage and more\nStyle customizable via parent configuration "Wynncraft Item"\nInformation to display while holding certain keybinds can be customized below	DecorateTooltipFeature	
+焼き込み	Gear	DecorateTooltipFeature	
+焼き込み	Decorate Gear	DecorateTooltipFeature	
+焼き込み	Modified gear tooltip, style customizable via parent configuration "Wynncraft Item"	DecorateTooltipFeature	
+焼き込み	Gear - Keybind Options	DecorateTooltipFeature	
+焼き込み	Default	DecorateTooltipFeature, WynnItemConfig$StatOrderStyle	
+焼き込み	Information to show when no additional keybinds are pressed	DecorateTooltipFeature	
+焼き込み	Shift	DecorateTooltipFeature	
+焼き込み	Information to show when holding Shift	DecorateTooltipFeature	
+焼き込み	Ctrl	DecorateTooltipFeature	
+焼き込み	Information to show when holding Ctrl	DecorateTooltipFeature	
+焼き込み	Shift + Ctrl	DecorateTooltipFeature	
+焼き込み	Information to show when holding Shift & Ctrl	DecorateTooltipFeature	
+焼き込み	Miscellaneous	DecorateTooltipFeature, LootrunOverlaysFeature	
+焼き込み	Materials Mount Stats	DecorateTooltipFeature	
+焼き込み	Add mount stats that the material increases to the tooltip	DecorateTooltipFeature	
+焼き込み	Hierarchy (95)	WynnItemConfig$ColorStyle	
+焼き込み	Blue threshold at 95%	WynnItemConfig$ColorStyle	
+焼き込み	Hierarchy (96)	WynnItemConfig$ColorStyle	
+焼き込み	Blue threshold at 96%	WynnItemConfig$ColorStyle	
+焼き込み	Lerp	WynnItemConfig$ColorStyle	
+焼き込み	Faded	WynnItemConfig$ColorStyle	
+焼き込み	Faded version of Lerp	WynnItemConfig$ColorStyle	
+焼き込み	Custom	WynnItemConfig$ColorStyle	
+焼き込み	Modify custom color via setting below	WynnItemConfig$ColorStyle	
+焼き込み	Legacy	WynnItemConfig$StatOrderStyle	
+焼き込み	Wynncraft	WynnItemConfig$StatOrderStyle	
+焼き込み	Only Percentage	WynnItemConfig$TruncateOverflow	
+焼き込み	Truncate overflow only when displaying stat percentage tags	WynnItemConfig$TruncateOverflow	
+焼き込み	Disabled	WynnItemConfig$TruncateOverflow, GatheringSessionFeature$AutoReset, RaidSessionFeature$AutoReset	
+焼き込み	Wynncraft Item	WynnItemConfig	
+焼き込み	Settings for Wynncraft items utilities and display style\nEnable child feature "Item Statistic Tooltip" to modify in game item tooltips	WynnItemConfig	
+焼き込み	Utilities	WynnItemConfig	
+焼き込み	Item Page Scrolling	WynnItemConfig	
+焼き込み	Using the scroll wheel will cycle through item tabs while hovering over a Wynncraft item	WynnItemConfig	
+焼き込み	Enable in Bank	WynnItemConfig	
+焼き込み	Enable/Disable this feature while in the Bank menu	WynnItemConfig	
+焼き込み	Enable in Trade Market	WynnItemConfig	
+焼き込み	Enable/Disable this feature while in the Trade Market menu	WynnItemConfig	
+焼き込み	Stats Style	WynnItemConfig	
+焼き込み	Stat Order	WynnItemConfig	
+焼き込み	Style for the ordering of item stats and identifications	WynnItemConfig	
+焼き込み	ID Percentage Precision	WynnItemConfig	
+焼き込み	Precision of identification and overall percentage (Decimal Places)	WynnItemConfig	
+焼き込み	ID Percentage Color Style	WynnItemConfig	
+焼き込み	Custom Color	WynnItemConfig	
+焼き込み	Set "ID Percentage Color Style" to "Custom" to use this color	WynnItemConfig	
+焼き込み	Perfect Item	WynnItemConfig	
+焼き込み	Label item with 100% overall percentage as Perfect	WynnItemConfig	
+焼き込み	Defective Item	WynnItemConfig	
+焼き込み	Label item with 0% overall percentage as Defective	WynnItemConfig	
+焼き込み	Nori	WynnItemConfig	
+焼き込み	Display Nori weight info in tooltip	WynnItemConfig	
+焼き込み	Wynnpool	WynnItemConfig	
+焼き込み	Display Wynnpool weight info in tooltip	WynnItemConfig	
+焼き込み	Tooltip Style	WynnItemConfig	
+焼き込み	Legacy Tooltip	WynnItemConfig	
+焼き込み	Old item tooltip style	WynnItemConfig	
+焼き込み	Add an overall roll percentage tag next to the item name, color and precision configurable in "Wynncraft Item"	WynnItemConfig	
+焼き込み	Alternate Reroll Icon	WynnItemConfig	
+焼き込み	Use an alternate style for the ID and Shiny Tracker reroll icon	WynnItemConfig	
+焼き込み	Hide Gear Icon	WynnItemConfig	
+焼き込み	Hide the gear's icon in the item name	WynnItemConfig	
+焼き込み	Text Line Requirements	WynnItemConfig	
+焼き込み	Replace skill icon requirements to text lines	WynnItemConfig	
+焼き込み	Stat Percentage Tags	WynnItemConfig	
+焼き込み	While displaying stat percentages\nReplace stat wheels with roll percentage tags\nAppend percentage tags after stat name for Legacy Tooltip	WynnItemConfig	
+焼き込み	Show Stars	WynnItemConfig	
+焼き込み	Display stars on beneficial stats, when applicable	WynnItemConfig	
+焼き込み	Truncate Overflow	WynnItemConfig	
+焼き込み	Truncate stat name if the stat line is too wide after modification	WynnItemConfig	
+焼き込み	Style for the identification percentage color	WynnItemConfig	
+焼き込み	Current Style:	WynnItemConfig	
+焼き込み	Chat: Pages	AbilityTreeCommandConfiguration$DisplayStyle	
+焼き込み	Prints tree pages in chat	AbilityTreeCommandConfiguration$DisplayStyle	
+焼き込み	Chat: Full	AbilityTreeCommandConfiguration$DisplayStyle	
+焼き込み	Prints full tree in chat	AbilityTreeCommandConfiguration$DisplayStyle	
+焼き込み	Opens a GUI	AbilityTreeCommandConfiguration$DisplayStyle	
+焼き込み	Ability Tree Command	AbilityTreeCommandConfiguration	
+焼き込み	Ability Tree can be displayed by clicking on level badge of Raid Info & Statistic command and Skill Point component of Statistic command	AbilityTreeCommandConfiguration	
+焼き込み	Display Style	AbilityTreeCommandConfiguration	
+焼き込み	Displaying style of ability tree	AbilityTreeCommandConfiguration	
+焼き込み	Spell Cast Sound Cue	SpellSoundCueFeature	
+焼き込み	Play a sound cue when casting a spell\nThis used to be a vanilla Wynncraft feature which was removed in Fruma update	SpellSoundCueFeature	
+焼き込み	Status Effect Tracker (Test)	StatusEffectTrackerFeature	
+焼き込み	Track any status effect cooldown from the tab list by exact name	StatusEffectTrackerFeature	
+焼き込み	Ability Name	StatusEffectTrackerFeature	
+焼き込み	Exact name to track (case-sensitive, must match tab list).	StatusEffectTrackerFeature	
+焼き込み	Status Effect Overlay	StatusEffectTrackerFeature	
+焼き込み	Shows the cooldown of the tracked status effect.	StatusEffectTrackerFeature	
+焼き込み	Wynnmod Leaderboards	WynnmodLeaderboardsFeature, VisionLeaderboardScreen	
+焼き込み	Wynnmod Leaderboards Menu	WynnmodLeaderboardsFeature	
+焼き込み	Lootrun Beacons Overlay	LootrunBeaconsOverlayFeature	
+焼き込み	⚠ Important Note\n§7Make sure /toggle beacon is §f§n§lON	LootrunBeaconsOverlayFeature	
+焼き込み	Overlay Scale	LootrunBeaconsOverlayFeature	
+焼き込み	Hide Vanilla Beacons	LootrunBeaconsOverlayFeature	
+焼き込み	May take a challenge or /class & rejoin to take effect after toggling	LootrunBeaconsOverlayFeature	
+焼き込み	All	LootrunOverlaysFeature$BeaconCounterPreset, TitleCardGridWidget, LoadoutSelector$LoadoutSelectorListWidget	
+焼き込み	Display counts for all beacons	LootrunOverlaysFeature$BeaconCounterPreset	
+焼き込み	Taken	LootrunOverlaysFeature$BeaconCounterPreset	
+焼き込み	Display counts for only beacons you've taken	LootrunOverlaysFeature$BeaconCounterPreset	
+焼き込み	Limited	LootrunOverlaysFeature$BeaconCounterPreset	
+焼き込み	Display counts for only limited beacons	LootrunOverlaysFeature$BeaconCounterPreset	
+焼き込み	Informative	LootrunOverlaysFeature$BeaconCounterPreset	
+焼き込み	Display counts for only beacons that give extra information	LootrunOverlaysFeature$BeaconCounterPreset	
+焼き込み	Useful	LootrunOverlaysFeature$BeaconCounterPreset	
+焼き込み	Display counts for beacons from both the Limited and Informative settings	LootrunOverlaysFeature$BeaconCounterPreset	
+焼き込み	Advanced	LootrunOverlaysFeature$CurseOverlayStyle, ConfigPreset	
+焼き込み	Show the active curse count and all enemy modifiers	LootrunOverlaysFeature$CurseOverlayStyle	
+焼き込み	Basic	LootrunOverlaysFeature$CurseOverlayStyle	
+焼き込み	Show the active curse count and enemy EHP modifier	LootrunOverlaysFeature$CurseOverlayStyle	
+焼き込み	Combined	LootrunOverlaysFeature$OverlayType	
+焼き込み	Have all lootrun information combined into one overlay	LootrunOverlaysFeature$OverlayType	
+焼き込み	Separate	LootrunOverlaysFeature$OverlayType	
+焼き込み	Separate lootrun information into several smaller overlays	LootrunOverlaysFeature$OverlayType	
+焼き込み	Lootrun Overlays	LootrunOverlaysFeature	
+焼き込み	HUD Overlays that display various statistics during a lootrun\n\n§f⚠ Important Note\n§7Make sure /toggle beacon is §f§n§lON	LootrunOverlaysFeature	
+焼き込み	Overlay Configuration	LootrunOverlaysFeature	
+焼き込み	Lootrun Overlay Type	LootrunOverlaysFeature	
+焼き込み	How to organize the lootrun overlay	LootrunOverlaysFeature	
+焼き込み	Display Overall Info	LootrunOverlaysFeature	
+焼き込み	Display overall information about the lootrun in the overlay	LootrunOverlaysFeature	
+焼き込み	Display Taken Beacons	LootrunOverlaysFeature	
+焼き込み	Display what beacons you've taken, and relevant info about them	LootrunOverlaysFeature	
+焼き込み	Display Beacon Offers	LootrunOverlaysFeature	
+焼き込み	Display what beacons you're currently being offered	LootrunOverlaysFeature	
+焼き込み	Display Missions and Trials	LootrunOverlaysFeature	
+焼き込み	Display your current and completed missions and trials	LootrunOverlaysFeature	
+焼き込み	Display Curse Info	LootrunOverlaysFeature	
+焼き込み	Display information about active curses and enemy modifiers	LootrunOverlaysFeature	
+焼き込み	Curse Overlay Style	LootrunOverlaysFeature	
+焼き込み	Amount of info in the curse overlay	LootrunOverlaysFeature	
+焼き込み	Beacon Counter Preset	LootrunOverlaysFeature	
+焼き込み	Choose which beacons should be displayed in the Taken Beacons overlay	LootrunOverlaysFeature	
+焼き込み	Lootrun Overlay	LootrunOverlaysFeature	
+焼き込み	Lootrun Info Overlay	LootrunOverlaysFeature	
+焼き込み	Display overall information about your active lootrun	LootrunOverlaysFeature	
+焼き込み	Lootrun Beacon Overlay	LootrunOverlaysFeature	
+焼き込み	Display what beacons you've taken, and relevant information about them	LootrunOverlaysFeature	
+焼き込み	Lootrun Beacon Offer Overlay	LootrunOverlaysFeature	
+焼き込み	Display your current beacon offers	LootrunOverlaysFeature	
+焼き込み	Lootrun Mission/Trial Overlay	LootrunOverlaysFeature	
+焼き込み	Lootrun Curse Overlay	LootrunOverlaysFeature	
+焼き込み	Obscured Beacon Warning	LootrunOverlaysFeature	
+焼き込み	Send a notification in when taking an obscured beacon, reminding the user that the lootrun overlay will likely desync	LootrunOverlaysFeature	
+焼き込み	Click to disable this warning	LootrunOverlaysFeature	
+焼き込み	Warning: §fSince you have taken an	LootrunOverlaysFeature	
+焼き込み	Obscured	LootrunOverlaysFeature	
+焼き込み	beacon,	LootrunOverlaysFeature	
+焼き込み	the lootrun overlay will likely desync.	LootrunOverlaysFeature	
+焼き込み	Turned off obscured beacon warnings	LootrunOverlaysFeature	
+焼き込み	Re-enable them in the Lootrun Overlays config	LootrunOverlaysFeature	
+焼き込み	Lootrun Reward Statistics Tracker	LootrunRewardStatsTrackerFeature	
+焼き込み	Tracks reward rolls, pulls and major rewards	LootrunRewardStatsTrackerFeature	
+焼き込み	Lootrun Reward Statistics Overlay	LootrunRewardStatsTrackerFeature	
+焼き込み	While near a lootrun camp, display reward statistics of that camp	LootrunRewardStatsTrackerFeature	
+焼き込み	Statistics	LootrunRewardStatsTrackerFeature, GatheringStatTrackerFeature, RaidStatTrackerFeature	
+焼き込み	View	LootrunRewardStatsTrackerFeature, GatheringStatTrackerFeature, RaidStatTrackerFeature	
+焼き込み	Lootrun Reward Statistics	LootrunRewardStatsTrackerFeature	
+焼き込み	Lootrun Warnings	LootrunWarningsFeature	
+焼き込み	Warnings for lootrun	LootrunWarningsFeature	
+焼き込み	Timer Warning	LootrunWarningsFeature	
+焼き込み	Activation Time	LootrunWarningsFeature	
+焼き込み	Amount of time left on timer to display warning	LootrunWarningsFeature	
+焼き込み	Timer Warning Overlay	LootrunWarningsFeature	
+焼き込み	Render a warning if you pass below the Activation Time on the timer (also triggers if you re-enter a lootrun and have less time than the Activation Time)	LootrunWarningsFeature	
+焼き込み	Warning! §6Only §c2:00 §6Left!	LootrunWarningsFeature	
+焼き込み	Timer Warning Duration	LootrunWarningsFeature	
+焼き込み	How long the warning should stay on screen	LootrunWarningsFeature	
+焼き込み	Timer Warning Sound	LootrunWarningsFeature	
+焼き込み	Play a sound effect when the warning is triggered	LootrunWarningsFeature	
+焼き込み	Challenge Warning	LootrunWarningsFeature	
+焼き込み	Challenge Threshold	LootrunWarningsFeature	
+焼き込み	Amount of challenges left in lootrun needed to start displaying warnings upon challenge completion	LootrunWarningsFeature	
+焼き込み	Challenge Warning Overlay	LootrunWarningsFeature	
+焼き込み	Render a warning if, after you complete a challenge, you are below the threshold (also triggers if you re-enter a lootrun)	LootrunWarningsFeature	
+焼き込み	Warning! §6Only §c5 §6Challenges Left!	LootrunWarningsFeature	
+焼き込み	Challenge Warning Duration	LootrunWarningsFeature	
+焼き込み	Disguised Tag	DisguisedTagFeature	
+焼き込み	Modifications for disguised player nametag, inherits features from Player Nametag	DisguisedTagFeature	
+焼き込み	Hide Disguised Tag	DisguisedTagFeature	
+焼き込み	Hide the suffix tag of disguised players' nametag	DisguisedTagFeature	
+焼き込み	Disguised Tag Content	DisguisedTagFeature	
+焼き込み	Customize the content of disguised tag	DisguisedTagFeature	
+焼き込み	Rank Badge	PlayerNametagFeature$RankTagStyle	
+焼き込み	Color Only	PlayerNametagFeature$RankTagStyle	
+焼き込み	Player Nametag	PlayerNametagFeature	
+焼き込み	Modifications for player nametag	PlayerNametagFeature	
+焼き込み	Wynncraft Rank	PlayerNametagFeature	
+焼き込み	Shows players' Wynncraft ranks on their name tags	PlayerNametagFeature	
+焼き込み	Rank Display Style	PlayerNametagFeature	
+焼き込み	Style of the rank nametag	PlayerNametagFeature	
+焼き込み	Stylized PVP Tag	PlayerNametagFeature	
+焼き込み	Changes the PVP tag style	PlayerNametagFeature	
+焼き込み	PVP Tag content	PlayerNametagFeature	
+焼き込み	String content of the PVP tag	PlayerNametagFeature	
+焼き込み	Show Self Nametag	PlayerNametagFeature	
+焼き込み	Shows your own nametag while in third-person view	PlayerNametagFeature	
+焼き込み	Hide Self Wynnmod Star	PlayerNametagFeature	
+焼き込み	Hides the wynnmod star on your own nametag for yourself	PlayerNametagFeature	
+焼き込み	Player Titles	PlayerNametagFeature	
+焼き込み	Wynnmod cosmetic: custom player titles render beneath nametags. Equip yours via /wynnmod cosmetics -> Player Title	PlayerNametagFeature	
+焼き込み	Title Scale	PlayerNametagFeature	
+焼き込み	Scale for Player Titles	PlayerNametagFeature	
+焼き込み	Minecraft Session	GatheringSessionFeature$AutoReset, RaidSessionFeature$AutoReset	
+焼き込み	Resets on minecraft launch	GatheringSessionFeature$AutoReset, RaidSessionFeature$AutoReset	
+焼き込み	Inactivity	GatheringSessionFeature$AutoReset, RaidSessionFeature$AutoReset	
+焼き込み	Resets after a configurable amount of time of not gathering a node	GatheringSessionFeature$AutoReset	
+焼き込み	Daily	GatheringSessionFeature$AutoReset, RaidSessionFeature$AutoReset	
+焼き込み	Resets at a configurable time daily	GatheringSessionFeature$AutoReset, RaidSessionFeature$AutoReset	
+焼き込み	Do not reset automatically	GatheringSessionFeature$AutoReset, RaidSessionFeature$AutoReset	
+焼き込み	Gathering Session	GatheringSessionFeature	
+焼き込み	Display various gathering statistics for your current session\n\n§f⚠ Important Note\n§7If character profession data is hidden on your Wynncraft API, you will need to\npaste an API key into the §fAccess Token§7 field in the §fWynncraft API§7 feature config\n\nIf Wynnmod is unable to retrieve your character profession data,\nthe XP and Level lines in the Session overlay will be omitted	GatheringSessionFeature	
+焼き込み	Gathering Session Data	GatheringSessionFeature	
+焼き込み	Reset Session	GatheringSessionFeature, RaidSessionFeature	
+焼き込み	Reset Gathering Session	GatheringSessionFeature	
+焼き込み	Click the button to reset your gathering session\nResetting gathering session does not affect overall data	GatheringSessionFeature	
+焼き込み	Auto Reset	GatheringSessionFeature, RaidSessionFeature, AbilityScreenExtensionFeature	
+焼き込み	When should the session data reset	GatheringSessionFeature, RaidSessionFeature	
+焼き込み	Inactive Threshold	GatheringSessionFeature, RaidSessionFeature	
+焼き込み	Duration without gathering nodes collected required to reset your session	GatheringSessionFeature	
+焼き込み	Daily Time	GatheringSessionFeature, RaidSessionFeature	
+焼き込み	Which time of the day should the session reset	GatheringSessionFeature, RaidSessionFeature	
+焼き込み	Overlay	GatheringSessionFeature, RaidSessionFeature, RaidStatTrackerFeature	
+焼き込み	Gathering Session Overlay	GatheringSessionFeature	
+焼き込み	Show Reset Timer	GatheringSessionFeature, RaidSessionFeature	
+焼き込み	Displays how long until next reset	GatheringSessionFeature, RaidSessionFeature	
+焼き込み	Hide Zeros	GatheringSessionFeature	
+焼き込み	Hide values in session overlay that are zero	GatheringSessionFeature	
+焼き込み	Color theme of the Session overlay	GatheringSessionFeature	
+焼き込み	Always Active	GatheringStatTrackerFeature$OverlayDisplay	
+焼き込み	Gathering overlays are always displayed	GatheringStatTrackerFeature$OverlayDisplay	
+焼き込み	Tool in Inventory	GatheringStatTrackerFeature$OverlayDisplay	
+焼き込み	Gathering overlays only show when a gathering tool is in your inventory	GatheringStatTrackerFeature$OverlayDisplay	
+焼き込み	Holding Tool	GatheringStatTrackerFeature$OverlayDisplay	
+焼き込み	Gathering overlays only show when you are holding a gathering tool	GatheringStatTrackerFeature$OverlayDisplay	
+焼き込み	Bomb Active	GatheringStatTrackerFeature$OverlayDisplay	
+焼き込み	Gathering overlays only show when you're on a world with a Profession bomb active	GatheringStatTrackerFeature$OverlayDisplay	
+焼き込み	Time Since Last Node	GatheringStatTrackerFeature$OverlayDisplay	
+焼き込み	Gathering overlays only show for a configurable amount of time after gathering a node	GatheringStatTrackerFeature$OverlayDisplay	
+焼き込み	Gathering Statistics Tracker	GatheringStatTrackerFeature	
+焼き込み	Tracks your gathering statistics	GatheringStatTrackerFeature	
+焼き込み	Gathering Overlay Display Type	GatheringStatTrackerFeature	
+焼き込み	When to display the gathering overlays	GatheringStatTrackerFeature	
+焼き込み	How long the gathering overlays should be displayed after gathering a node	GatheringStatTrackerFeature	
+焼き込み	Tracker Timer Strictness	GatheringStatTrackerFeature	
+焼き込み	How long after you gather a node should that gathering type stop accumulating time spent gathering	GatheringStatTrackerFeature	
+焼き込み	General Gathering Statistics	GatheringStatTrackerFeature	
+焼き込み	Gathering Material Statistics	GatheringStatTrackerFeature	
+焼き込み	Display Colors	GatheringStatTrackerFeature	
+焼き込み	Gathering Stats Overlays	GatheringStatsOverlays	
+焼き込み	Display various statistics about your all-time gathering data\n\n§f⚠ Important Note\n§7If character profession data is hidden on your Wynncraft API, you will need to\npaste an API key into the §fAccess Token§7 field in the §fWynncraft API§7 feature config\n\nIf Wynnmod is unable to retrieve your character profession data,\nthe XP and Level lines in the Gathering Overview overlay will be omitted	GatheringStatsOverlays	
+焼き込み	Gathering Overview Overlay	GatheringStatsOverlays	
+焼き込み	Predictions	GatheringStatsOverlays	
+焼き込み	Display predictions in Gathering Overview Overlay	GatheringStatsOverlays	
+焼き込み	Gathering Material Data Overlay	GatheringStatsOverlays	
+焼き込み	Gambits	GambitFeature	
+焼き込み	Gambit overlays	GambitFeature	
+焼き込み	Gambit Tracker Overlay	GambitFeature	
+焼き込み	Overlay for displaying enabled gambits and related extra info	GambitFeature	
+焼き込み	In Raids Only	GambitFeature	
+焼き込み	Only renders the overlay in raids	GambitFeature	
+焼き込み	Raid Menu Gambit Overlay	GambitFeature	
+焼き込み	Renders overlays of gambit names on top of gambit slots	GambitFeature	
+焼き込み	Show Fallen Angel Timer	GambitFeature	
+焼き込み	Display the Airborne/Gambit Active timer for Fallen Angel's Gambit	GambitFeature	
+焼き込み	Misfire Warn	MaddeningMageGambitFeature	
+焼き込み	If Maddening Mage's Gambit is enabled, warns you one spell before misfiring spell until it misfires	MaddeningMageGambitFeature	
+焼き込み	Warn Message	MaddeningMageGambitFeature	
+焼き込み	Text for Misfire Warn overlay	MaddeningMageGambitFeature	
+焼き込み	Play Sound	MaddeningMageGambitFeature	
+焼き込み	Warn with an anvil land sound one spell before misfiring	MaddeningMageGambitFeature	
+焼き込み	Potion Refill Notification	PotionNotificationFeature	
+焼き込み	Notification after completing a raid to refill your potions	PotionNotificationFeature	
+焼き込み	Potion Refill Threshold	PotionNotificationFeature	
+焼き込み	Sends a notification to refill your potions upon completing a raid if you have less than this amount of remaining potion charges	PotionNotificationFeature	
+焼き込み	Notify If No Stack	PotionNotificationFeature	
+焼き込み	Send the notification if you don't have any potion stacks in your inventory	PotionNotificationFeature	
+焼き込み	Raid Party Scan	RaidPartyScanFeature	
+焼き込み	Automatically run /scan-party on raid entry	RaidPartyScanFeature	
+焼き込み	Always Fetch	RaidPartyScanFeature	
+焼き込み	Fetch data every scan instead of using cached data	RaidPartyScanFeature	
+焼き込み	Resets after a configurable amount of time of not participating in raids	RaidSessionFeature$AutoReset	
+焼き込み	Gambit Reset	RaidSessionFeature$AutoReset	
+焼き込み	Resets when gambit refreshes	RaidSessionFeature$AutoReset	
+焼き込み	Raid Session	RaidSessionFeature	
+焼き込み	Tracks your session raid statistics	RaidSessionFeature	
+焼き込み	Raid Session Data	RaidSessionFeature	
+焼き込み	Reset Raid Session	RaidSessionFeature	
+焼き込み	Click the button to reset your raid session\nResetting raid session does not affect raid streak	RaidSessionFeature	
+焼き込み	Duration without raid participation required to reset your session	RaidSessionFeature	
+焼き込み	Raid Statistic Overlay	RaidSessionFeature	
+焼き込み	Overlay for displaying session raid statistics	RaidSessionFeature	
+焼き込み	In Raid Only	RaidSessionFeature	
+焼き込み	Only render the overlay when in a raid	RaidSessionFeature, RaidStreakFeature	
+焼き込み	Show Session Timer	RaidSessionFeature	
+焼き込み	Displays the session duration	RaidSessionFeature	
+焼き込み	Show Emeralds	RaidSessionFeature	
+焼き込み	Displays amount of emeralds earned in the session	RaidSessionFeature	
+焼き込み	Display Order	RaidSessionFeature	
+焼き込み	Display order for stats\n\nStats: c(Completion), f(Fail), sr(Score), sk(Streak)\nHighest Stats: Prefix "h" on stats (hc, hf, hsr, hsk)\n\nAccepted separators: Any non-English character\n\nExample input: c/f/sr/sk	RaidSessionFeature	
+焼き込み	Hide Empty	RaidSessionFeature	
+焼き込み	Hide raid statistic line which all values are 0	RaidSessionFeature	
+焼き込み	Empty Raid Statistic!	RaidSessionFeature	
+焼き込み	Raid Statistics Tracker	RaidStatTrackerFeature	
+焼き込み	Tracks your raid statistics	RaidStatTrackerFeature	
+焼き込み	Raid Statistics	RaidStatTrackerFeature	
+焼き込み	Room Statistics	RaidStatTrackerFeature	
+焼き込み	Raid Progress Overlay	RaidStatTrackerFeature	
+焼き込み	Overlay for displaying raid progress	RaidStatTrackerFeature	
+焼き込み	Show Diff	RaidStatTrackerFeature	
+焼き込み	Show time difference from previous best on completed rooms	RaidStatTrackerFeature	
+焼き込み	Show Previous Best	RaidStatTrackerFeature	
+焼き込み	Show previous best time when a room is still in progress	RaidStatTrackerFeature	
+焼き込み	Show Total Timer	RaidStatTrackerFeature	
+焼き込み	Show total time on the overlay	RaidStatTrackerFeature	
+焼き込み	Show Intermission	RaidStatTrackerFeature	
+焼き込み	Show intermission time next to challenge time	RaidStatTrackerFeature	
+焼き込み	Summary	RaidStatTrackerFeature	
+焼き込み	Raid Summary	RaidStatTrackerFeature	
+焼き込み	Send a raid summary message on raid end	RaidStatTrackerFeature	
+焼き込み	Total Time & Damage:	RaidStatTrackerFeature	
+焼き込み	Challenge time	RaidStatTrackerFeature	
+焼き込み	Intermission time	RaidStatTrackerFeature	
+焼き込み	Damage	RaidStatTrackerFeature	
+焼き込み	Raid Streak	RaidStreakFeature, Setting	
+焼き込み	Tracks your raid completing streak\n\n§f⚠ Dependency\nWynnmod User Configuration ➜ Raid Telemetry\n\n§fStreak Rules\n§7There are two types of streaks: individual raid streaks and an overall streak\nSuccessfully completing a raid increases your streaks\nFailing a raid resets your streaks	RaidStreakFeature	
+焼き込み	Raid Streak Overlay	RaidStreakFeature	
+焼き込み	Overlay In Raid Only	RaidStreakFeature	
+焼き込み	Show Highest Streaks	RaidStreakFeature	
+焼き込み	Shows the highest streaks you're ever reached in the overlay	RaidStreakFeature	
+焼き込み	Streak Update Feedback	RaidStreakFeature	
+焼き込み	Sends a chat feedback when your raid streak updates	RaidStreakFeature	
+焼き込み	Leaderboard	RaidStreakFeature	
+焼き込み	Raid Streak Leaderboards	RaidStreakFeature	
+焼き込み	No difference!	RaidStreakFeature	
+焼き込み	Range Circle	RangeGambitsCircleFeature	
+焼き込み	Renders circle indicators for Range Limit Gambits	RangeGambitsCircleFeature	
+焼き込み	Farsighted Range Circle	RangeGambitsCircleFeature	
+焼き込み	If Farsighted's Gambit is enabled, renders a circle indicator on the client player	RangeGambitsCircleFeature	
+焼き込み	Farsighted Circle Color	RangeGambitsCircleFeature	
+焼き込み	Myopic Range Circle	RangeGambitsCircleFeature	
+焼き込み	If Myopic's Gambit is enabled, render a circle indicator on the client player	RangeGambitsCircleFeature	
+焼き込み	Myopic Circle Color	RangeGambitsCircleFeature	
+焼き込み	Empath Range Circle	RangeGambitsCircleFeature	
+焼き込み	If Empath's Gambit is enabled, render a circle indicator on the client player	RangeGambitsCircleFeature	
+焼き込み	Empath Circle Color	RangeGambitsCircleFeature	
+焼き込み	Range Limit Gambits	RangeGambitsFeature	
+焼き込み	Farsighted's Gambit (>3 blocks) & Myopic's Gambit (<12 blocks)	RangeGambitsFeature	
+焼き込み	Mob Damageability Shader	RangedGambitsShaderFeature	
+焼き込み	Render mobs with a color shader for ranged gambits	RangedGambitsShaderFeature	
+焼き込み	Farsighted Damageable Shader	RangedGambitsShaderFeature	
+焼き込み	Renders damageable shader when Farsighted's Gambit is enabled	RangedGambitsShaderFeature	
+焼き込み	Farsighted Undamageable Shader	RangedGambitsShaderFeature	
+焼き込み	Renders undamageable shader when Farsighted's Gambit is enabled	RangedGambitsShaderFeature	
+焼き込み	Myopic Damageable Shader	RangedGambitsShaderFeature	
+焼き込み	Renders damageable shader when Myopic's Gambit is enabled	RangedGambitsShaderFeature	
+焼き込み	Myopic Undamageable Shader	RangedGambitsShaderFeature	
+焼き込み	Renders undamageable shader when Myopic's Gambit is enabled	RangedGambitsShaderFeature	
+焼き込み	Overlap Damageable Shader	RangedGambitsShaderFeature	
+焼き込み	Renders damageable shader when both range gambits are enabled	RangedGambitsShaderFeature	
+焼き込み	Overlap Undamageable Shader	RangedGambitsShaderFeature	
+焼き込み	Renders undamageable shader when both range gambits are is enabled	RangedGambitsShaderFeature	
+焼き込み	Damageable Shader Color	RangedGambitsShaderFeature	
+焼き込み	Undamageable Shader Color	RangedGambitsShaderFeature	
+焼き込み	Shiny Swap Reminder	ShinySwapReminderFeature	
+焼き込み	Reminds you to swap to a Shiny Raid Won item when raid completes if one present in your hotbar\nAttempts to find Guild Raid Won or Raid Won item after finishing a guild raid	ShinySwapReminderFeature	
+焼き込み	Chat Reminder	ShinySwapReminderFeature	
+焼き込み	Send the reminder as a chat message, enabling this does not disable the overlay	ShinySwapReminderFeature	
+焼き込み	Shiny Swap Overlay Reminder	ShinySwapReminderFeature	
+焼き込み	Overlay reminder for swaping to a Shiny Raid Won item when raid completes, enabling this does not disable the chat message	ShinySwapReminderFeature	
+焼き込み	A Reminder to:	ShinySwapReminderFeature	
+焼き込み	Swap to your	ShinySwapReminderFeature	
+焼き込み	Slot 1	ShinySwapReminderFeature	
+焼き込み	Shiny Epoch §a[88.9%]	ShinySwapReminderFeature	
+焼き込み	Tracker Preview:	ShinySwapReminderFeature	
+焼き込み	: §f111	ShinySwapReminderFeature	
+焼き込み	How long should the overlay last on your screen	ShinySwapReminderFeature	
+焼き込み	Off	TccFeature$CoreWarning	
+焼き込み	The Canyon Colossus	TccFeature	
+焼き込み	Utilities for The Canyon Colossus raid rooms	TccFeature	
+焼き込み	The Canyon Colossus (Boss Room)	TccFeature	
+焼き込み	Cores Display	TccFeature	
+焼き込み	Overlay showing active core count in the Colossus boss room	TccFeature	
+焼き込み	Core Warning	TccFeature	
+焼き込み	Warning overlay shown when spawned cores reach the configured threshold	TccFeature	
+焼き込み	Core Warning Threshold	TccFeature	
+焼き込み	Show warning when cores spawned reaches this value. Off = disabled.	TccFeature	
+焼き込み	Warning Text	TccFeature	
+焼き込み	Text shown in the warning overlay when the threshold is reached	TccFeature	
+焼き込み	2/3 Cores	TccFeature	
+焼き込み	KILL CORES	TccFeature	
+焼き込み	TCC Hitbox Waypoint	TccFeature	
+焼き込み	Display predefined waypoint for The Canyon Colossus' hitbox	TccFeature	
+焼き込み	The Nameless Anomaly	TnaFeature	
+焼き込み	Utilities for The Nameless Anomaly raid rooms	TnaFeature	
+焼き込み	Weeping Soulroot - Overlays	TnaFeature	
+焼き込み	Grotto Display	TnaFeature	
+焼き込み	Display the Interdimensional Isoptera location as a title on tree entry	TnaFeature	
+焼き込み	Void Hole Timer	TnaFeature	
+焼き込み	Countdown and status overlay for void holes in Weeping Soulroot	TnaFeature	
+焼き込み	Weeping Soulroot - Tree Path	TnaFeature	
+焼き込み	Tree Path	TnaFeature	
+焼き込み	Renders a path to the detected grotto color	TnaFeature	
+焼き込み	Path Style	TnaFeature	
+焼き込み	Display style of the path line	TnaFeature	
+焼き込み	Path Color	TnaFeature	
+焼き込み	Color of the path line	TnaFeature	
+焼き込み	Blueshift Wilds	TnaFeature	
+焼き込み	Bulb Keeper Warning	TnaFeature	
+焼き込み	Display warning overlay when a Bulb Keeper spawn audio cue is detected	TnaFeature	
+焼き込み	Bulb Keeper Arrow	TnaFeature	
+焼き込み	Display direction arrow to the Bulb Keeper spawn audio cue	TnaFeature	
+焼き込み	Twisted Jungle	TnaFeature	
+焼き込み	Ascendancy Aim Waypoint	TnaFeature	
+焼き込み	Aim/stand waypoint for the Twisted Jungle room. Requires Warrior with Half-Moon Swipe, Sacred Surge and Aspect of Skyward Strikes active. Scan your ability tree first.	TnaFeature	
+焼き込み	Aim Ping Scale	TnaFeature	
+焼き込み	Scale of the Aim Here waypoint icon and text	TnaFeature	
+焼き込み	Ascendancy Stand Position	TnaFeature	
+焼き込み	Stand-here waypoint coordinates for the Twisted Jungle Ascendancy Aim Waypoint	TnaFeature	
+焼き込み	Ascendancy Aim Position	TnaFeature	
+焼き込み	Aim-here waypoint coordinates for the Twisted Jungle Ascendancy Aim Waypoint	TnaFeature	
+焼き込み	GRAY	TnaFeature	
+焼き込み	Void Hole Opened! Closing in 8.0 s!	TnaFeature	
+焼き込み	BULB KEEPER SPAWNED!	TnaFeature	
+焼き込み	Void Hole Closed!	TnaFeature	
+焼き込み	The Wartorn Palace	TwpFeature	
+焼き込み	Utilities for The Wartorn Palace raid rooms	TwpFeature	
+焼き込み	The Spire's Shadow	TwpFeature	
+焼き込み	Render Charge Box	TwpFeature	
+焼き込み	Render the charge box from the Bane holder	TwpFeature	
+焼き込み	Charge Box Idle Color	TwpFeature	
+焼き込み	Charge Box Charging Color	TwpFeature	
+焼き込み	Charge Warning	TwpFeature	
+焼き込み	Warns you when the bane holder is about to charge	TwpFeature	
+焼き込み	CHARGING	TwpFeature	
+焼き込み	⚠ §cYou must be in a safe zone to assign a new tree	AbilityScreenExtensionFeature$AssignableState	
+焼き込み	Ability Tree UI Extension	AbilityScreenExtensionFeature	
+焼き込み	Add ability loadout UIs to ability screen\nIncludes Auto Assign, Scan Tree & Aspects, an ability loadout display & a selector for it	AbilityScreenExtensionFeature	
+焼き込み	Allow Modify	AbilityScreenExtensionFeature	
+焼き込み	Allows modifications to saved loadouts in the extension loadout display	AbilityScreenExtensionFeature	
+焼き込み	Auto Tree Assign	AbilityScreenExtensionFeature	
+焼き込み	Delay	AbilityScreenExtensionFeature	
+焼き込み	Delay of instructions for auto assign, failsafe system automatically adjusts delay	AbilityScreenExtensionFeature	
+焼き込み	Always automatically reset the ability tree before assigning\nWynnmod recognizes if your tree is already modifiable without resetting with shards	AbilityScreenExtensionFeature	
+焼き込み	Open Ability Loadouts	AbilityScreenExtensionFeature	
+焼き込み	Click to open wynnmod ability loadouts management menu	AbilityScreenExtensionFeature	
+焼き込み	Scan Tree & Aspects	AbilityScreenExtensionFeature	
+焼き込み	Auto Tree & Aspects	AbilityScreenExtensionFeature	
+焼き込み	Click to scan your current ability tree and aspects	AbilityScreenExtensionFeature	
+焼き込み	⚠ §cNo selected ability loadout	AbilityScreenExtensionFeature	
+焼き込み	⚠ §cSelected ability loadout is for	AbilityScreenExtensionFeature	
+焼き込み	, your current character is	AbilityScreenExtensionFeature	
+焼き込み	⚠ §cSelected ability loadout does not contain aspects information	AbilityScreenExtensionFeature	
+焼き込み	Already instructing	AbilityScreenExtensionFeature	
+焼き込み	Shared §2Ability Loadout of	BuildLoadoutConfiguration$Communication	
+焼き込み	Click to view!	BuildLoadoutConfiguration$Communication	
+焼き込み	Wynnmod Ability Tree Loadouts	BuildLoadoutConfiguration$Communication, AbilityLoadoutsScreen	
+焼き込み	Class -	BuildLoadoutConfiguration$Communication	
+焼き込み	Identified -	BuildLoadoutConfiguration$Communication	
+焼き込み	Shared Invalid Ability Loadout	BuildLoadoutConfiguration$Communication	
+焼き込み	Ability Tree Loadouts	BuildLoadoutConfiguration	
+焼き込み	Ability Tree loadouts can be obtained from:\n  - Commands (/ri, /stats)\n  - Scanning your tree in the Ability UI\n  - Shared from another wynnmod user via chat\n\nThese loadouts can be saved and automatically assigned\nSaved loadouts can be freely modified in a management menu\nAccess the management menu with (/tree)	BuildLoadoutConfiguration	
+焼き込み	Management Menu	BuildLoadoutConfiguration	
+焼き込み	Ability Loadouts Management Menu	BuildLoadoutConfiguration	
+焼き込み	A GUI for managing your ability loadouts\nYou may view and save recent loadouts or add empty loadouts\nSaved loadouts can be freely modified\nYou may also share a loadout with another wynnmod user via chat\nThe menu can be accessed by using (/tree) or the button on the right	BuildLoadoutConfiguration	
+焼き込み	Page Indicator	BuildLoadoutConfiguration	
+焼き込み	Shows page indicators in Ability Tree tab	BuildLoadoutConfiguration	
+焼き込み	Archetype Glow	BuildLoadoutConfiguration	
+焼き込み	Render archetype ability nodes with an archetype color background	BuildLoadoutConfiguration	
+焼き込み	Aspect Text	BuildLoadoutConfiguration	
+焼き込み	Shows active aspects' names on top of their displays in Aspects tab	BuildLoadoutConfiguration	
+焼き込み	Mount Overlays	MountOverlaysFeature	
+焼き込み	Info and Statistics Overlays that display while riding a mount	MountOverlaysFeature	
+焼き込み	Mount Info Overlay	MountOverlaysFeature	
+焼き込み	General information about your mount, and its current energy	MountOverlaysFeature	
+焼き込み	Mount Stats Overlay	MountOverlaysFeature	
+焼き込み	Your active mount's current stat levels, and their limits	MountOverlaysFeature	
+焼き込み	Update Overlays to Held Mount	MountOverlaysFeature	
+焼き込み	Mount overlays will display the mount currently held in your main hand	MountOverlaysFeature	
+焼き込み	Display Held Mount While Dismounted	MountOverlaysFeature	
+焼き込み	Will show the overlays for a held mount item while not riding a mount	MountOverlaysFeature	
+焼き込み	Wynncraft API	WynncraftAPIConfiguration	
+焼き込み	Wynncraft API configuration\n\nVisit the §f§lWynncraft API Privacy Bypass §7forum post in the §f#faq §7channel\nof our discord (/wynnmod discord) for help on how to set up your §fAccess Token	WynncraftAPIConfiguration	
+焼き込み	Invalid Token Warn	WynncraftAPIConfiguration	
+焼き込み	Warns in chat if your access token is suspected to be invalid	WynncraftAPIConfiguration	
+焼き込み	Access Token	WynncraftAPIConfiguration	
+焼き込み	Access tokens can be used to bypass private access fields\nVisit https://wynncraft.com/account/dashboard?section=dev	WynncraftAPIConfiguration	
+焼き込み	Wynnmod User Configuration	WynnmodUserConfiguration	
+焼き込み	Configure your user settings for the Wynnmod Server.\nSome options are required for certain features.\nSee wynnmod.com/privacy for details on data collection and sharing.	WynnmodUserConfiguration	
+焼き込み	Gameplay Telemetries	WynnmodUserConfiguration	
+焼き込み	Features	WynnmodUserConfiguration	
+焼き込み	Cosmetics	WynnmodUserConfiguration	
+焼き込み	Menu	WynnmodUserConfiguration	
+焼き込み	Player Title	WynnmodUserConfiguration, TitleCosmetic	
+焼き込み	Start	OverlayConfig$Alignment	
+焼き込み	Anchors at starting point	OverlayConfig$Alignment	
+焼き込み	Center	OverlayConfig$Alignment	
+焼き込み	Anchors at center	OverlayConfig$Alignment	
+焼き込み	End	OverlayConfig$Alignment	
+焼き込み	Anchors at ending point	OverlayConfig$Alignment	
+焼き込み	Normal	OverlayConfig$DisplayLayer	
+焼き込み	Main HUD	OverlayConfig$DisplayLayer	
+焼き込み	Focused	OverlayConfig$DisplayLayer	
+焼き込み	Main HUD and Inventory	OverlayConfig$DisplayLayer	
+焼き込み	Inventory Only	OverlayConfig$DisplayLayer	
+焼き込み	Inventory	OverlayConfig$DisplayLayer	
+焼き込み	Content Scale	OverlayConfig	
+焼き込み	Horizontal Anchor	OverlayConfig	
+焼き込み	Vertical Anchor	OverlayConfig	
+焼き込み	Text Alignment	OverlayConfig	
+焼き込み	Display Layer	OverlayConfig	
+焼き込み	Show Header	OverlayConfig	
+焼き込み	Show the banner header at the top of the overlay.	OverlayConfig	
+焼き込み	Interpolate Color	SpectrumConfig	
+焼き込み	Build & Gear	ConfigCategory	
+焼き込み	Chat	ConfigCategory	
+焼き込み	Combat	ConfigCategory	
+焼き込み	Communication	ConfigCategory	
+焼き込み	Lootrun	ConfigCategory	
+焼き込み	Player	ConfigCategory	
+焼き込み	Professions	ConfigCategory	
+焼き込み	Raid	ConfigCategory, GeneralRaidStats	
+焼き込み	Uncategorized	ConfigCategory	
+焼き込み	Minimal	ConfigPreset	
+焼き込み	Only the core passive & lightweight features	ConfigPreset	
+焼き込み	Endgame	ConfigPreset	
+焼き込み	Balanced preset for endgame players (Recommended for new users)	ConfigPreset	
+焼き込み	Enables more aggressive features, such as combat and session overlays	ConfigPreset	
+焼き込み	Advanced+	ConfigPreset	
+焼き込み	Enables more features similar to Wynntils, both mods' effects may appear at once	ConfigPreset	
+焼き込み	Done	BaseScreen, OverlayManagementScreen, ColorConfigScreen	
+焼き込み	Loading...	DisplaySelectionScreen, VisionLeaderboardScreen$LeaderboardWidget, LootPoolScreen	
+焼き込み	🔍 Search...	SimpleSelectionScreen$SelectionList, LootPoolWidget	
+焼き込み	Clear search bar	SimpleSelectionScreen$SelectionList, FeatureEntryList, LootPoolWidget	
+焼き込み	← Select a type	SimpleSelectionScreen	
+焼き込み	Wynnmod	WynnmodScreen	
+焼き込み	Create new profile	ConfigProfileScreen$ProfileCreatePanel	
+焼き込み	Create	ConfigProfileScreen$ProfileCreatePanel	
+焼き込み	Cancel	ConfigProfileScreen$ProfileCreatePanel	
+焼き込み	Only affects defaults for new settings. Use Apply Preset to reset all values.	ConfigProfileScreen$ProfileDetailPanel	
+焼き込み	Switch to this profile	ConfigProfileScreen$ProfileDetailPanel	
+焼き込み	Apply Preset	ConfigProfileScreen$ProfileDetailPanel	
+焼き込み	Delete	ConfigProfileScreen$ProfileDetailPanel	
+焼き込み	Config Profiles	ConfigProfileScreen	
+焼き込み	← Select a profile	ConfigProfileScreen	
+焼き込み	+ Create Profile	ConfigProfileScreen	
+焼き込み	Profile name cannot be empty!	ConfigProfileScreen	
+焼き込み	Profile operation failed. Check logs for details.	ConfigProfileScreen	
+焼き込み	Name:	ConfigProfileScreen, VisionLeaderboardScreen$LeaderboardEntry	
+焼き込み	Name	ConfigProfileScreen	
+焼き込み	Profile display name	ConfigProfileScreen	
+焼き込み	Yes	ConfigProfileScreen	
+焼き込み	No	ConfigProfileScreen	
+焼き込み	Wynnmod Configuration	ConfigScreen	
+焼き込み	Move Overlay	ConfigScreen	
+焼き込み	Profiles	ConfigScreen	
+焼き込み	Previous	ConfigScreen	
+焼き込み	Next	ConfigScreen	
+焼き込み	Reset to default	OverlayManagementScreen, ResetButtonWidget	
+焼き込み	Move buttons	OverlayManagementScreen	
+焼き込み	Apply hex	ColorConfigScreen	
+焼き込み	Enabled	BooleanSettingBuilder	
+焼き込み	Edit Minimum Color	DoubleColorSettingBuilder, SpectrumSettingBuilder	
+焼き込み	Edit Maximum Color	DoubleColorSettingBuilder, SpectrumSettingBuilder	
+焼き込み	Parent Feature Disabled	FeatureSettingBuilder	
+焼き込み	Edit Overlay	OverlaySettingBuilder	
+焼き込み	Paste coordinates from clipboard	PositionSettingBuilder	
+焼き込み	Clipboard does not contain wynnmod coordinates!	PositionSettingBuilder	
+焼き込み	Pasted coordinates!	PositionSettingBuilder	
+焼き込み	Add a color	SpectrumSettingBuilder	
+焼き込み	Remove this color	SpectrumSettingBuilder	
+焼き込み	Threshold for this color, accepts double value 0 to 1\nClick to edit & Press enter or unfocus to update	SpectrumSettingBuilder	
+焼き込み	Type...	StringSettingBuilder	
+焼き込み	Edit Color	ColorWidget	
+焼き込み	🔍 Search for a feature...	FeatureEntryList	
+焼き込み	Drag to edit overlay position	OverlayWidget	
+焼き込み	Arrow keys §f- §8Move overlay by 5 pixels, 1 pixel if §7shift §8is held	OverlayWidget	
+焼き込み	Ctrl §f- §8Toggle background blur	OverlayWidget	
+焼き込み	Caps Lock §f- §8Toggle content preview	OverlayWidget	
+焼き込み	Tab §f- §8Toggle all overlay preview	OverlayWidget	
+焼き込み	Double-Click to edit this overlay!	OverlayWidget	
+焼き込み	Select a Feature from the left panel to configure its settings, filter features using category buttons on the top and the search bar above feature list	SettingEntryList	
+焼き込み	Wynnmod Cosmetics	CosmeticsScreen	
+焼き込み	No Preview	PlayerCosmeticPreviewWidget	
+焼き込み	Loading titles...	TitleCardGridWidget	
+焼き込み	Service unavailable, please come back later.	TitleCardGridWidget	
+焼き込み	Retry	TitleCardGridWidget	
+焼き込み	Failed to load titles	TitleCardGridWidget	
+焼き込み	No titles match filters	TitleCardGridWidget	
+焼き込み	Search	TitleCardGridWidget	
+焼き込み	Search...	TitleCardGridWidget	
+焼き込み	All Categories	TitleCardGridWidget	
+焼き込み	Unlocked	TitleCardGridWidget, TitleCosmetic	
+焼き込み	Locked	TitleCardGridWidget, TitleCosmetic	
+焼き込み	Claimable	TitleCardGridWidget	
+焼き込み	← Back to titles	TitleCosmetic$3	
+焼き込み	Title not found	TitleCosmetic$3	
+焼き込み	Shader	TitleCosmetic	
+焼き込み	Progress	TitleCosmetic	
+焼き込み	All Completed	TitleCosmetic	
+焼き込み	Not started yet	TitleCosmetic	
+焼き込み	Completed	TitleCosmetic	
+焼き込み	Tasks	TitleCosmetic	
+焼き込み	Player titles are cosmetic tags displayed beneath nametags. They can be toggled under 'Player Nametag' in the config.\nYou can enable 'Show Self Nametag' in config ➜ 'Player Nametag' to see your own nametag and title in third-person.\nChanges may take up to 2 minutes before they are visible to all players.	TitleCosmetic	
+焼き込み	Left-Click to view progress	TitleSelectionWidget	
+焼き込み	Currently equipped	TitleSelectionWidget	
+焼き込み	Highest Streak - TWP	LeaderboardType	
+焼き込み	Highest Streak - TNA	LeaderboardType	
+焼き込み	Highest Streak - TCC	LeaderboardType	
+焼き込み	Highest Streak - NOL	LeaderboardType	
+焼き込み	Highest Streak - NOG	LeaderboardType	
+焼き込み	Highest Raid Streak	LeaderboardType	
+焼き込み	UUID:	VisionLeaderboardScreen$LeaderboardEntry	
+焼き込み	Rank:	VisionLeaderboardScreen$LeaderboardEntry	
+焼き込み	Position:	VisionLeaderboardScreen$LeaderboardEntry	
+焼き込み	Score:	VisionLeaderboardScreen$LeaderboardEntry	
+焼き込み	Empty...	VisionLeaderboardScreen$LeaderboardList	
+焼き込み	Error, try again later	VisionLeaderboardScreen$LeaderboardWidget	
+焼き込み	Wynncraft Loot Pools	LootPoolScreen	
+焼き込み	Refresh	LootPoolScreen	
+焼き込み	Failed	LootPoolScreen, GeneralGatheringStats$1	
+焼き込み	Popular	LootPoolScreen	
+焼き込み	Popular!	LootPoolWidget	
+焼き込み	Average Pulls Per Item	LootPoolWidget	
+焼き込み	Not enough data yet this week, results may not be accurate.	LootPoolWidget	
+焼き込み	Shiny:	LootPoolWidget	
+焼き込み	Mythic Gear:	LootPoolWidget	
+焼き込み	Corkian Augment:	LootPoolWidget	
+焼き込み	Ward:	LootPoolWidget	
+焼き込み	Any:	LootPoolWidget	
+焼き込み	Terminating instructor: Uncaught exception during instructions	Instructor	
+焼き込み	You have disabled Party Ping	PartyListScreen$PingIgnoreButton	
+焼き込み	Click to allow	PartyListScreen$PingIgnoreButton	
+焼き込み	Click to ignore	PartyListScreen$PingIgnoreButton	
+焼き込み	You	PartyListScreen$PingIgnoreButton	
+焼き込み	Party List	PartyListScreen	
+焼き込み	Party Ping Settings	PartyListScreen	
+焼き込み	Click the ping icon to ignore a player's wynnmod pings	PartyListScreen	
+焼き込み	No party members found	PartyListScreen	
+焼き込み	You are not in a party	PartyListScreen	
+焼き込み	Wynnmod Statistics	StatisticScreen	
+焼き込み	Click to toggle Cumulative Mode	TrendGraphWidget	
+焼き込み	Cumulative mode is not available	TrendGraphWidget	
+焼き込み	Cumulative	TrendGraphWidget	
+焼き込み	Average Time	DetailedRaidStats$1, GeneralRaidStats$1	
+焼き込み	Completions	DetailedRaidStats$1, GeneralRaidStats$1	
+焼き込み	Fails	DetailedRaidStats$1, GeneralRaidStats$1	
+焼き込み	spent	DetailedRaidStats$RaidChallengeOverviewWidget	
+焼き込み	Completions:	DetailedRaidStats$RaidChallengeOverviewWidget, GeneralRaidStats	
+焼き込み	Fails:	DetailedRaidStats$RaidChallengeOverviewWidget, GeneralRaidStats	
+焼き込み	Best Time:	DetailedRaidStats$RaidChallengeOverviewWidget, GeneralRaidStats	
+焼き込み	Average Time:	DetailedRaidStats$RaidChallengeOverviewWidget, GeneralRaidStats	
+焼き込み	Consecutive Encounters:	DetailedRaidStats$RaidChallengeOverviewWidget	
+焼き込み	- Current:	DetailedRaidStats$RaidChallengeOverviewWidget	
+焼き込み	- Highest:	DetailedRaidStats$RaidChallengeOverviewWidget	
+焼き込み	Raid Details	DetailedRaidStats	
+焼き込み	Hover a material to view its statistics	GatheringMaterialStats$1	
+焼き込み	Total Gathered	GatheringMaterialStats$1	
+焼き込み	Tier 3 Gathered	GatheringMaterialStats$1	
+焼き込み	Tier 3 Chance	GatheringMaterialStats$1	
+焼き込み	Lv.	GatheringMaterialStats$1	
+焼き込み	Total Gathered:	GatheringMaterialStats$1	
+焼き込み	T1	GatheringMaterialStats$1	
+焼き込み	T2	GatheringMaterialStats$1	
+焼き込み	T3	GatheringMaterialStats$1	
+焼き込み	Time Spent:	GatheringMaterialStats$1, GeneralGatheringStats	
+焼き込み	Time Per T3:	GatheringMaterialStats$1	
+焼き込み	Gathering Materials	GatheringMaterialStats	
+焼き込み	All-time Statistics	GeneralGatheringStats$1, GeneralRaidStats$1, LootrunRewardStats$1	
+焼き込み	XP Gained	GeneralGatheringStats$1	
+焼き込み	Mats Gathered	GeneralGatheringStats$1	
+焼き込み	Gathering	GeneralGatheringStats	
+焼き込み	Nodes Destroyed:	GeneralGatheringStats	
+焼き込み	Material Gathered:	GeneralGatheringStats	
+焼き込み	Failed:	GeneralGatheringStats	
+焼き込み	Times shown here are from the Wynncraft timer. For real times, see Raid Details.	GeneralRaidStats$1	
+焼き込み	Win Rate	GeneralRaidStats$1	
+焼き込み	Sr Gained	GeneralRaidStats$1	
+焼き込み	Emeralds Gained	GeneralRaidStats$1	
+焼き込み	Win Rate:	GeneralRaidStats	
+焼き込み	Worst Time:	GeneralRaidStats	
+焼き込み	Emeralds:	GeneralRaidStats	
+焼き込み	Reward Breakdown	LootrunRewardStats$1	
+焼き込み	Recent Offers	LootrunRewardStats$1	
+焼き込み	Recent Accepts	LootrunRewardStats$1	
+焼き込み	Reward Rolls	LootrunRewardStats$1	
+焼き込み	Accepts	LootrunRewardStats$1	
+焼き込み	Effective Pulls	LootrunRewardStats$1	
+焼き込み	Accepted Emeralds	LootrunRewardStats$1	
+焼き込み	Major Rewards Offered	LootrunRewardStats$1	
+焼き込み	Major Rewards Accepted	LootrunRewardStats$1	
+焼き込み	No rewards tracked yet.	LootrunRewardStats$RecentLootrunRewardsPanelWidget	
+焼き込み	Lootrun Rewards	LootrunRewardStats	
+焼き込み	Major Rewards:	LootrunRewardStats	
+焼き込み	Select	TrackedStats$TrendWidgetBuilder	
+焼き込み	Overview	TrackedStats$TrendWidgetBuilder	
+焼き込み	Toggle	TrackedStats$TrendWidgetBuilder	
+焼き込み	in graph	TrackedStats$TrendWidgetBuilder	
+焼き込み	Click to claim	RequirementProgressWidget	
+焼き込み	Requirement cannot progress:	RequirementProgressWidget	
+焼き込み	Click to claim the rewards	StageClaimWidget	
+焼き込み	Complete tasks	StageClaimWidget	
+焼き込み	No tasks	StageClaimWidget	
+焼き込み	Rewards	StageRewardsWidget	
+焼き込み	Rewards:	StageRewardsWidget	
+焼き込み	Click to edit & Press enter or unfocus to update	TextFieldWidget	
+焼き込み	Click to edit & Press enter or unfocus to update\n\nMinecraft formatting codes and custom color codes of the form &#ABCDEF are allowed	TextFieldWidget	
+焼き込み	Equip	TitleEquipWidget	
+焼き込み	Equipped	TitleEquipWidget	
+焼き込み	Click to unequip	TitleEquipWidget	
+焼き込み	This wynnmod version is for beta Wynncraft, features and services may not function properly on main server!	AnnouncementService	
+焼き込み	Welcome to wynnmod!	ConfigProfileMigrationAnnouncements	
+焼き込み	Pick a preset for your config profile	ConfigProfileMigrationAnnouncements	
+焼き込み	Settings can be changed later	ConfigProfileMigrationAnnouncements	
+焼き込み	Your wynnmod config was migrated to the new profile system!	ConfigProfileMigrationAnnouncements	
+焼き込み	Your settings were kept in a Default profile	ConfigProfileMigrationAnnouncements	
+焼き込み	Manage profiles and presets in the profile screen	ConfigProfileMigrationAnnouncements	
+焼き込み	Open config profiles	ConfigProfileMigrationAnnouncements	
+焼き込み	Join wynnmod discord to report bugs and suggest changes!	OnJoinHintService	
+焼き込み	[Don't show again]	OnJoinHintService	
+焼き込み	Click to never show this message again!	OnJoinHintService	
+焼き込み	Turned off discord invitation on join	OnJoinHintService	
+焼き込み	Use §b/wynnmod discord §ffor wynnmod discord invite link	OnJoinHintService	
+焼き込み	Raid Telemetry	Setting	
+焼き込み	Gathering Telemetry	Setting	
+焼き込み	Lootrun Rewards Telemetry	Setting	
+焼き込み	Party List Telemetry	Setting	
+焼き込み	Building tree...	AbilityLoadoutsScreen	
+焼き込み	Ability Loadout	BuildLoadoutWidget	
+焼き込み	No selected loadout	BuildLoadoutWidget	
+焼き込み	Manage	BuildLoadoutWidget	
+焼き込み	Edit Title	BuildLoadoutWidget	
+焼き込み	Click the title or this to start editing & Press enter to update\n\nMinecraft formatting codes and custom color codes of the form &#ABCDEF are allowed	BuildLoadoutWidget	
+焼き込み	Save Loadout	BuildLoadoutWidget	
+焼き込み	Delete Loadout	BuildLoadoutWidget	
+焼き込み	Double-Click §cto delete this ability loadout from saved records	BuildLoadoutWidget	
+焼き込み	Ability Tree	BuildLoadoutWidget	
+焼き込み	Undo	BuildLoadoutWidget	
+焼き込み	Click to undo	BuildLoadoutWidget	
+焼き込み	Redo	BuildLoadoutWidget	
+焼き込み	Click to redo	BuildLoadoutWidget	
+焼き込み	Share	BuildLoadoutWidget	
+焼き込み	Share with Party	BuildLoadoutWidget	
+焼き込み	Click to share this ability loadout with your party members	BuildLoadoutWidget	
+焼き込み	Copy Share String	BuildLoadoutWidget	
+焼き込み	Click to copy ability loadout share string to your clipboard, send it in any chat to share the tree with wynnmod users	BuildLoadoutWidget	
+焼き込み	Metadata	BuildLoadoutWidget	
+焼き込み	File location	BuildLoadoutWidget	
+焼き込み	Creation date	BuildLoadoutWidget	
+焼き込み	Copied Ability Loadout share string to clipboard!	BuildLoadoutWidget	
+焼き込み	Copy of	BuildLoadoutWidget	
+焼き込み	Click to retry (May take a few seconds!)	LoadoutSelector$LoadoutSelectorListWidget$FailedLoadingHintEntry$1	
+焼き込み	Loading character data...	LoadoutSelector$LoadoutSelectorListWidget$LoadingCharEntry$1	
+焼き込み	Reloading data...	LoadoutSelector$LoadoutSelectorListWidget$ReloadingEntry$1	
+焼き込み	Select this loadout	LoadoutSelector$LoadoutSelectorListWidget$TreeEntry	
+焼き込み	Open in management menu	LoadoutSelector$LoadoutSelectorListWidget$TreeEntry	
+焼き込み	Share loadout with party	LoadoutSelector$LoadoutSelectorListWidget$TreeEntry	
+焼き込み	Add loadout of your current class	LoadoutSelector$LoadoutSelectorListWidget	
+焼き込み	Add empty	LoadoutSelector$LoadoutSelectorListWidget	
+焼き込み	loadout	LoadoutSelector$LoadoutSelectorListWidget	
+焼き込み	Open Folder	LoadoutSelector$LoadoutSelectorListWidget	
+焼き込み	Open folder in file explorer	LoadoutSelector$LoadoutSelectorListWidget	
+焼き込み	Reload Data	LoadoutSelector$LoadoutSelectorListWidget	
+焼き込み	Reload loadout data from files	LoadoutSelector$LoadoutSelectorListWidget	
+焼き込み	Show all classes	LoadoutSelector$LoadoutSelectorListWidget	
+焼き込み	Show only	LoadoutSelector$LoadoutSelectorListWidget	
+焼き込み	loadouts	LoadoutSelector$LoadoutSelectorListWidget	
+焼き込み	Cannot add tree while reloading data!	LoadoutSelector$LoadoutSelectorListWidget	
+焼き込み	Cannot add loadout because we cannot detect your current character! Try /class	LoadoutSelector$LoadoutSelectorListWidget	
+焼き込み	Failed to add tree	LoadoutSelector$LoadoutSelectorListWidget	
+焼き込み	Show recently viewed ability loadouts	LoadoutSelector$Scope$1$1	
+焼き込み	Recents	LoadoutSelector$Scope$1	
+焼き込み	Show saved ability loadouts	LoadoutSelector$Scope$2$1	
+焼き込み	Saved	LoadoutSelector$Scope$2	
+焼き込み	Show ability loadouts of your characters	LoadoutSelector$Scope$3$1	
+焼き込み	{p} Enabled	文の形	

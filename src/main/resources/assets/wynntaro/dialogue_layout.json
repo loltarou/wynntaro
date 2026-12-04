@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "note": "tools/会話のフォントを作る.cjs が Wynncraft のリソースパックの会話のフォント定義から作ったもの。手で直さない",
+  "standardTop": 7,
+  "body": [
+    34,
+    22,
+    10,
+    -2,
+    -14
+  ],
+  "choice": [
+    110,
+    97,
+    84,
+    71
+  ],
+  "maxLines": 8,
+  "defaults": {
+    "size": 9,
+    "oversample": 4,
+    "base": 1,
+    "gap": 12
+  },
+  "pack": {
+    "file": "0b5bc7e0d661bd9f7f5a6ad4d9f2e36896128403",
+    "sha256": "5803ebec4f560e3f"
+  }
+}

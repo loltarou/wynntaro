@@ -1,0 +1,7 @@
+{
+ "format": 1,
+ "note": "スコアボード（右側の欄）の行。Wynnscribe の形（翻訳口/public/ja_jp.json）から変換した行（note が「Wynnscribe から」）と、手で足した行。変換し直しても手で足した行は残る。",
+ "entries": [
+
+ ]
+}

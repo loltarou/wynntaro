@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "wynntaro",
+  "version": "${version}",
+  "name": "wynntaro",
+  "description": "Wynncraft を日本語で遊ぶための mod。訳ファイルは GitHub（loltarou/wynntaro）から取ります。左 Shift を押している間は原文を出します。",
+  "authors": ["loltarou"],
+  "contact": { "sources": "https://github.com/loltarou/wynntaro" },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["wynntaro.Wynntaro"],
+    "modmenu": ["wynntaro.menu.ModMenuEntry"]
+  },
+  "mixins": [
+    "wynntaro.mixins.json",
+    "wynntaro.wynntils.mixins.json",
+    "wynntaro.wynnmod.mixins.json",
+    "wynntaro.wynnventory.mixins.json",
+    "wynntaro.wms.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "wynntils": ">=4.2.0 <5"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "wynnmod": "*",
+    "wynnventory": "*",
+    "wms": "*"
+  }
+}

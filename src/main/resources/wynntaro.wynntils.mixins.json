@@ -1,0 +1,26 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wynntaro.wmixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ContentBookWidgetMixin",
+    "FontRendererMixin",
+    "GuildMapTooltipMixin",
+    "HeldItemNameOverlayMixin",
+    "ItemSearchMixin",
+    "NotificationManagerMixin",
+    "RawButtonMixin",
+    "RawMapPoiMixin",
+    "RawWidgetMixin",
+    "ScoreboardOverlayMixin",
+    "SearchMixin",
+    "TextOverlayMixin",
+    "WorldWaypointMixin",
+    "WynnObjectiveMixin",
+    "WynntilsTooltipMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

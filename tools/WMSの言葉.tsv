@@ -1,0 +1,47 @@
+種類	鍵・英語	見つけた場所	今の訳
+言葉	text.autoconfig.wms.option.apiUrl	Item Database API URL	
+言葉	text.autoconfig.wms.option.apiUrl.@Tooltip	Backend that serves the slim Wynncraft item database. Override to self-host.	
+言葉	text.autoconfig.wms.option.autoFocus	Auto-focus Search Box	
+言葉	text.autoconfig.wms.option.autoFocus.@Tooltip	Automatically focus search box when GUI opens	
+言葉	text.autoconfig.wms.option.marketSearch	Enable Market Search	
+言葉	text.autoconfig.wms.option.marketSearch.@Tooltip	Open search GUI when market chat message appears	
+言葉	text.autoconfig.wms.option.showHistory	Show History Panel	
+言葉	text.autoconfig.wms.option.showHistory.@Tooltip	Show the search-history list in the right side panel	
+言葉	text.autoconfig.wms.option.showInstructions	Show Instructions Box	
+言葉	text.autoconfig.wms.option.showInstructions.@Tooltip	Show the usage hints box in the top-left corner	
+言葉	text.autoconfig.wms.option.showPinnedSlots	Show Pinned Slots	
+言葉	text.autoconfig.wms.option.showPinnedSlots.@Tooltip	Show the pinned-items strip at the bottom of the screen	
+言葉	text.autoconfig.wms.title	WynnMarketSearch Config	
+焼き込み	WynnMarketSearch	WmsClient, SearchGuiScreen	
+焼き込み	Failed to load items	WmsClient	
+焼き込み	WynnMarketSearch §f— Commands:	WmsCommand	
+焼き込み	/wms add <item>§7 — Add custom item	WmsCommand	
+焼き込み	/wms del <item>§7 — Remove custom item	WmsCommand	
+焼き込み	/wms list§7 — List custom items	WmsCommand	
+焼き込み	/wms reload§7 — Reload API items	WmsCommand	
+焼き込み	/wms open§7 — Open search GUI	WmsCommand	
+焼き込み	WynnMarketSearch API not available	WmsCommand	
+焼き込み	Failed to add item	WmsCommand	
+焼き込み	No custom items added	WmsCommand	
+焼き込み	Reloading items from API...	WmsCommand	
+焼き込み	Failed to reload items	WmsCommand	
+焼き込み	Loading items...	SearchGuiScreen	
+焼き込み	Items not loaded yet	SearchGuiScreen	
+焼き込み	LMB	InstructionsWidget	
+焼き込み	send to chat	InstructionsWidget	
+焼き込み	RMB	InstructionsWidget	
+焼き込み	pin to slot	InstructionsWidget	
+焼き込み	MMB	InstructionsWidget	
+焼き込み	favorite	InstructionsWidget	
+焼き込み	Enter	InstructionsWidget	
+焼き込み	send typed text	InstructionsWidget	
+焼き込み	ESC	InstructionsWidget	
+焼き込み	cancel	InstructionsWidget	
+焼き込み	How it works	InstructionsWidget	
+焼き込み	Search	SearchInputWidget	
+焼き込み	Item name	SearchInputWidget	
+焼き込み	Sort	SortPanelWidget	
+焼き込み	A→Z	SortPanelWidget	
+焼き込み	Z→A	SortPanelWidget	
+焼き込み	History	SortPanelWidget	
+焼き込み	(empty)	SortPanelWidget	

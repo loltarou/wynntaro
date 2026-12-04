@@ -1,0 +1,129 @@
+plugins {
+	id 'fabric-loom' version "${loom_version}"
+}
+
+base {
+	archivesName = 'wynntaro'
+}
+
+// 受け口へ送る処理だけを入れる場所。main からは見えない（main が直接使えないようにして、送らない版で穴が開かないようにする）。
+// ふつう版の jar には入れ、送らない版の jar からは外す。
+sourceSets {
+	send {
+		java.srcDir 'src/send/java'
+		compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output
+		runtimeClasspath += sourceSets.main.runtimeClasspath + sourceSets.main.output
+	}
+	test {
+		compileClasspath += sourceSets.main.compileClasspath
+		runtimeClasspath += sourceSets.main.runtimeClasspath
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+	// 手元のゲームに入っている jar を、組み立てるときだけ使う（jar には入れない・配らない）。libs/ に写して使う。
+	modCompileOnly files('libs/wynntils-4.2.20-fabric+MC-1.21.11.jar')
+	modCompileOnly files('libs/modmenu-17.0.1.jar')
+	// 段 6: 手当てをするほかの mod（入っているときだけ使う。jar には入れない・配らない）
+	modCompileOnly files('libs/wynnventory-2.2.5-fabric-1.21.11.jar')
+	// WynnMod と WynnMarketSearch の jar は新しい Loom（1.15.5）で作られていて、手元の Loom では名前の付け替えができない。
+	// 差し込みは中間名（remap = false）で書き、使うのは名前の付け替えの要らない所（WynnItem.getName など）だけなので、付け替えずに見るだけにする
+	compileOnly files('libs/wynnmod-2.4.3.jar')
+	compileOnly files('libs/wms-2.1.0+mc1.21.11.jar')
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+	// 配る時点の訳ファイルを jar にも入れておく（初めて入れた人がすぐ使えるように。手元に無いものだけ広げる）
+	from("translations/ja_jp") {
+		into "wynntaro/ja_jp"
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+	it.options.encoding = 'UTF-8'
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+// ふつう版: main と send の両方
+jar {
+	from sourceSets.send.output
+}
+
+// 送らない版: ふつう版の jar から、送る処理（wynntaro/send/）を外したもの
+def nosendJar = tasks.register('nosendJar', Jar) {
+	dependsOn tasks.named('remapJar')
+	archiveClassifier = 'nosend'
+	from(zipTree(tasks.named('remapJar').flatMap { it.archiveFile })) {
+		exclude 'wynntaro/send/**'
+	}
+	duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+// 2 つの jar の中身を確かめる: ふつう版には送る処理があり、送らない版には無いこと
+def checkJars = tasks.register('checkJars') {
+	dependsOn tasks.named('remapJar'), nosendJar
+	def normal = tasks.named('remapJar').flatMap { it.archiveFile }
+	def nosend = nosendJar.flatMap { it.archiveFile }
+	inputs.files(normal, nosend)
+	doLast {
+		def names = { f -> new java.util.zip.ZipFile(f.asFile).withCloseable { z -> z.entries().collect { it.name } } }
+		def n = names(normal.get())
+		def s = names(nosend.get())
+		if (!n.any { it.startsWith('wynntaro/send/') }) throw new GradleException('ふつう版に送る処理が入っていません')
+		def leaked = s.findAll { it.startsWith('wynntaro/send/') }
+		if (!leaked.isEmpty()) throw new GradleException('送らない版に送る処理が入っています: ' + leaked)
+		// 受け口の URL の文字が、送らない版のどのファイルにも入っていないこと（ふつう版には入っていること）
+		def marker = 'wynncollect-receiver'
+		def holders = { f ->
+			new java.util.zip.ZipFile(f.asFile).withCloseable { z ->
+				z.entries().findAll { !it.isDirectory() }.findAll { e ->
+					def text = new String(z.getInputStream(e).bytes, 'ISO-8859-1')
+					text.contains(marker)
+				}.collect { it.name }
+			}
+		}
+		if (holders(normal.get()).isEmpty()) throw new GradleException('ふつう版に受け口の URL が見つかりません')
+		def urlLeaked = holders(nosend.get())
+		if (!urlLeaked.isEmpty()) throw new GradleException('送らない版に受け口の URL が入っています: ' + urlLeaked)
+		println "ふつう版 ${normal.get().asFile.name}（${n.size()} 件）／送らない版 ${nosend.get().asFile.name}（${s.size()} 件、wynntaro/send/ なし・受け口の URL なし）"
+	}
+}
+
+// 照合の確かめ（JUnit が手元に無いので、ふつうの main を走らせる）
+def matchCheck = tasks.register('matchCheck', JavaExec) {
+	dependsOn tasks.named('testClasses')
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'wynntaro.MatchCheck'
+	jvmArgs '-Dstdout.encoding=UTF-8', '-Dstderr.encoding=UTF-8'
+}
+
+tasks.named('check') {
+	dependsOn matchCheck
+}
+
+tasks.named('assemble') {
+	dependsOn nosendJar
+}
+
+tasks.named('build') {
+	dependsOn checkJars
+}
+
+// JUnit の確かめは無い（matchCheck で確かめる）
+tasks.named('test', Test) {
+	failOnNoDiscoveredTests = false
+}

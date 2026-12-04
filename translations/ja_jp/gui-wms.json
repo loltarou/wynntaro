@@ -1,0 +1,138 @@
+{
+ "format": 1,
+ "note": "WynnMarketSearch に英語で焼き込まれた文（検索の画面の説明の箱・並べ替えと履歴の欄・検索の欄・/wms の返事）。画面の言葉（gui）として読む。ja が空の行はまだ訳していないもの（mod は飛ばす）。",
+ "entries": [
+  {
+   "en": "WynnMarketSearch",
+   "ja": ""
+  },
+  {
+   "en": "Failed to load items",
+   "ja": "アイテムを読み込めませんでした"
+  },
+  {
+   "en": "WynnMarketSearch §f— Commands:",
+   "ja": "WynnMarketSearch §f— コマンド:"
+  },
+  {
+   "en": "/wms add <item>§7 — Add custom item",
+   "ja": "/wms add <アイテム>§7 — 自分のアイテムを足す"
+  },
+  {
+   "en": "/wms del <item>§7 — Remove custom item",
+   "ja": "/wms del <アイテム>§7 — 自分のアイテムを消す"
+  },
+  {
+   "en": "/wms list§7 — List custom items",
+   "ja": "/wms list§7 — 自分のアイテムの一覧"
+  },
+  {
+   "en": "/wms reload§7 — Reload API items",
+   "ja": "/wms reload§7 — アイテムの一覧を読み直す"
+  },
+  {
+   "en": "/wms open§7 — Open search GUI",
+   "ja": "/wms open§7 — 検索の画面を開く"
+  },
+  {
+   "en": "WynnMarketSearch API not available",
+   "ja": "WynnMarketSearch のアイテムの一覧に届きません"
+  },
+  {
+   "en": "Failed to add item",
+   "ja": "アイテムを足せませんでした"
+  },
+  {
+   "en": "No custom items added",
+   "ja": "自分のアイテムはまだありません"
+  },
+  {
+   "en": "Reloading items from API...",
+   "ja": "アイテムの一覧を読み直しています…"
+  },
+  {
+   "en": "Failed to reload items",
+   "ja": "アイテムの一覧を読み直せませんでした"
+  },
+  {
+   "en": "Loading items...",
+   "ja": "アイテムを読み込んでいます…"
+  },
+  {
+   "en": "Items not loaded yet",
+   "ja": "アイテムはまだ読み込まれていません"
+  },
+  {
+   "en": "LMB",
+   "ja": "左クリック"
+  },
+  {
+   "en": "send to chat",
+   "ja": "チャットに送る"
+  },
+  {
+   "en": "RMB",
+   "ja": "右クリック"
+  },
+  {
+   "en": "pin to slot",
+   "ja": "欄に留める"
+  },
+  {
+   "en": "MMB",
+   "ja": "ホイールクリック"
+  },
+  {
+   "en": "favorite",
+   "ja": "お気に入り"
+  },
+  {
+   "en": "Enter",
+   "ja": "Enter"
+  },
+  {
+   "en": "send typed text",
+   "ja": "打った文を送る"
+  },
+  {
+   "en": "ESC",
+   "ja": "Esc"
+  },
+  {
+   "en": "cancel",
+   "ja": "やめる"
+  },
+  {
+   "en": "How it works",
+   "ja": "使い方"
+  },
+  {
+   "en": "Search",
+   "ja": "検索"
+  },
+  {
+   "en": "Item name",
+   "ja": "アイテム名"
+  },
+  {
+   "en": "Sort",
+   "ja": "並べ替え"
+  },
+  {
+   "en": "A→Z",
+   "ja": "A→Z"
+  },
+  {
+   "en": "Z→A",
+   "ja": "Z→A"
+  },
+  {
+   "en": "History",
+   "ja": "履歴"
+  },
+  {
+   "en": "(empty)",
+   "ja": "（なし）"
+  }
+ ]
+}

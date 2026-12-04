@@ -1,0 +1,124 @@
+種類	鍵・英語	見つけた場所	今の訳
+言葉	command.wynnventory.send.sendCollectedData	Sent all collected items to the Wynnventory API.	集めたアイテムをすべて Wynnventory に送りました。
+言葉	feature.wynnventory.disabled.betaOnReleaseServer	Beta versions may not be used on live servers. This Wynnventory version is disabled on this server.	試作版は本番のサーバーでは使えません。このサーバーではこの版の Wynnventory を止めています。
+言葉	feature.wynnventory.disabled.frumaIncompatible	Wynnventory does not yet support Fruma. All features have been disabled. Check our Discord for any news.	Wynnventory はまだ Fruma に対応していません。機能をすべて止めました。新しい知らせは Discord をご覧ください。
+言葉	feature.wynnventory.disabled.releaseOnBetaServer	Release versions may not be used on beta servers. This Wynnventory version is disabled on this server. Check our Discord for any beta release.	正式版は試作のサーバーでは使えません。このサーバーではこの版の Wynnventory を止めています。試作版の知らせは Discord をご覧ください。
+言葉	feature.wynnventory.favouriteNotifier.favouriteFound.title	Favourite Found	お気に入りが見つかりました
+言葉	feature.wynnventory.favouriteNotifier.moreFound.title	Favourite Found	お気に入りが見つかりました
+言葉	feature.wynnventory.toggleBoxedTooltips.disabled	Boxed Item Tooltips are now disabled	箱入りのアイテムの値段を出さないようにしました
+言葉	feature.wynnventory.toggleBoxedTooltips.enabled	Boxed Item Tooltips are now enabled	箱入りのアイテムの値段を出すようにしました
+言葉	feature.wynnventory.toggleTooltips.disabled	Tooltips are now disabled	値段の窓を出さないようにしました
+言葉	feature.wynnventory.toggleTooltips.enabled	Tooltips are now enabled	値段の窓を出すようにしました
+言葉	feature.wynnventory.tooltip.avg	Avg: 	平均: 
+言葉	feature.wynnventory.tooltip.avg80	80% Avg: 	80% 平均: 
+言葉	feature.wynnventory.tooltip.baseline	Baseline	基準
+言葉	feature.wynnventory.tooltip.contributions	Contributing Factors:	値段を左右したもの:
+言葉	feature.wynnventory.tooltip.highest	Highest: 	最高: 
+言葉	feature.wynnventory.tooltip.lowest	Lowest: 	最安: 
+言葉	feature.wynnventory.tooltip.median	Median: 	中央値: 
+言葉	feature.wynnventory.tooltip.movingMedian	Moving Median: 	移動中央値: 
+言葉	feature.wynnventory.tooltip.prediction	Predicted: 	予想: 
+言葉	feature.wynnventory.tooltip.title	Trade Market Price Info	トレードマーケットの値段
+言葉	feature.wynnventory.tooltip.unidAvg	Unid Avg: 	未鑑定の平均: 
+言葉	feature.wynnventory.tooltip.unidAvg80	Unid 80% Avg: 	未鑑定の 80% 平均: 
+言葉	feature.wynnventory.tooltip.unidHighest	Unid Highest: 	未鑑定の最高: 
+言葉	feature.wynnventory.tooltip.unidLowest	Unid Lowest: 	未鑑定の最安: 
+言葉	feature.wynnventory.tooltip.unidMedian	Unid Median: 	未鑑定の中央値: 
+言葉	feature.wynnventory.tooltip.unidMovingMedian	Unid Moving Median: 	未鑑定の移動中央値: 
+言葉	feature.wynnventory.update.betaNotification	This is a beta build. Skipping update check...	これは試作版です。新しい版の確認はしません…
+言葉	feature.wynnventory.update.notifyUserOfDownloadCompletion	Download completed! Restart Minecraft to apply the update.	取り込みが終わりました。Minecraft を起動し直すと新しい版になります。
+言葉	feature.wynnventory.update.notifyUserOfUpdate	New version available: %s. Attempting to auto-update...	新しい版があります: %s。自動で更新しています…
+言葉	feature.wynnventory.update.notifyUserOfUpdate.success	Successfully downloaded %s. Please restart Minecraft to apply the update.	%s を取り込みました。Minecraft を起動し直すと新しい版になります。
+言葉	gui.wynnventory.reward.button.config	Open Mod Settings	MOD の設定を開く
+言葉	gui.wynnventory.reward.button.filter	Toggle filtering for %s	%s の絞り込みを切り替える
+言葉	gui.wynnventory.reward.button.reload	Reload Lootpools	報酬の一覧を読み直す
+言葉	gui.wynnventory.reward.lootrun	Lootrun	ルートラン
+言葉	gui.wynnventory.reward.raid	Raid	レイド
+言葉	gui.wynnventory.reward.search	Search...	探す…
+言葉	gui.wynnventory.settings.highlighting.colorMinPrice	Color Min Price	色を付ける最安値
+言葉	gui.wynnventory.settings.highlighting.colorMinPrice.tooltip	The minimum market value an item must have to be highlighted.	色を付けるのは、市場での値段がこれ以上のアイテムだけです。
+言葉	gui.wynnventory.settings.highlighting.hexCode	Hex Code	色の番号
+言葉	gui.wynnventory.settings.highlighting.hexCode.tooltip	Manually enter a color in HEX format (e.g. #FF5555).	色を 16 進数の番号で打ち込みます（例: #FF5555）。
+言葉	gui.wynnventory.settings.highlighting.highlightColor	Highlight Color	目立たせる色
+言葉	gui.wynnventory.settings.highlighting.highlightColor.tooltip	Use the slider to choose the highlight color.	つまみを動かして、目立たせる色を選びます。
+言葉	gui.wynnventory.settings.highlighting.showColors	Show Colors	色を付ける
+言葉	gui.wynnventory.settings.highlighting.showColors.tooltip	On: Highlight item prices if above the defined threshold .\nOff: Disable price highlighting.	オン: 決めた値段より高いアイテムに色を付けます。\nオフ: 値段で色を付けません。
+言葉	gui.wynnventory.settings.notifications.enableNotifier	Enable Notifications	知らせを出す
+言葉	gui.wynnventory.settings.notifications.enableNotifier.tooltip	On: Show notifications on server join when favorited items are found in any lootpool.\nOff: Disable all notifications.	オン: サーバーに入ったとき、お気に入りのアイテムがどこかの報酬の一覧にあれば知らせます。\nオフ: 知らせをすべて出しません。
+言葉	gui.wynnventory.settings.notifications.maxToasts	Max Toasts	知らせの数の上限
+言葉	gui.wynnventory.settings.notifications.maxToasts.tooltip	The maximum number of notification to display (1-20).	一度に出す知らせの数の上限です（1〜20）。
+言葉	gui.wynnventory.settings.notifications.mythicsOnly	Mythics Only	ミシックだけ
+言葉	gui.wynnventory.settings.notifications.mythicsOnly.tooltip	On: Only notify for Mythic items.\nOff: Notify for all favorited items.	オン: ミシックのアイテムだけ知らせます。\nオフ: お気に入りのアイテムをすべて知らせます。
+言葉	gui.wynnventory.settings.prediction.showContributingFactors	Show Contributing Factors	値段を左右したものを出す
+言葉	gui.wynnventory.settings.prediction.showContributingFactors.tooltip	On: Show how each stat affects the predicted price.\nOff: Hide contributing factors.	オン: それぞれの能力値が予想の値段をどう動かしたかを出します。\nオフ: 出しません。
+言葉	gui.wynnventory.settings.prediction.showPricePrediction	Show Price Prediction	予想の値段を出す
+言葉	gui.wynnventory.settings.prediction.showPricePrediction.tooltip	On: Show a predicted market value based on item stats.\nOff: Hide price prediction.	オン: アイテムの能力値から予想した市場の値段を出します。\nオフ: 予想の値段を出しません。
+言葉	gui.wynnventory.settings.rewardscreen.layoutMode	Layout Mode	並べ方
+言葉	gui.wynnventory.settings.rewardscreen.layoutMode.compact	Compact (All Pools)	まとめて（全部の一覧）
+言葉	gui.wynnventory.settings.rewardscreen.layoutMode.default	Default (Carousel)	ふつう（1 つずつ送る）
+言葉	gui.wynnventory.settings.rewardscreen.layoutMode.tooltip	Default: Carousel style showing one pool at a time.\nCompact: Grid style showing all pools at once.	ふつう: 報酬の一覧を 1 つずつ送って見ます。\nまとめて: 全部の一覧を升目に並べて一度に見ます。
+言葉	gui.wynnventory.settings.rewardscreen.maxPoolsPerPage	Max Pools to show	一度に出す一覧の数
+言葉	gui.wynnventory.settings.rewardscreen.maxPoolsPerPage.tooltip	The maximum number of loot pools to show at once in the reward screen (1-10).	報酬の画面に一度に出す報酬の一覧の数の上限です（1〜10）。
+言葉	gui.wynnventory.settings.section.highlighting	Price Highlighting	値段で色を付ける
+言葉	gui.wynnventory.settings.section.notifications	Notifications	知らせ
+言葉	gui.wynnventory.settings.section.prediction	Price Prediction	値段の予想
+言葉	gui.wynnventory.settings.section.rewardscreen	Reward Screen	報酬の画面
+言葉	gui.wynnventory.settings.title	Wynnventory Settings	Wynnventory の設定
+言葉	gui.wynnventory.settings.tooltip.anchorTooltips	Anchor Tooltips	値段の窓を画面の端に置く
+言葉	gui.wynnventory.settings.tooltip.anchorTooltips.tooltip	On: Anchor tooltips to the side of the screen.\nOff: Attach tooltips to the item tooltip.	オン: 値段の窓を画面の端に置きます。\nオフ: アイテムの説明の窓の横に付けます。
+言葉	gui.wynnventory.settings.tooltip.displayFormat	Display Format	値段の書き方
+言葉	gui.wynnventory.settings.tooltip.displayFormat.formatted	Formatted	まとめた書き方
+言葉	gui.wynnventory.settings.tooltip.displayFormat.raw	Raw	エメラルドの数
+言葉	gui.wynnventory.settings.tooltip.displayFormat.tooltip	Formatted: Show as formatted price.\nRaw: Show price as emeralds.	まとめた書き方: 値段を読みやすくまとめて出します。\nエメラルドの数: 値段をエメラルドの数のまま出します。
+言葉	gui.wynnventory.settings.tooltip.header.display	Display Settings	見せ方
+言葉	gui.wynnventory.settings.tooltip.header.price	Price Data	値段
+言葉	gui.wynnventory.settings.tooltip.header.unid_price	Unidentified Price Data	未鑑定の値段
+言葉	gui.wynnventory.settings.tooltip.priceDetailLevel	Price Detail Level	値段の細かさ
+言葉	gui.wynnventory.settings.tooltip.priceDetailLevel.custom	Custom	自分で選ぶ
+言葉	gui.wynnventory.settings.tooltip.priceDetailLevel.detailed	Detailed	くわしく
+言葉	gui.wynnventory.settings.tooltip.priceDetailLevel.minimal	Minimal	最小
+言葉	gui.wynnventory.settings.tooltip.priceDetailLevel.standard	Standard	ふつう
+言葉	gui.wynnventory.settings.tooltip.priceDetailLevel.tooltip	Minimal: Show only the lowest price.\nStandard: Show lowest price and moving median.\nDetailed: Show lowest, moving median, and 80% average.\nCustom: Manually select which metrics to show.	最小: 最安値だけ出します。\nふつう: 最安値と移動中央値を出します。\nくわしく: 最安値・移動中央値・80% 平均を出します。\n自分で選ぶ: 出すものを一つずつ選びます。
+言葉	gui.wynnventory.settings.tooltip.separateUnidSettings	Separate Unid Settings	未鑑定を分けて決める
+言葉	gui.wynnventory.settings.tooltip.separateUnidSettings.tooltip	On: Configure price metrics for identified and unidentified items separately.\nOff: Show the same metrics for both.	オン: 鑑定済みと未鑑定で、出す値段を別々に決めます。\nオフ: どちらも同じ値段を出します。
+言葉	gui.wynnventory.settings.tooltip.showAverage80Price	Show 80% Average Price	80% 平均を出す
+言葉	gui.wynnventory.settings.tooltip.showAverage80Price.tooltip	On: Show the average price of todays listings excluding the top and bottom 10%.\nOff: Hide 80% average price.	オン: 今日出品された値段から、高いほうと安いほうの 10% ずつを除いた平均を出します。\nオフ: 80% 平均を出しません。
+言葉	gui.wynnventory.settings.tooltip.showAveragePrice	Show Average Price	平均を出す
+言葉	gui.wynnventory.settings.tooltip.showAveragePrice.tooltip	On: Show the arithmetic mean of all listings placed today for an item.\nOff: Hide average price.	オン: 今日出品されたすべての値段の平均を出します。\nオフ: 平均を出しません。
+言葉	gui.wynnventory.settings.tooltip.showBoxedItemTooltips	Show Boxed Tooltips	箱入りのアイテムの値段を出す
+言葉	gui.wynnventory.settings.tooltip.showBoxedItemTooltips.tooltip	On: Show prices for boxed items.\nOff: Don't show prices for boxed items.	オン: 箱入りのアイテムにも値段を出します。\nオフ: 箱入りのアイテムには出しません。
+言葉	gui.wynnventory.settings.tooltip.showMaxPrice	Show Max Price	最高値を出す
+言葉	gui.wynnventory.settings.tooltip.showMaxPrice.tooltip	On: Show the highest price listed today.\nOff: Hide max price.	オン: 今日出品されたいちばん高い値段を出します。\nオフ: 最高値を出しません。
+言葉	gui.wynnventory.settings.tooltip.showMedian	Show Median	中央値を出す
+言葉	gui.wynnventory.settings.tooltip.showMedian.tooltip	On: Show the median price of all items listed today.\nOff: Hide median price.	オン: 今日出品されたすべての値段の、ちょうど真ん中の値段を出します。\nオフ: 中央値を出しません。
+言葉	gui.wynnventory.settings.tooltip.showMinPrice	Show Min Price	最安値を出す
+言葉	gui.wynnventory.settings.tooltip.showMinPrice.tooltip	On: Show the lowest price listed today.\nOff: Hide lowest price.	オン: 今日出品されたいちばん安い値段を出します。\nオフ: 最安値を出しません。
+言葉	gui.wynnventory.settings.tooltip.showMovingMedian	Show Moving Median	移動中央値を出す
+言葉	gui.wynnventory.settings.tooltip.showMovingMedian.tooltip	On: Show a smoothed median.\nOff: Hide moving median.	オン: 日ごとのばらつきをならした中央値を出します。\nオフ: 移動中央値を出しません。
+言葉	gui.wynnventory.settings.tooltip.showPriceFluctuation	Show Price Fluctuation	値段の動きを出す
+言葉	gui.wynnventory.settings.tooltip.showPriceFluctuation.tooltip	On: Show the 24-hour price change percentage.\nOff: Hide price fluctuation.	オン: 24 時間で値段が何 % 動いたかを出します。\nオフ: 値段の動きを出しません。
+言葉	gui.wynnventory.settings.tooltip.showTooltips	Show Tooltips	値段の窓を出す
+言葉	gui.wynnventory.settings.tooltip.showTooltips.tooltip	On: Show price tooltips on items.\nOff: Hide price tooltips.	オン: アイテムに値段の窓を出します。\nオフ: 値段の窓を出しません。
+言葉	gui.wynnventory.settings.tooltip.showUnidAverage80Price	Show Unid 80% Average Price	未鑑定の 80% 平均を出す
+言葉	gui.wynnventory.settings.tooltip.showUnidAverage80Price.tooltip	On: Show the 80% average for unidentified items.\nOff: Hide unid 80% average.	オン: 未鑑定のアイテムの 80% 平均を出します。\nオフ: 未鑑定の 80% 平均を出しません。
+言葉	gui.wynnventory.settings.tooltip.showUnidAveragePrice	Show Unid Average Price	未鑑定の平均を出す
+言葉	gui.wynnventory.settings.tooltip.showUnidAveragePrice.tooltip	On: Show the average price for unidentified items.\nOff: Hide unid average price.	オン: 未鑑定のアイテムの平均の値段を出します。\nオフ: 未鑑定の平均を出しません。
+言葉	gui.wynnventory.settings.tooltip.showUnidMaxPrice	Show Unid Max Price	未鑑定の最高値を出す
+言葉	gui.wynnventory.settings.tooltip.showUnidMaxPrice.tooltip	On: Show the highest price for unidentified items.\nOff: Hide unid max price.	オン: 未鑑定のアイテムのいちばん高い値段を出します。\nオフ: 未鑑定の最高値を出しません。
+言葉	gui.wynnventory.settings.tooltip.showUnidMedian	Show Unid Median	未鑑定の中央値を出す
+言葉	gui.wynnventory.settings.tooltip.showUnidMedian.tooltip	On: Show the median price for unidentified items.\nOff: Hide unid median price.	オン: 未鑑定のアイテムの中央値を出します。\nオフ: 未鑑定の中央値を出しません。
+言葉	gui.wynnventory.settings.tooltip.showUnidMinPrice	Show Unid Min Price	未鑑定の最安値を出す
+言葉	gui.wynnventory.settings.tooltip.showUnidMinPrice.tooltip	On: Show the lowest price for unidentified items.\nOff: Hide unid lowest price.	オン: 未鑑定のアイテムのいちばん安い値段を出します。\nオフ: 未鑑定の最安値を出しません。
+言葉	gui.wynnventory.settings.tooltip.showUnidMovingMedian	Show Unid Moving Median	未鑑定の移動中央値を出す
+言葉	gui.wynnventory.settings.tooltip.showUnidMovingMedian.tooltip	On: Show a smoothed median for unidentified items.\nOff: Hide unid moving median.	オン: 未鑑定のアイテムの、ばらつきをならした中央値を出します。\nオフ: 未鑑定の移動中央値を出しません。
+言葉	key.category.wynnventory.root	Wynnventory	Wynnventory
+言葉	key.wynnventory.openRewardScreen	Open Reward Screen	報酬の画面を開く
+言葉	key.wynnventory.toggleBoxedTooltips	Toggle Boxed Tooltips	箱入りのアイテムの値段を切り替える
+言葉	key.wynnventory.toggleTooltips	Toggle Tooltips	値段の窓を切り替える
+焼き込み	Filters	決めた一覧	絞り込み
+焼き込み	Common	決めた一覧	共通
+焼き込み	Gear	決めた一覧	装備
+焼き込み	Misc	決めた一覧	そのほか
+焼き込み	Reward Screen	決めた一覧	報酬の画面
+焼き込み	Mythic Aspects	決めた一覧	ミシックのアスペクト
+焼き込み	No data yet.	決めた一覧	まだ値段がありません。

@@ -1,0 +1,34 @@
+{
+ "format": 1,
+ "note": "Wynnventory に英語で焼き込まれた文（ボタン・見出し・価格の窓など）。画面の言葉（gui）として読む。ja が空の行はまだ訳していないもの（mod は飛ばす）。",
+ "entries": [
+  {
+   "en": "Filters",
+   "ja": "絞り込み"
+  },
+  {
+   "en": "Common",
+   "ja": "共通"
+  },
+  {
+   "en": "Gear",
+   "ja": "装備"
+  },
+  {
+   "en": "Misc",
+   "ja": "そのほか"
+  },
+  {
+   "en": "Reward Screen",
+   "ja": "報酬の画面"
+  },
+  {
+   "en": "Mythic Aspects",
+   "ja": "ミシックのアスペクト"
+  },
+  {
+   "en": "No data yet.",
+   "ja": "まだ値段がありません。"
+  }
+ ]
+}

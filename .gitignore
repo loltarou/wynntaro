@@ -1,0 +1,14 @@
+.gradle/
+build/
+out/
+run/
+.idea/
+*.iml
+# 手元の Wynntils・Mod Menu の jar（組み立てるときだけ使う。配らない）
+libs/
+
+# 手元だけのもの（配らない）
+.cloudflare/
+logs/
+tools/生訳/
+*.tmp

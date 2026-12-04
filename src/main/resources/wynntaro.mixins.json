@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "wynntaro.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BossHealthOverlayMixin",
+    "ChatComponentAccess",
+    "ChatComponentMixin",
+    "ClientLanguageAccess",
+    "ClientLanguageMixin",
+    "EntityAccess",
+    "FontAccess",
+    "FontManagerMixin",
+    "GuiAccess",
+    "GuiHudMixin",
+    "JapaneseShadowMixin",
+    "MinecraftMixin",
+    "MouseHandlerMixin",
+    "OptionsMixin",
+    "ScreenMixin",
+    "TextDisplayAccess"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
