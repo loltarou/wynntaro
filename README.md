@@ -83,6 +83,7 @@ Mod Menu の一覧から wynntaro を選ぶと、設定画面が開きます。�
   - インストール番号は、mod を入れたときに作るでたらめな番号です。Minecraft のアカウントとは関係ありません（`config/wynntaro/install-id`）。
 - **送らないもの**: プレイヤーの名前・UUID、いる場所の座標、プレイヤーの発言、個人チャット・パーティー・ギルドのチャット
 - **送り先**: `https://wynnja.wynncollect-receiver.workers.dev/v2/missing`
+- **送る量**: 1 日に送れるのは 1000 件までです。超えた分は `config/wynntaro/send-wait.json` にためておき、次の日に遊んだときに送ります。「訳のない文を送る」をオフにすると、ためた分も消します。
 
 送る仕組みそのものが入っていない「送らない版」もあります。
 
@@ -104,6 +105,7 @@ Minecraft のフォルダの中に、次のファイルを作ります。
 | `config/wynntaro/keys.json` | 機械翻訳サービスの鍵（人に渡さないでください） |
 | `config/wynntaro/machine.json` | 機械翻訳の結果の控え（消してもかまいません） |
 | `config/wynntaro/update-state.json` | 訳ファイルの更新の記録 |
+| `config/wynntaro/send-wait.json` | 1 日の上限を超えて、次の日に送る文（ふつう版で「訳のない文を送る」がオンのときだけ） |
 
 ## 訳ファイルの書き方
 
