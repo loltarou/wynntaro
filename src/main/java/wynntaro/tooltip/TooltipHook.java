@@ -18,6 +18,7 @@ import wynntaro.collect.PlayerNames;
 import wynntaro.text.McText;
 import wynntaro.text.Shapes;
 import wynntaro.text.TipText;
+import wynntaro.text.Names;
 
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -98,8 +99,8 @@ public final class TooltipHook {
         }
     }
 
-    private static String key(List<Component> lines, boolean keepName) {
-        StringBuilder key = new StringBuilder(keepName ? "1" : "0");
+    private static String key(List<Component> lines, Names.Mode nameMode) {
+        StringBuilder key = new StringBuilder(nameMode.id);
         for (Component c : lines) key.append('\n').append(c.getString());
         return key.toString();
     }
@@ -110,8 +111,8 @@ public final class TooltipHook {
      * 来るなど）二重には訳さない。
      */
     static List<Component> translate(List<Component> lines) {
-        boolean keepName = Settings.get().itemNamesOriginal;
-        String k = key(lines, keepName);
+        Names.Mode nameMode = Names.itemMode();
+        String k = key(lines, nameMode);
         int g = Translations.generation();
         synchronized (CACHED) {
             if (g != generation) {
@@ -125,7 +126,7 @@ public final class TooltipHook {
         List<String> names = collect ? names() : List.of();
         List<List<TipText.Seg<Style>>> segs = new ArrayList<>(lines.size());
         for (Component c : lines) segs.add(McText.segs(c));
-        List<List<TipText.Seg<Style>>> res = TipText.translate(segs, new Env(keepName, collect, names), true);
+        List<List<TipText.Seg<Style>>> res = TipText.translate(segs, new Env(nameMode, collect, names), true);
         List<Component> out;
         if (res == segs) {
             out = lines;
@@ -135,7 +136,7 @@ public final class TooltipHook {
         }
         synchronized (CACHED) {
             CACHED.put(k, out);
-            if (out != lines) CACHED.put(key(out, keepName), out);
+            if (out != lines) CACHED.put(key(out, nameMode), out);
         }
         return out;
     }
@@ -148,12 +149,12 @@ public final class TooltipHook {
 
     /** 説明の訳し方: 説明の表 → 画面の表。名前はアイテム名の表 */
     private static final class Env extends McText.Env {
-        private final boolean keepName;
+        private final Names.Mode nameMode;
         private final boolean collect;
         private final List<String> names;
 
-        Env(boolean keepName, boolean collect, List<String> names) {
-            this.keepName = keepName;
+        Env(Names.Mode nameMode, boolean collect, List<String> names) {
+            this.nameMode = nameMode;
             this.collect = collect;
             this.names = names;
         }
@@ -169,8 +170,14 @@ public final class TooltipHook {
         }
 
         @Override
-        public boolean keepName() {
-            return keepName;
+        public Names.Mode nameMode() {
+            return nameMode;
+        }
+
+        /** 説明では、併記の英語の名前を日本語の名前の下の行に出す */
+        @Override
+        public boolean nameBelow() {
+            return true;
         }
 
         @Override

@@ -16,6 +16,7 @@ import wynntaro.machine.Machine;
 import wynntaro.text.McText;
 import wynntaro.text.Shapes;
 import wynntaro.text.TipText;
+import wynntaro.text.Names;
 
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -314,13 +315,13 @@ public final class GuiText {
 
         @Override
         public String line(String en) {
-            return McText.lookup(en, Place.GUI, Place.TOOLTIP);
+            return Names.applyMarked(en, McText.lookup(en, Place.GUI, Place.TOOLTIP));
         }
 
         @Override
         public String machine(String en) {
             Machine.Result r = Machine.now(Place.GUI, en);
-            if (r != null) return r.ja();
+            if (r != null) return Names.applyMarked(en, r.ja());
             if (!Settings.get().machineText()) return null;
             // 覚えないでおき、届いたら（訳せなかった文はしばらくたってから）出し直す
             pending = true;

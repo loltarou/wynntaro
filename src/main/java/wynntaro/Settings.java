@@ -47,8 +47,18 @@ public final class Settings {
     public String originalKey = "key.keyboard.left.shift";
     /** マウスを乗せているアイテムの原文の名前をコピーするキー */
     public String copyNameKey = "key.keyboard.c";
-    /** アイテム名は訳さず原文のままにするか */
+    /** 前の設定「アイテム名は原文のまま」（0.1.1 まで）。読むときに itemNames へ引き継ぐだけで、今は使わない */
     public boolean itemNamesOriginal = false;
+    /**
+     * アイテム名の出し方。ja は日本語だけ、en は原文（英語）のまま、both は併記
+     * （説明の 1 行目は日本語の名前の下に英語の名前を薄い色で 1 行足す。1 行しか出せない所は「日本語（English）」）
+     */
+    public String itemNames;
+    /**
+     * 文の中の固有名詞（人名・地名など）の出し方。ja は日本語だけ、en は原文（英語）に戻す、both は「マクシー（Maxie）」と併記。
+     * 会話・選択肢・チャット・クエストの説明・追跡・名札で使う
+     */
+    public String properNames = "ja";
     /** 会話の枠の日本語の字の大きさ（仮の値。ゲームで見て合わせる） */
     public float dialogueFontSize = 9f;
     /** 会話の枠の日本語の行の間（行の頭から次の行の頭まで。仮の値） */
@@ -154,6 +164,9 @@ public final class Settings {
         if (machineEngine == null || machineEngine.isBlank()) machineEngine = "auto";
         if (originalKey == null || originalKey.isBlank()) originalKey = "key.keyboard.left.shift";
         if (copyNameKey == null || copyNameKey.isBlank()) copyNameKey = "key.keyboard.c";
+        if (itemNames == null || itemNames.isBlank()) itemNames = itemNamesOriginal ? "en" : "ja";
+        itemNamesOriginal = "en".equals(itemNames);   // 前の版に戻したときも同じように見えるように
+        if (properNames == null || properNames.isBlank()) properNames = "ja";
         dialogueFontSize = clamp(dialogueFontSize, FONT_MIN, FONT_MAX, 9f);
         dialogueLineGap = dialogueLineGap < GAP_MIN || dialogueLineGap > GAP_MAX ? 12 : dialogueLineGap;
         dialogueShift = clamp(dialogueShift, SHIFT_MIN, SHIFT_MAX, 1f);

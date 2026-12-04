@@ -11,6 +11,7 @@ import wynntaro.Settings;
 import wynntaro.Translations;
 import wynntaro.gui.SearchText;
 import wynntaro.match.Dictionary;
+import wynntaro.text.Names;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -90,7 +91,7 @@ public final class WmsText {
     public static void drawName(GuiGraphics g, String en, int x, int y, int width, int height) {
         try {
             if (g == null || en == null || en.isEmpty() || !OtherMod.WMS.on() || Original.showing()
-                    || Settings.get().itemNamesOriginal) return;
+                    || Names.itemMode() == Names.Mode.ORIGINAL) return;
             String ja = name(en);
             if (ja == null || ja.equals(en)) return;
             Font font = Minecraft.getInstance().font;

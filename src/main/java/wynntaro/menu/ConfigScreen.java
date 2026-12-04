@@ -15,6 +15,7 @@ import wynntaro.Translations;
 import wynntaro.Updater;
 import wynntaro.collect.Collector;
 import wynntaro.lang.LangTable;
+import wynntaro.text.Names;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -38,6 +39,8 @@ public final class ConfigScreen extends Screen {
     /** 開いたときの「Wynntils の画面」のオン・オフ（閉じるときに変わっていれば言語表を作り直す） */
     private final boolean guiBefore = Settings.get().place(Place.GUI);
     private final boolean smoothBefore = Settings.get().smoothJapanese;
+    private final String namesBefore = Settings.get().properNames;
+    private final String itemNamesBefore = Settings.get().itemNames;
 
     public ConfigScreen(Screen parent) {
         super(Component.literal("wynntaro の設定"));
@@ -90,9 +93,21 @@ public final class ConfigScreen extends Screen {
                 .withTooltip(v -> Tooltip.create(Component.literal(
                         "チャット・アイテムの説明・画面の日本語を、Minecraft の粗い点の字の代わりに、見やすいドットの字（DotGothic16）で描きます。切り替えると閉じるときに字を読み直します。")))
                 .create(0, 0, w2, H, Component.literal("ドットの日本語の字"), (b, v) -> s.smoothJapanese = v));
-        cells.add(CycleButton.onOffBuilder(s.itemNamesOriginal)
-                .withTooltip(v -> Tooltip.create(Component.literal("オンにすると、アイテム名は訳さず英語のまま出します（取引所や wiki で探すとき用）。")))
-                .create(0, 0, w2, H, Component.literal("アイテム名は原文のまま"), (b, v) -> s.itemNamesOriginal = v));
+        cells.add(CycleButton.builder((Names.Mode m) -> Component.literal(m.label), Names.itemMode())
+                .withValues(Names.Mode.values())
+                .withTooltip(v -> Tooltip.create(Component.literal(
+                        "アイテム名の出し方。日本語: ウィザーヘッドの弓　原文: Witherhead's Bow（取引所や wiki で探すとき用）　"
+                                + "併記: 説明では日本語の名前の下に英語の名前を薄い色で、手に持ったときの名前などは「日本語（English）」")))
+                .create(0, 0, w2, H, Component.literal("アイテム名"), (b, v) -> {
+                    s.itemNames = v.id;
+                    s.itemNamesOriginal = v == Names.Mode.ORIGINAL;
+                }));
+        cells.add(CycleButton.builder((Names.Mode m) -> Component.literal(m.label), Names.mode())
+                .withValues(Names.Mode.values())
+                .withTooltip(v -> Tooltip.create(Component.literal(
+                        "会話・選択肢・チャット・クエストの説明・追跡・名札に出る人名・地名などの出し方。"
+                                + "日本語: マクシー　原文: Maxie　併記: マクシー（Maxie）（併記は 1 つの文で最初の 1 回だけ）")))
+                .create(0, 0, w2, H, Component.literal("固有名詞"), (b, v) -> s.properNames = v.id));
         cells.add(CycleButton.onOffBuilder(s.autoUpdate)
                 .withTooltip(v -> Tooltip.create(Component.literal("起動するたびに GitHub から新しい訳ファイルを取ります。")))
                 .create(0, 0, w2, H, Component.literal("起動時に訳を自動更新"), (b, v) -> s.autoUpdate = v));
@@ -210,6 +225,8 @@ public final class ConfigScreen extends Screen {
     @Override
     public void onClose() {
         Settings.save();
+        // 固有名詞の出し方を変えたら、各所で覚えている訳を捨てさせる
+        if (!Settings.get().properNames.equals(namesBefore) || !Settings.get().itemNames.equals(itemNamesBefore)) Translations.refresh();
         // 「Wynntils の画面」を切り替えたら、言葉の訳を言語表に重ねる・外すために作り直す
         if (Settings.get().place(Place.GUI) != guiBefore) LangTable.requestRebuild();
         minecraft.setScreen(parent);

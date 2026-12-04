@@ -11,6 +11,7 @@ import wynntaro.collect.Collector;
 import wynntaro.collect.PlayerNames;
 import wynntaro.match.Dictionary;
 
+import wynntaro.text.Names;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
@@ -127,10 +128,10 @@ final class ChatText {
         ChatLines.Game g = ChatLines.gameText(s);
         if (g == null) return null;
         Dictionary.Hit h = Translations.lookup(Place.CHAT, g.text());
-        if (h != null) return replaceFrom(pieces, g.start(), h.ja(), null);
+        if (h != null) return replaceFrom(pieces, g.start(), Names.applyMarked(g.text(), h.ja()), null);
         if (g.npc()) {
             h = Translations.lookup(Place.CHAT, g.body());
-            if (h != null) return replaceFrom(pieces, g.bodyStart(), h.ja(), null);
+            if (h != null) return replaceFrom(pieces, g.bodyStart(), Names.applyMarked(g.body(), h.ja()), null);
         }
         if (!collect || !Collector.enabled()) return null;
         // 「名前: 本文」の形の行は、種類の見分けに失敗したプレイヤーの発言かもしれないので集めない（NPC の「[1/5] 話し手: 」は集める）

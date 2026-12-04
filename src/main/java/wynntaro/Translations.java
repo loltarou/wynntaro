@@ -40,11 +40,15 @@ public final class Translations {
         final Map<String, String> terms;
         final Map<String, String> termsLower;
         final List<DialogueLine> dialogue;
+        /** 固有名詞（terms-names.json。英語 → 日本語）。設定「固有名詞の出し方」で使う */
+        final Map<String, String> names;
         final int generation;
 
-        Snapshot(Map<Place, Dictionary> d, Map<String, String> terms, List<DialogueLine> dialogue, int generation) {
+        Snapshot(Map<Place, Dictionary> d, Map<String, String> terms, Map<String, String> names, List<DialogueLine> dialogue,
+                 int generation) {
             this.dictionaries = d;
             this.terms = terms;
+            this.names = names;
             Map<String, String> lower = new HashMap<>();
             terms.forEach((k, v) -> lower.putIfAbsent(k.toLowerCase(Locale.ROOT), v));
             this.termsLower = lower;
@@ -63,7 +67,7 @@ public final class Translations {
 
     private static final Object MISS = new Object();
     private static volatile Path dir;
-    private static volatile Snapshot current = new Snapshot(new EnumMap<>(Place.class), Map.of(), List.of(), 0);
+    private static volatile Snapshot current = new Snapshot(new EnumMap<>(Place.class), Map.of(), Map.of(), List.of(), 0);
 
     private Translations() {}
 
@@ -87,6 +91,17 @@ public final class Translations {
 
     public static List<DialogueLine> dialogueLines() {
         return current.dialogue;
+    }
+
+    /** 固有名詞の表（英語 → 日本語） */
+    public static Map<String, String> names() {
+        return current.names;
+    }
+
+    /** 表はそのままで、各所で覚えている訳だけを捨てさせる（設定で出し方を変えたとき） */
+    public static synchronized void refresh() {
+        Snapshot s = current;
+        current = new Snapshot(s.dictionaries, s.terms, s.names, s.dialogue, s.generation + 1);
     }
 
     /** 文の訳を探す。無ければ null。どのスレッドから呼んでもよい。 */
@@ -141,6 +156,7 @@ public final class Translations {
         if (d == null) return "訳ファイルの場所が決まっていません";
         Map<Place, List<Dictionary.Entry>> entries = new EnumMap<>(Place.class);
         Map<String, String> terms = new LinkedHashMap<>();
+        Map<String, String> names = new LinkedHashMap<>();
         List<DialogueLine> dialogue = new ArrayList<>();
         int[] rejected = {0};
         List<Path> files = new ArrayList<>();
@@ -166,7 +182,10 @@ public final class Translations {
                 if (stem.equals("terms") || stem.startsWith("terms-")) {
                     for (JsonObject o : entryObjects(root)) {
                         String en = str(o, "en"), ja = str(o, "ja");
-                        if (!en.isEmpty() && !ja.isEmpty()) terms.put(en, ja);
+                        if (!en.isEmpty() && !ja.isEmpty()) {
+                            terms.put(en, ja);
+                            if (stem.equals("terms-names")) names.put(en, ja);
+                        }
                     }
                     continue;
                 }
@@ -204,7 +223,7 @@ public final class Translations {
             dicts.put(e.getKey(), dict);
             total += dict.size();
         }
-        current = new Snapshot(dicts, terms, dialogue, current.generation + 1);
+        current = new Snapshot(dicts, terms, names, dialogue, current.generation + 1);
         String msg = "訳 " + total + " 件・用語 " + terms.size() + " 件を読みました（ファイル " + files.size() + " 個"
                 + (rejected[0] > 0 ? "、穴の数が合わず使わない訳 " + rejected[0] + " 件" : "") + "）";
         LOG.info("[wynntaro] {}", msg);

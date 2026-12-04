@@ -11,6 +11,7 @@ import wynntaro.Original;
 import wynntaro.machine.Engine;
 import wynntaro.text.Wrap;
 
+import wynntaro.text.Names;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -74,7 +75,7 @@ public final class HistoryScreen extends Screen {
                 lastSpeaker = s.speaker;
             }
             boolean ja = !original && s.ja != null && DialogueFonts.drawable(s.ja, DialogueFonts.PLAIN);
-            String body = ja ? s.ja : s.en;
+            String body = ja ? Names.apply(s.en, s.ja) : s.en;
             Style st = ja ? textStyle() : Style.EMPTY;
             for (String l : Wrap.wrap(body, w, t -> font.width(FormattedText.of(t, st)))) {
                 out.add(new Row(l, ja ? TEXT : HINT, false, s, null));

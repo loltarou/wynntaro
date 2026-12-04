@@ -29,6 +29,7 @@ import wynntaro.text.McText;
 import wynntaro.text.TipText.Seg;
 import wynntaro.text.Wrap;
 
+import wynntaro.text.Names;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -229,6 +230,11 @@ public final class DialogueHook {
                 }
             }
         }
+        // 固有名詞の出し方（併記・原文）。覚えておく訳（s.ja）は変えず、出す分だけ直す
+        if (s != null && full != null) {
+            full = Names.apply(s.en, full);
+            shown = Names.apply(s.en, shown);
+        }
         // 会話の枠では原文を見るキー（左 Shift）で英語に戻さない。Wynncraft は会話を進めるのに Shift を使うため。
         // 原文は履歴の画面で見られる。
 
@@ -258,7 +264,7 @@ public final class DialogueHook {
         boolean[] changed = {lines != null};
         String speaker = f.speaker();
         ActionBar.Choices<Style> choices = (text, style, slot) -> {
-            String ja = choice(text, speaker);
+            String ja = Names.apply(text, choice(text, speaker));
             if (ja == null || !DialogueFonts.drawable(ja, DialogueFonts.choice(slot))) return null;
             changed[0] = true;
             return new ActionBar.Line<>(ja, colorOf(style).withFont(DialogueFonts.choice(slot)));

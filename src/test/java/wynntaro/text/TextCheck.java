@@ -36,7 +36,8 @@ public final class TextCheck {
     /** 確かめ用の訳し方 */
     static final class Env implements TipText.Env<String> {
         final Dictionary lines, names;
-        boolean keepName;
+        Names.Mode nameMode = Names.Mode.JA;
+        boolean nameBelow;
         String machine;
         final List<String> missing = new ArrayList<>();
 
@@ -65,8 +66,18 @@ public final class TextCheck {
         }
 
         @Override
-        public boolean keepName() {
-            return keepName;
+        public Names.Mode nameMode() {
+            return nameMode;
+        }
+
+        @Override
+        public boolean nameBelow() {
+            return nameBelow;
+        }
+
+        @Override
+        public String soft(String style) {
+            return "soft";
         }
 
         @Override
@@ -213,11 +224,24 @@ public final class TextCheck {
         eq("赤い言葉", text(out.get(8)), "色の指名で塗り分ける");
         eq("red*", out.get(8).get(0).style(), "{c2} は元の行に出てくる 2 番目の形（チャットと同じ数え方）");
 
-        // 設定「アイテム名は原文のまま」
+        // 設定「アイテム名」（日本語 / 原文 / 併記）
         env = new Env(lines, names);
-        env.keepName = true;
+        env.nameMode = Names.Mode.ORIGINAL;
         out = TipText.translate(List.of(line("Abandoned Tunic", "gold")), env, true);
-        eq("Abandoned Tunic", text(out.get(0)), "名前を訳さない設定");
+        eq("Abandoned Tunic", text(out.get(0)), "アイテム名: 原文は訳さない");
+        env = new Env(lines, names);
+        env.nameMode = Names.Mode.BOTH;
+        env.nameBelow = true;
+        out = TipText.translate(List.of(line("Abandoned Tunic [95%]", "gold"), line("Some unknown line here", "gray")), env, true);
+        eq("アバンダンドチュニック [95%]", text(out.get(0)), "アイテム名: 併記（説明）は 1 行目を日本語に");
+        eq("Abandoned Tunic", text(out.get(1)), "アイテム名: 併記（説明）は下に英語の名前の行");
+        eq("soft", out.get(1).get(0).style(), "アイテム名: 併記の英語の行は薄い形");
+        eq("Some unknown line here", text(out.get(2)), "アイテム名: 併記の行を足しても、続く行はずれない");
+        env = new Env(lines, names);
+        env.nameMode = Names.Mode.BOTH;
+        out = TipText.translate(List.of(line("Abandoned Tunic", "gold")), env, true);
+        eq(1, out.size(), "アイテム名: 併記（1 行の所）は行を足さない");
+        eq("アバンダンドチュニック（Abandoned Tunic）", text(out.get(0)), "アイテム名: 併記（1 行の所）は「日本語（English）」");
 
         // 名前の表に無ければ行の表で
         env = new Env(lines, names);

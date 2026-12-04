@@ -31,9 +31,19 @@ public final class TipText {
             return null;
         }
 
-        /** 名前の行を訳さないか（設定「アイテム名は原文のまま」） */
-        default boolean keepName() {
+        /** 名前の行（説明の 1 行目）の出し方（設定「アイテム名」: 日本語 / 原文 / 併記） */
+        default Names.Mode nameMode() {
+            return Names.Mode.JA;
+        }
+
+        /** 併記のとき、英語の名前を日本語の名前の下の行に出すか（説明）。false なら「日本語（English）」と 1 行に */
+        default boolean nameBelow() {
             return false;
+        }
+
+        /** 併記で足す英語の名前の形（薄い色など） */
+        default S soft(S style) {
+            return style;
         }
 
         /** 訳ファイルに無い文のまとまりを機械翻訳で出す口（いま出せる訳。無ければ null） */
@@ -121,9 +131,18 @@ public final class TipText {
         boolean changed = false;
         int i = 0;
         if (firstIsName && !ls.isEmpty()) {
-            List<Seg<S>> n = env.keepName() ? null : nameLine(ls.get(0), env);
-            out.add(new Out<>(n != null ? n : ls.get(0).segs, -1, null));
+            Line<S> first = ls.get(0);
+            Names.Mode nm = env.nameMode();
+            boolean below = nm == Names.Mode.BOTH && env.nameBelow();
+            List<Seg<S>> n = nm == Names.Mode.ORIGINAL ? null : nameLine(first, env, nm == Names.Mode.BOTH && !below);
+            out.add(new Out<>(n != null ? n : first.segs, -1, null));
             changed |= n != null;
+            if (n != null && below) {
+                // 併記: 日本語の名前の下に、英語の名前を薄い色で 1 行
+                String en = Shapes.nameCore(first.plain);
+                if (en.isEmpty()) en = first.plain.strip();
+                out.add(new Out<>(List.of(new Seg<>(en, env.soft(firstStyle(first)))), -1, null));
+            }
             i = 1;
         }
         while (i < ls.size()) {
@@ -250,13 +269,22 @@ public final class TipText {
 
     // ---- 名前の行 ----
 
-    private static <S> List<Seg<S>> nameLine(Line<S> l, Env<S> env) {
+    /** 名前の行の最初の字のある所の形（無ければ最初の形） */
+    private static <S> S firstStyle(Line<S> l) {
+        for (Seg<S> s : l.segs) if (!s.text().isBlank()) return s.style();
+        return l.segs.isEmpty() ? null : l.segs.get(0).style();
+    }
+
+    /** 名前の行を訳す。inline なら「日本語（English）」と 1 行に添える（設定「アイテム名」の併記で、1 行しか出せない所） */
+    private static <S> List<Seg<S>> nameLine(Line<S> l, Env<S> env, boolean inline) {
         if (!l.wanted()) return null;
         String core = Shapes.nameCore(l.plain);
         String ja = core.isEmpty() ? null : env.name(core);
+        if (ja != null && inline) ja = ja + "（" + core + "）";
         if (ja == null) {
             // 名前の表に無ければ、行の表（「Unidentified Helmet」など）で
             String whole = env.line(l.plain);
+            if (whole != null && inline) whole = whole + "（" + l.plain.strip() + "）";
             if (whole != null) {
                 List<Out<S>> out = new ArrayList<>();
                 out.add(whole(l, whole, env));

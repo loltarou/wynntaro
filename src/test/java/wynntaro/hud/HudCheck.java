@@ -1,10 +1,12 @@
 package wynntaro.hud;
 
 import wynntaro.Place;
+import wynntaro.Settings;
 import wynntaro.Translations;
 import wynntaro.dialogue.ActionBar;
 import wynntaro.match.Dictionary;
 import wynntaro.match.Template;
+import wynntaro.text.Names;
 import wynntaro.text.TipText;
 import wynntaro.text.TipText.Seg;
 
@@ -401,10 +403,54 @@ public final class HudCheck {
             eq(null, Translations.lookup(Place.WORLD, "Daily Objective:"), "場所ごとに別の表");
             eq(Place.WAYPOINT, Place.ofFile("waypoint"), "地図の目印の場所");
             eq(true, Place.WORLD.hud && Place.ITEM_NAME.hud && !Place.CHAT.hud, "段 5 の場所の印");
+            properNames(dir);
         } finally {
             try (Stream<Path> st = Files.walk(dir)) {
                 st.sorted(Comparator.reverseOrder()).forEach(p -> p.toFile().delete());
             }
+        }
+    }
+
+    /** 設定「固有名詞の出し方」（日本語 / 原文 / 併記） */
+    private static void properNames(Path dir) throws Exception {
+        Files.writeString(dir.resolve("terms-names.json"), "{\"format\":1,\"entries\":["
+                + "{\"en\":\"Maxie\",\"ja\":\"マクシー\"},{\"en\":\"Fruma\",\"ja\":\"フルーマ\"},"
+                + "{\"en\":\"Gate of Fruma\",\"ja\":\"フルーマの門\"},{\"en\":\"Sui\",\"ja\":\"スイ\"},"
+                + "{\"en\":\"Gavel\",\"ja\":\"ギャベル\"},{\"en\":\"Gavel Province\",\"ja\":\"ギャベル地方\"}]}", StandardCharsets.UTF_8);
+        Translations.reload();
+        Settings s = Settings.get();
+        String before = s.properNames;
+        try {
+            String en = "Maxie! Go to the Gate of Fruma, Maxie.";
+            String ja = "マクシー！ フルーマの門へ行け、マクシー。";
+            s.properNames = "ja";
+            eq(ja, Names.apply(en, ja), "固有名詞: 日本語はそのまま");
+            s.properNames = "both";
+            eq("マクシー（Maxie）！ フルーマの門（Gate of Fruma）へ行け、マクシー。", Names.apply(en, ja), "固有名詞: 併記は最初の 1 回だけ・長い名前を先に");
+            eq(Names.apply(en, ja), Names.apply(en, Names.apply(en, ja)), "固有名詞: 併記を 2 度当てても増えない");
+            eq("マクシー{c:#A8A8A8}（Maxie）{/}", Names.applyMarked("Maxie", "マクシー"), "固有名詞: 色の指名が使える所は薄い色");
+            eq("{c1}マクシー（Maxie）{/}", Names.applyMarked("Maxie", "{c1}マクシー{/}"), "固有名詞: 色の指名の中では色を変えない");
+            s.properNames = "en";
+            eq("Maxie！ Gate of Frumaへ行け、Maxie。", Names.apply(en, ja), "固有名詞: 原文に戻す");
+            s.properNames = "both";
+            eq("スイッチを押せ。", Names.apply("Sui, press the switch.", "スイッチを押せ。"), "固有名詞: カタカナの語の一部は名前とみなさない");
+            eq("ギャベル地方（Gavel Province）へ", Names.apply("to the Gavel Province", "ギャベル地方へ"), "固有名詞: 同じ頭の名前は長いほう");
+            eq("フルーマへ", Names.apply("to the west", "フルーマへ"), "固有名詞: 英文に無い名前は触らない");
+            eq(null, Names.apply("Maxie", null), "固有名詞: 訳が無いときは null のまま");
+        } finally {
+            s.properNames = before;
+        }
+        String itemsBefore = s.itemNames;
+        try {
+            s.itemNames = "ja";
+            eq("鉄の剣", Names.item("Iron Sword", "鉄の剣"), "アイテム名（1 行の所）: 日本語");
+            s.itemNames = "en";
+            eq(null, Names.item("Iron Sword", "鉄の剣"), "アイテム名（1 行の所）: 原文は英語のまま（null）");
+            s.itemNames = "both";
+            eq("鉄の剣（Iron Sword）", Names.item("Iron Sword", "鉄の剣"), "アイテム名（1 行の所）: 併記");
+            eq(null, Names.item("Iron Sword", null), "アイテム名（1 行の所）: 訳が無ければ null");
+        } finally {
+            s.itemNames = itemsBefore;
         }
     }
 

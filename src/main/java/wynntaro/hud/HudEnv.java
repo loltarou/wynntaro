@@ -7,6 +7,7 @@ import wynntaro.Translations;
 import wynntaro.collect.Collector;
 import wynntaro.collect.PlayerNames;
 import wynntaro.text.McText;
+import wynntaro.text.Names;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -36,7 +37,12 @@ public class HudEnv extends McText.Env implements BarRuns.Env<Style> {
     public String line(String en) {
         String ja = McText.lookup(en, places);
         if (ja == null && terms) ja = Translations.term(en);
-        return ja;
+        return properNames() ? Names.applyMarked(en, ja) : ja;
+    }
+
+    /** 固有名詞の出し方（併記・原文）を当てる場所か（クエストの追跡と、空中の文字・名札） */
+    protected boolean properNames() {
+        return places.length > 0 && (places[0] == Place.TRACKER || places[0] == Place.WORLD);
     }
 
     @Override

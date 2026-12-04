@@ -13,6 +13,7 @@ import wynntaro.Translations;
 import wynntaro.text.McText;
 import wynntaro.text.TipText;
 import wynntaro.text.TipText.Seg;
+import wynntaro.text.Names;
 
 import java.util.List;
 import java.util.function.Supplier;
@@ -119,14 +120,14 @@ public final class Hud {
     // ---- 持っているアイテムの名前（ホットバーの上） ----
 
     private static int heldStamp() {
-        return Memo.with(stamp(), Settings.get().itemNamesOriginal);
+        return stamp() * 3 + Names.itemMode().ordinal();   // アイテム名の出し方（3 つ）も合わせた印
     }
 
     /** バニラの表示（Gui の持っているアイテムの名前） */
     public static Component heldName(Component c) {
         if (c == null) return null;
         try {
-            if (!active(Place.ITEM_NAME) || Settings.get().itemNamesOriginal) return c;
+            if (!active(Place.ITEM_NAME) || Names.itemMode() == Names.Mode.ORIGINAL) return c;
             return HELD.get(c, heldStamp(), Hud::heldNameNow);
         } catch (Throwable e) {
             warn("持っているアイテムの名前", e);
@@ -138,7 +139,7 @@ public final class Hud {
     public static StyledText heldName(StyledText t) {
         if (t == null) return null;
         try {
-            if (!active(Place.ITEM_NAME) || Settings.get().itemNamesOriginal) return t;
+            if (!active(Place.ITEM_NAME) || Names.itemMode() == Names.Mode.ORIGINAL) return t;
             return HELD_WYNNTILS.get(t, heldStamp(), k -> {
                 Component in = k.getComponent();
                 Component out = heldNameNow(in);

@@ -82,6 +82,19 @@ public final class McText {
             return font.width(FormattedText.of(text, style == null ? Style.EMPTY : style));
         }
 
+        /** 名前の行の出し方は設定「アイテム名」 */
+        @Override
+        public Names.Mode nameMode() {
+            return Names.itemMode();
+        }
+
+        /** 併記で足す英語の名前: 灰色・太字なし・斜体なし（字は元のまま） */
+        @Override
+        public Style soft(Style style) {
+            Style s = style == null ? Style.EMPTY : style;
+            return s.withColor(0xA8A8A8).withBold(false).withItalic(false).withUnderlined(false).withObfuscated(false);
+        }
+
         /**
          * 訳した字の形: Wynncraft の独自の字（language/… など、英字だけの字）は標準の字に替え、斜体を外す
          * （日本語の字は標準の字にしか無く、斜めにすると読みにくいため）。色・太字などはそのまま。

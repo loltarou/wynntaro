@@ -14,6 +14,7 @@ import wynntaro.Translations;
 import wynntaro.collect.Collector;
 import wynntaro.match.Dictionary;
 import wynntaro.tooltip.TooltipHook;
+import wynntaro.text.Names;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -82,9 +83,8 @@ public final class WynnventoryText {
     public static Component toast(Component c) {
         try {
             if (c == null || !OtherMod.WYNNVENTORY.on() || BakedText.showingOriginal()) return c;
-            boolean keepName = Settings.get().itemNamesOriginal;
             String ja = WynnventoryWords.toast(c.getString(),
-                    n -> keepName ? null : plain(Place.ITEM_NAME, n),
+                    n -> Names.item(n, plain(Place.ITEM_NAME, n)),
                     p -> {
                         String t = Translations.term(p);
                         return t != null ? t : plain(Place.GUI, p);
@@ -109,7 +109,7 @@ public final class WynnventoryText {
             ItemsMemo m = itemsMemo;
             int g = Translations.generation();
             boolean original = Original.showing();
-            boolean keepName = Settings.get().itemNamesOriginal;
+            int keepName = Names.itemMode().ordinal();
             boolean place = Settings.get().place(Place.TOOLTIP);
             if (m != null && m.generation == g && m.original == original && m.keepName == keepName && m.place == place
                     && sameLines(m.in, lines)) {
@@ -127,7 +127,7 @@ public final class WynnventoryText {
     }
 
     /** 価格の窓の横の説明の、直前の結果 */
-    private record ItemsMemo(List<Component> in, List<Component> out, int generation, boolean original, boolean keepName, boolean place) {}
+    private record ItemsMemo(List<Component> in, List<Component> out, int generation, boolean original, int keepName, boolean place) {}
 
     private static volatile ItemsMemo itemsMemo;
 

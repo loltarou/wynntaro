@@ -10,6 +10,7 @@ import wynntaro.match.Template;
 import wynntaro.text.McText;
 import wynntaro.text.TipText;
 import wynntaro.text.TipText.Seg;
+import wynntaro.text.Names;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -107,7 +108,7 @@ public final class TrackerText {
         @Override
         public String machine(String en) {
             Machine.Result r = Machine.now(Place.TRACKER, en);
-            if (r != null) return r.ja();
+            if (r != null) return Names.applyMarked(en, r.ja());
             if (!Settings.get().machineText()) return null;
             if (WAITING.add(en)) {
                 Machine.forText(Place.TRACKER, en).whenComplete((res, ex) -> {
