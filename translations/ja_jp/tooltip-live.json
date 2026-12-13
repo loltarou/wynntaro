@@ -57,6 +57,27 @@
   {"en":"You have {~} skill points to be distributed","ja":"振っていないスキルポイントが {~1} ある"},
   {"en":"󐀂󐀂 Shift-Click to reset","ja":"NaN Shift+クリックでリセット"},
   {"en":"✦ Recruited Friends: {~}","ja":"✦ 招待したフレンド: {~1}"},
-  {"en":"You must join a guild before viewing this menu","ja":"このメニューを見るには、ギルドに入る必要がある"}
+  {"en":"You must join a guild before viewing this menu","ja":"このメニューを見るには、ギルドに入る必要がある"},
+  {"en":"Use this item to enter Raids or craft a Corrupted Dungeon","ja":"このアイテムを使うと、レイドに入ったり、コラプテッドダンジョンを作ったりできる"},
+  {"en":"󏿿 Class Type󐀔Shaman/Skyseer","ja":"󏿿 必要なクラス󐀔呪術師/星詠み"},
+  {"en":"Nori","ja":"ノリ"},
+  {"en":"Wynnpool","ja":"ウィンプール"},
+  {"en":"󏿿 Class Type󐀞Shaman/Skyseer","ja":"󏿿 必要なクラス󐀞呪術師/星詠み"},
+  {"en":"󐀂Blazing Effigy: Regeneration","ja":"󐀂ブレイジングエフィジー: リジェネレーション"},
+  {"en":"You own {~} Housing Island","ja":"ハウジング島を {~1} つ持っている"},
+  {"en":"- [{~}] Housing Island","ja":"- [{~1}] ハウジング島"},
+  {"en":"This character slot is only available to HERO or higher","ja":"このキャラクター枠はヒーロー以上のランクだけが使える"},
+  {"en":"{~} of {~}","ja":"{~1} / {~2}"},
+  {"en":"- Time Played: {~} hours","ja":"- プレイ時間: {~1} 時間"},
+  {"en":"- Location: Hyloch","ja":"- 場所: ハイロック"},
+  {"en":"{~} x Manufactured Shortsword 󏿿󏿿󏿿󏿿󏿩","ja":"{~1} x マニュファクチャードショートソード 󏿿󏿿󏿿󏿿󏿩"},
+  {"en":"󏿿 Class Type󐀐Mage/Dark Wizard","ja":"󏿿 必要なクラス󐀐魔術師/闇の魔術師"},
+  {"en":"󏿿 Class Type󐀍Mage/Dark Wizard","ja":"󏿿 必要なクラス󐀍魔術師/闇の魔術師"},
+  {"en":"- Location: Thesead","ja":"- 場所: テシード"},
+  {"en":"󏿿 Class Type󐀛Assassin/Ninja","ja":"󏿿 必要なクラス󐀛暗殺者/忍者"},
+  {"en":"󐀂Efflorescence: Serpent's Garden now centers to where you land with Swan Dive. Damage of Swan Dive, Serpent's Garden and Jasmine Bloom are distributed across all elements.","ja":"󐀂エフロレッセンス: サーペンツガーデンが、スワンダイブで着地した所を中心に出るようになる。スワンダイブ・サーペンツガーデン・ジャスミンブルームのダメージが全属性に分かれる。"},
+  {"en":"󏿰󏿏󐀅Diamond Fusion Necklace","ja":"󏿰󏿏󐀅ダイヤモンドフュージョンネックレス"},
+  {"en":"󏿰󏿏󐀅Disconcerting Mist","ja":"󏿰󏿏󐀅ディスコンサーティングミスト"},
+  {"en":"󐀂Geocentrism: Aura radiates from you instead of your Totem and can be cast any time.","ja":"󐀂ジオセントリズム: オーラがトーテムではなく自分から広がり、いつでも使える。"}
  ]
 }

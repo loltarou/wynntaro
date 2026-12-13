@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "note": "遊んでいる間に受け口に届いた「訳のなかった文」を Claude が訳したもの（tools/届いた文を訳す.cjs）",
+ "entries": [
+  {"en":"- Prepare to start","ja":"- 開始の準備"},
+  {"en":"- Time Limit: {~} minutes","ja":"- 制限時間: {~1} 分"},
+  {"en":"- Waves Remaining: {~}","ja":"- 残りのウェーブ: {~1}"},
+  {"en":"- Targets Remaining: {~}","ja":"- 残りの標的: {~1}"},
+  {"en":"- Event Completed","ja":"- イベント完了"},
+  {"en":"- Event Failed","ja":"- イベント失敗"}
+ ]
+}

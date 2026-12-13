@@ -1,0 +1,21 @@
+{
+ "format": 1,
+ "note": "遊んでいる間に受け口に届いた「訳のなかった文」を Claude が訳したもの（tools/届いた文を訳す.cjs）",
+ "entries": [
+  {"en":"Loot Chests T{~}+","ja":"ルートチェスト T{~1} 以上"},
+  {"en":"Complete Lootrun","ja":"ルートランを終える"},
+  {"en":"A World Event - Glacial Training ({~}m left) The rigorous training regimen of the Fruman military requires its recruits to be able to survive in even the harshest conditions.","ja":"ワールドイベント - グレイシャルトレーニング（残り {~1}分） フルーマ軍の厳しい訓練では、新兵はどんなに過酷な環境でも生き延びられることが求められる。"},
+  {"en":"A World Event - Glacial Training The rigorous training regimen of the Fruman military requires its recruits to be able to survive in even the harshest conditions.","ja":"ワールドイベント - グレイシャルトレーニング フルーマ軍の厳しい訓練では、新兵はどんなに過酷な環境でも生き延びられることが求められる。"},
+  {"en":"A World Event - Citadel Barracks ({~}m left) The Gendarme are the Crown's most loyal soldiers, unflinchingly accepting orders. The most dangerous enemy is one unafraid to die for their cause.","ja":"ワールドイベント - シタデルバラックス（残り {~1}分） 憲兵は王家に最も忠実な兵で、ためらいなく命令に従う。最も危険な敵とは、大義のために死ぬことを恐れない者だ。"},
+  {"en":"A World Event - Citadel Barracks The Gendarme are the Crown's most loyal soldiers, unflinchingly accepting orders. The most dangerous enemy is one unafraid to die for their cause.","ja":"ワールドイベント - シタデルバラックス 憲兵は王家に最も忠実な兵で、ためらいなく命令に従う。最も危険な敵とは、大義のために死ぬことを恐れない者だ。"},
+  {"en":"A World Event - Patrolling Soldiers Fruman military patrols are a regular sight in all regions of the province, led by the elite Wings to keep the population safe and in check.","ja":"ワールドイベント - パトローリングソルジャーズ フルーマ軍の巡回は地方のどこでも見られる。精鋭のウィングスが率い、民を守ると同時に見張っている。"},
+  {"en":"A World Event - Biohazardous Bloom ({~}m {~}s left) The pollution of the Roughworks gives rise to mobile colonies of algae, slime, and septic detritus from the waterways. Cleaning it is a disgustingly necessary, and horrifically dangerous job.","ja":"ワールドイベント - バイオハザーダスブルーム（残り {~1}分{~2}秒） ラフワークスの汚染から、水路の藻やスライムや汚物が動き回る群れになって生まれる。その掃除は、反吐が出るほど必要で、ひどく危険な仕事だ。"},
+  {"en":"A World Event - Biohazardous Bloom ({~}m left) The pollution of the Roughworks gives rise to mobile colonies of algae, slime, and septic detritus from the waterways. Cleaning it is a disgustingly necessary, and horrifically dangerous job.","ja":"ワールドイベント - バイオハザーダスブルーム（残り {~1}分） ラフワークスの汚染から、水路の藻やスライムや汚物が動き回る群れになって生まれる。その掃除は、反吐が出るほど必要で、ひどく危険な仕事だ。"},
+  {"en":"A World Event - Biohazardous Bloom ({~}s left) The pollution of the Roughworks gives rise to mobile colonies of algae, slime, and septic detritus from the waterways. Cleaning it is a disgustingly necessary, and horrifically dangerous job.","ja":"ワールドイベント - バイオハザーダスブルーム（残り {~1}秒） ラフワークスの汚染から、水路の藻やスライムや汚物が動き回る群れになって生まれる。その掃除は、反吐が出るほど必要で、ひどく危険な仕事だ。"},
+  {"en":"A World Event - Biohazardous Bloom The pollution of the Roughworks gives rise to mobile colonies of algae, slime, and septic detritus from the waterways. Cleaning it is a disgustingly necessary, and horrifically dangerous job.","ja":"ワールドイベント - バイオハザーダスブルーム ラフワークスの汚染から、水路の藻やスライムや汚物が動き回る群れになって生まれる。その掃除は、反吐が出るほど必要で、ひどく危険な仕事だ。"},
+  {"en":"A World Event - Tree-Top Cradle ({~}m {~}s left) Many birds native to the Highlands are not restricted by established borders like those below, and can often be found roosting amongst the tree-tops of the neighboring Mistwoods.","ja":"ワールドイベント - ツリートップクレイドル（残り {~1}分{~2}秒） 高地に棲む鳥の多くは、下の者たちのように定められた境に縛られず、隣のミストウッズの木々のこずえでよく羽を休めている。"},
+  {"en":"A World Event - Tree-Top Cradle ({~}m left) Many birds native to the Highlands are not restricted by established borders like those below, and can often be found roosting amongst the tree-tops of the neighboring Mistwoods.","ja":"ワールドイベント - ツリートップクレイドル（残り {~1}分） 高地に棲む鳥の多くは、下の者たちのように定められた境に縛られず、隣のミストウッズの木々のこずえでよく羽を休めている。"},
+  {"en":"A World Event - Tree-Top Cradle ({~}s left) Many birds native to the Highlands are not restricted by established borders like those below, and can often be found roosting amongst the tree-tops of the neighboring Mistwoods.","ja":"ワールドイベント - ツリートップクレイドル（残り {~1}秒） 高地に棲む鳥の多くは、下の者たちのように定められた境に縛られず、隣のミストウッズの木々のこずえでよく羽を休めている。"},
+  {"en":"A World Event - Tree-Top Cradle Many birds native to the Highlands are not restricted by established borders like those below, and can often be found roosting amongst the tree-tops of the neighboring Mistwoods.","ja":"ワールドイベント - ツリートップクレイドル 高地に棲む鳥の多くは、下の者たちのように定められた境に縛られず、隣のミストウッズの木々のこずえでよく羽を休めている。"}
+ ]
+}
