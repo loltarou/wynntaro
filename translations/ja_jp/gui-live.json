@@ -355,6 +355,24 @@
   {"en":"Canyon of The Lost, North Event starting in {~}m {~}s","ja":"キャニオン・オブ・ザ・ロスト北部のイベント開始まで {~1}分{~2}秒"},
   {"en":"Pirate Bay Foreshore Event starting in {~}m {~}s","ja":"海賊湾の浜のイベント開始まで {~1}分{~2}秒"},
   {"en":"Maltic Plains","ja":"マルティック平原"},
-  {"en":"Pirate Bay Foreshore","ja":"海賊湾の浜"}
+  {"en":"Pirate Bay Foreshore","ja":"海賊湾の浜"},
+  {"en":"Upper Molten Heights Event starting in {~}s","ja":"モルテンハイツ上部のイベント開始まで {~1}秒"},
+  {"en":"Undead Galleon Event starting in {~}m {~}s","ja":"アンデッドのガレオン船のイベント開始まで {~1}分{~2}秒"},
+  {"en":"Nesaak Forest Edge Event starting in {~}s","ja":"ネサークの森のはずれのイベント開始まで {~1}秒"},
+  {"en":"Undead Galleon Event starting in {~}s","ja":"アンデッドのガレオン船のイベント開始まで {~1}秒"},
+  {"en":"Ragni Suburbs Event starting in {~}m {~}s","ja":"ラグニ郊外のイベント開始まで {~1}分{~2}秒"},
+  {"en":"Ragni Suburbs","ja":"ラグニ郊外"},
+  {"en":"Canyon of The Lost, North","ja":"キャニオン・オブ・ザ・ロスト北部"},
+  {"en":"South Corkus City Crossroads","ja":"コーカスシティ南の交差点"},
+  {"en":"Eyeball Forest Event starting in {~}m {~}s","ja":"目玉の森のイベント開始まで {~1}分{~2}秒"},
+  {"en":"Eyeball Forest","ja":"目玉の森"},
+  {"en":"Nivla Woods Outskirts Event starting in {~}s","ja":"ニヴラの森のはずれのイベント開始まで {~1}秒"},
+  {"en":"Undead Galleon","ja":"アンデッドのガレオン船"},
+  {"en":"Nesaak Forest Edge Event starting in {~}m {~}s","ja":"ネサークの森のはずれのイベント開始まで {~1}分{~2}秒"},
+  {"en":"South Mesa Plateaus Event starting in {~}s","ja":"南メサ台地のイベント開始まで {~1}秒"},
+  {"en":"Ragni Plains Event starting in {~}s","ja":"ラグニ平原のイベント開始まで {~1}秒"},
+  {"en":"Join Elphaba on a mission in the Temporary Camp at [-{~}, {~}, -{~}].","ja":"[-{~1}, {~2}, -{~3}] の仮設キャンプで、エルファバと一緒に任務に出る。"},
+  {"en":"Talk to Javier in the Pirate Cove at [-{~}, {~}, -{~}]","ja":"[-{~1}, {~2}, -{~3}] のパイレートコーブでハビエルと話す"},
+  {"en":"Nesaak Forest Edge","ja":"ネサークの森のはずれ"}
  ]
 }

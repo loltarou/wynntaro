@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "2026.12.13-1",
+  "version": "2026.12.14-2",
   "files": {
     "actionbar.json": "ad185361128caa18279991c798456fb1e3796d490b63732597f6a131943addc5",
     "bossbar-live.json": "be13c719a4bab4bae74e7d2355f3dcfc9bbc7e8dcdfa22763ad3f4a855d805c9",
@@ -9,7 +9,7 @@
     "chat.json": "393a052cbbe64376ee7358370c16b903c69a5ff865701940584e9d6fea078a18",
     "dialogue-live.json": "0b24ea5f4f07116232d040a0f98d186585c937d6cde5eeb9cd28042f6e7360bf",
     "dialogue.json": "390550277667808d5edd4fe1aa0297f7902b8fbe9d2112b2e4653216a9d411fa",
-    "gui-live.json": "9abd3c1667f67390bc39b7055554fbf8960ea48445796042215efe67c2ca5adb",
+    "gui-live.json": "4bf59ce1c4e4044c00f99d3a9ea9b325832a47ecb3cbcca0e1bc81b93f4b0838",
     "gui-territory.json": "935c2376e8fdb32e7f87f9b5cc9403b4e6e8ad9657b7b84a1f0eb4be8892c722",
     "gui-wms.json": "c8cbfcbeba510577b0ba857e84c4ba146e84b78e11e2dd7f2651112144674b4b",
     "gui-wynnmod.json": "dde0f9fbcd3ca41847a43f0e5ab88a4c9cdc2b9b96935d1a438a4b9acc9bd6c4",
@@ -21,7 +21,7 @@
     "lang-wynnmod.json": "d4dde35e753f6f5a3f49e5481ef0247831706341292c3c7cb5b866adfa254106",
     "lang-wynntils.json": "02d19f13378a866de4a429dbb5cc7d046a06397e132671e2f8ab2849d01ed1b0",
     "lang-wynnventory.json": "0b72a5e664589a64120e5756f4ab223e8cdb2b9499a244fbb7d4550866113321",
-    "scoreboard-live.json": "fd6c8f5fb31455d94d4a8d2a666ae8f741c60edbf2a0f6ef4c66aa0562532570",
+    "scoreboard-live.json": "860a7c60fc7ed5534168cc606d6af646d0a53d863f1531f48ff7d647020c0140",
     "scoreboard.json": "2ae38e94d1d192d17359bd8f00eeeee62f3ffd51b3151e5f89d8c5129c70f81c",
     "terms-glossary.json": "72401c8a796e5d37df56b31ee85820e2b26f2fddafe274b80171ff338d207894",
     "terms-names.json": "3b855b8aa8321330950116fb1a655643274c3844b3361d0939f1bec653282609",
@@ -32,9 +32,9 @@
     "tooltip-live.json": "c4c1547ab9c5e821ca42bea62ac4cf30165f8e166c058e46f4885b6cf4144b92",
     "tooltip-skill.json": "16e67155c54ab9b5624ca1844ccd6e79f371d0664c403cfe54e743bc364aff72",
     "tooltip.json": "06e1013ab968845ae9e5d25b84237812406a9dab52a9f6a3726c3daa49a9b0f1",
-    "tracker-live.json": "396b339509e06599a82175cd7e9c38ab3ca37ec614bdc85a481babd6e88c7069",
+    "tracker-live.json": "44038ee693988ab1971ff55db5659b06723062cf0dc80da59e6ec7cec980808f",
     "tracker.json": "dbc896848890a1c92aa16bfd38e171e78e1b91a817e7b99775647eff5f67cc30",
-    "world-live.json": "48d38a39f1717431069d069d40081199cd8d858065d73ab57df33c3a79dfa168",
+    "world-live.json": "0e0bfdb2143a7a2c6a3f1ca5e4170ba9972c5ffd19be4d9fcab63be890b786eb",
     "world.json": "e56b7532947f4aadec61a574ec5400063d813663b3dd8ac0eca833315bac4321"
   }
 }
