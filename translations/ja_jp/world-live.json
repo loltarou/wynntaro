@@ -286,6 +286,21 @@
   {"en":"Steel Skirmish ({~}m {~}s left)","ja":"スチールスカーミッシュ（残り {~1}分{~2}秒）"},
   {"en":"Steel Skirmish ({~}m left)","ja":"スチールスカーミッシュ（残り {~1}分）"},
   {"en":"Steel Skirmish ({~}s left)","ja":"スチールスカーミッシュ（残り {~1}秒）"},
-  {"en":"Retaliatory Soldier 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿠 󐀂","ja":"報復の兵士 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿠 󐀂"}
+  {"en":"Retaliatory Soldier 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿠 󐀂","ja":"報復の兵士 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿠 󐀂"},
+  {"en":"Industrial District Constable 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿞 󐀂","ja":"工業地区のコンスタブル 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿞 󐀂"},
+  {"en":"Constable Shotgunner 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿞 󐀂","ja":"コンスタブルのショットガン兵 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿞 󐀂"},
+  {"en":"Constable Mancatcher 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿠 󐀂","ja":"コンスタブルの捕り手 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿠 󐀂"},
+  {"en":"Timasca Citizen","ja":"ティマスカの住民"},
+  {"en":"Return to Quest Area","ja":"クエストのエリアに戻る"},
+  {"en":"Apprentice Sculptor 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿠 󐀂","ja":"見習いスカルプター 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿠 󐀂"},
+  {"en":"Highlands Gate","ja":"高地の門"},
+  {"en":"Royal Alchemists ({~}s left)","ja":"ロイヤルアルケミスツ（残り {~1}秒）"},
+  {"en":"Stackpeak Pinnacle ({~}m {~}s left)","ja":"スタックピークピナクル（残り {~1}分{~2}秒）"},
+  {"en":"Stackpeak Pinnacle ({~}m left)","ja":"スタックピークピナクル（残り {~1}分）"},
+  {"en":"Stackpeak Pinnacle ({~}s left)","ja":"スタックピークピナクル（残り {~1}秒）"},
+  {"en":"Open Gate","ja":"門を開ける"},
+  {"en":"Click to set up booth","ja":"クリックして露店を設置"},
+  {"en":"Train Operator","ja":"列車の運転士"},
+  {"en":"Highlands Commander 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿞 󐀂","ja":"高地の司令官 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿞 󐀂"}
  ]
 }

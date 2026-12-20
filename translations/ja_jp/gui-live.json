@@ -373,6 +373,22 @@
   {"en":"Ragni Plains Event starting in {~}s","ja":"ラグニ平原のイベント開始まで {~1}秒"},
   {"en":"Join Elphaba on a mission in the Temporary Camp at [-{~}, {~}, -{~}].","ja":"[-{~1}, {~2}, -{~3}] の仮設キャンプで、エルファバと一緒に任務に出る。"},
   {"en":"Talk to Javier in the Pirate Cove at [-{~}, {~}, -{~}]","ja":"[-{~1}, {~2}, -{~3}] のパイレートコーブでハビエルと話す"},
-  {"en":"Nesaak Forest Edge","ja":"ネサークの森のはずれ"}
+  {"en":"Nesaak Forest Edge","ja":"ネサークの森のはずれ"},
+  {"en":"Upper Roots of Corruption Event starting in {~}m {~}s","ja":"ルーツ・オブ・コラプション上部のイベント開始まで {~1}分{~2}秒"},
+  {"en":"Ragni Suburbs Event starting in {~}s","ja":"ラグニ郊外のイベント開始まで {~1}秒"},
+  {"en":"Aelumia Citadel Event starting in {~}s","ja":"アエルミアシタデルのイベント開始まで {~1}秒"},
+  {"en":"Aelumia Citadel Event has started","ja":"アエルミアシタデルのイベントが始まった"},
+  {"en":"Upper Molten Heights Event has started","ja":"モルテンハイツ上部のイベントが始まった"},
+  {"en":"Canyon of The Lost, North Event starting in {~}m","ja":"キャニオン・オブ・ザ・ロスト北部のイベント開始まで {~1}分"},
+  {"en":"Undead Galleon Event has started","ja":"アンデッドのガレオン船のイベントが始まった"},
+  {"en":"Nesaak Forest Edge Event has started","ja":"ネサークの森のはずれのイベントが始まった"},
+  {"en":"Ragni Suburbs Event has started","ja":"ラグニ郊外のイベントが始まった"},
+  {"en":"Almuj Desert Event has started","ja":"アルムジ砂漠のイベントが始まった"},
+  {"en":"Canyon of The Lost, South Event has started","ja":"キャニオン・オブ・ザ・ロスト南部のイベントが始まった"},
+  {"en":"Ragni Plains Event has started","ja":"ラグニ平原のイベントが始まった"},
+  {"en":"Ragni Plains","ja":"ラグニ平原"},
+  {"en":"Ragni Plains Event starting in {~}m {~}s","ja":"ラグニ平原のイベント開始まで {~1}分{~2}秒"},
+  {"en":"North Mesa Plateaus","ja":"北メサ台地"},
+  {"en":"Canyon of The Lost, North Event starting in {~}s","ja":"キャニオン・オブ・ザ・ロスト北部のイベント開始まで {~1}秒"}
  ]
 }
