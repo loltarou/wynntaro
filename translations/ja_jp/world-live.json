@@ -301,6 +301,12 @@
   {"en":"Open Gate","ja":"門を開ける"},
   {"en":"Click to set up booth","ja":"クリックして露店を設置"},
   {"en":"Train Operator","ja":"列車の運転士"},
-  {"en":"Highlands Commander 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿞 󐀂","ja":"高地の司令官 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿞 󐀂"}
+  {"en":"Highlands Commander 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿞 󐀂","ja":"高地の司令官 󏿿󏿿󏿿󏿿󏿿󏿿󏿿󏿞 󐀂"},
+  {"en":"Gates to Aelumia","ja":"アエルミアへの門"},
+  {"en":"SLAY! Defeat {~}/{~} Murkwater Hermit","ja":"討伐！ マークウォーターハーミットを {~1}/{~2} 体倒す"},
+  {"en":"Palace Guards ({~}m {~}s left)","ja":"宮殿の衛兵（残り {~1}分{~2}秒）"},
+  {"en":"University Campus","ja":"大学のキャンパス"},
+  {"en":"Palace Guards ({~}m left)","ja":"宮殿の衛兵（残り {~1}分）"},
+  {"en":"Palace Guards ({~}s left)","ja":"宮殿の衛兵（残り {~1}秒）"}
  ]
 }

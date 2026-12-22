@@ -389,6 +389,12 @@
   {"en":"Ragni Plains","ja":"ラグニ平原"},
   {"en":"Ragni Plains Event starting in {~}m {~}s","ja":"ラグニ平原のイベント開始まで {~1}分{~2}秒"},
   {"en":"North Mesa Plateaus","ja":"北メサ台地"},
-  {"en":"Canyon of The Lost, North Event starting in {~}s","ja":"キャニオン・オブ・ザ・ロスト北部のイベント開始まで {~1}秒"}
+  {"en":"Canyon of The Lost, North Event starting in {~}s","ja":"キャニオン・オブ・ザ・ロスト北部のイベント開始まで {~1}秒"},
+  {"en":"Toxic Wastes Event starting in {~}m {~}s","ja":"毒の荒れ地のイベント開始まで {~1}分{~2}秒"},
+  {"en":"- +Decrepit Sewers Key","ja":"- +ディクレピットスーアーズキー"},
+  {"en":"- +Infested Pit Key","ja":"- +虫の巣くう穴キー"},
+  {"en":"Toxic Wastes","ja":"毒の荒れ地"},
+  {"en":"Toxic Wastes Event starting in {~}m","ja":"毒の荒れ地のイベント開始まで {~1}分"},
+  {"en":"Ragni Plains Event starting in {~}m","ja":"ラグニ平原のイベント開始まで {~1}分"}
  ]
 }
