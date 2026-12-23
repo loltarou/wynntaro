@@ -307,6 +307,15 @@
   {"en":"Palace Guards ({~}m {~}s left)","ja":"宮殿の衛兵（残り {~1}分{~2}秒）"},
   {"en":"University Campus","ja":"大学のキャンパス"},
   {"en":"Palace Guards ({~}m left)","ja":"宮殿の衛兵（残り {~1}分）"},
-  {"en":"Palace Guards ({~}s left)","ja":"宮殿の衛兵（残り {~1}秒）"}
+  {"en":"Palace Guards ({~}s left)","ja":"宮殿の衛兵（残り {~1}秒）"},
+  {"en":"Patrolling Soldiers ({~}m {~}s left)","ja":"パトローリングソルジャーズ（残り {~1}分{~2}秒）"},
+  {"en":"Patrolling Soldiers ({~}m left)","ja":"パトローリングソルジャーズ（残り {~1}分）"},
+  {"en":"Hunt Woolly Rhino","ja":"ウーリーライノを狩る"},
+  {"en":"Time Trial Master","ja":"タイムトライアルマスター"},
+  {"en":"Start a Mount Time Trial","ja":"マウントのタイムトライアルを始める"},
+  {"en":"Hyloch Hustle","ja":"ハイロックハッスル"},
+  {"en":"Approx. Length: {~}-{~} Minutes","ja":"長さの目安: {~1}～{~2}分"},
+  {"en":"Collect Stackpeak Eggs","ja":"スタックピークエッグを集める"},
+  {"en":"Recommended Level: {~}+","ja":"推奨レベル: {~1}以上"}
  ]
 }

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "2026.12.22-1",
+  "version": "2026.12.23-1",
   "files": {
     "actionbar.json": "ad185361128caa18279991c798456fb1e3796d490b63732597f6a131943addc5",
     "bossbar-live.json": "be13c719a4bab4bae74e7d2355f3dcfc9bbc7e8dcdfa22763ad3f4a855d805c9",
@@ -9,7 +9,7 @@
     "chat.json": "393a052cbbe64376ee7358370c16b903c69a5ff865701940584e9d6fea078a18",
     "dialogue-live.json": "0b24ea5f4f07116232d040a0f98d186585c937d6cde5eeb9cd28042f6e7360bf",
     "dialogue.json": "390550277667808d5edd4fe1aa0297f7902b8fbe9d2112b2e4653216a9d411fa",
-    "gui-live.json": "830cda336631340220244773e2d7a2bb4bf9097e51561545c992456a33a3d1a6",
+    "gui-live.json": "c7b0ada4f10a2d6bdae9fd7f48c3bfc1c8957a52db9ab657077a152ebd9082ce",
     "gui-territory.json": "935c2376e8fdb32e7f87f9b5cc9403b4e6e8ad9657b7b84a1f0eb4be8892c722",
     "gui-wms.json": "c8cbfcbeba510577b0ba857e84c4ba146e84b78e11e2dd7f2651112144674b4b",
     "gui-wynnmod.json": "dde0f9fbcd3ca41847a43f0e5ab88a4c9cdc2b9b96935d1a438a4b9acc9bd6c4",
@@ -32,9 +32,9 @@
     "tooltip-live.json": "c4c1547ab9c5e821ca42bea62ac4cf30165f8e166c058e46f4885b6cf4144b92",
     "tooltip-skill.json": "16e67155c54ab9b5624ca1844ccd6e79f371d0664c403cfe54e743bc364aff72",
     "tooltip.json": "06e1013ab968845ae9e5d25b84237812406a9dab52a9f6a3726c3daa49a9b0f1",
-    "tracker-live.json": "8a3e367c5f2963b9ee0a201fca98d547f10a0de48427768e07aae141d657cd3f",
+    "tracker-live.json": "1980c30b5bb9ba15b9a9f41b319304b9927124581b54dabe11d0ce229b05f21c",
     "tracker.json": "dbc896848890a1c92aa16bfd38e171e78e1b91a817e7b99775647eff5f67cc30",
-    "world-live.json": "d5efbdb72c9eef6d149d3f9687c2fbb48599de948040fec7529de536fa337f15",
+    "world-live.json": "dde6d7f5b59f902c0f15533fb0d8fa0b8dd33bfc07c4c1d24d78537785ab672c",
     "world.json": "e56b7532947f4aadec61a574ec5400063d813663b3dd8ac0eca833315bac4321"
   }
 }
